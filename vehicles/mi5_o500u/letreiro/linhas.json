@@ -1,0 +1,18 @@
+{
+  "_comentario": "Linhas do letreiro de LED. Para editar sem mexer no mod, copie este arquivo para <pasta do usuario>/settings/mi5_o500u/linhas.json. cor: ambar, branco, verde ou vermelho. numero vazio = so texto.",
+  "cor": "ambar",
+  "linhas": [
+    {"numero": "8000-10", "destino": "TERM. LAPA", "mensagens": ["VIA PINHEIROS"]},
+    {"numero": "875A-10", "destino": "PERDIZES", "mensagens": ["METRO VILA MARIANA", "AV. PAULISTA"]},
+    {"numero": "6412-10", "destino": "TERM. GRAJAU", "mensagens": ["VIA SANTO AMARO"]},
+    {"numero": "2002-10", "destino": "TERM. BANDEIRA", "mensagens": ["VIA AV. RUDGE"]},
+    {"numero": "5111-10", "destino": "TERM. PQ. D. PEDRO II", "mensagens": ["VILA PRUDENTE"]},
+    {"numero": "4310-10", "destino": "E.T. ITAQUERA", "mensagens": ["RADIAL LESTE", "METRO TATUAPE"]},
+    {"numero": "917H-10", "destino": "TERM. PIRITUBA", "mensagens": ["VIA LAPA"]},
+    {"numero": "", "destino": "TARIFA ZERO", "mensagens": ["BOA VIAGEM!"]},
+    {"numero": "", "destino": "EXPRESSO", "mensagens": []},
+    {"numero": "", "destino": "RESERVADO", "mensagens": []},
+    {"numero": "", "destino": "RECOLHE", "mensagens": ["NAO EMBARQUE"]},
+    {"numero": "", "destino": "CAIO MILLENNIUM V", "mensagens": ["MERCEDES-BENZ O 500 U"]}
+  ]
+}

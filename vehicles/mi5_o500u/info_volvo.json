@@ -1,0 +1,10 @@
+{
+  "Configuration": "Volvo B250RLE - D8C 250 cv (A)",
+  "Description": "Millenium V com chassi Volvo B250RLE: motor D8C 7,7 L (250 cv, 950 Nm, Euro 5) com som de diesel moderno (estouro presente, mas baixo) e o assobio do turbo que sobe com a rotacao e cai nas trocas, como no B250RLE real. ZF EcoLife 6 marchas e retarder. Volante, emblemas, letreiro e plaqueta Volvo. Volume do motor, estouro e assobio do turbo em Tuning > Engine. Sem passageiros.",
+  "Transmission": "Automatic",
+  "Drivetrain": "RWD",
+  "Fuel Type": "Diesel",
+  "Config Type": "Factory",
+  "defaultPaintName1": "White",
+  "Value": 225000
+}

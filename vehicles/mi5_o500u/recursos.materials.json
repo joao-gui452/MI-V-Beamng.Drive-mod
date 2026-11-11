@@ -1,0 +1,894 @@
+{
+  "mi5_invisivel": {
+    "name": "mi5_invisivel",
+    "mapTo": "mi5_invisivel",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "opacityFactor": 0,
+        "emissive": false
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "alphaTest": true,
+    "alphaRef": 127,
+    "castShadows": false
+  },
+  "mi5_luz_salao1": {
+    "name": "mi5_luz_salao1",
+    "mapTo": "mi5_luz_salao1",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/Lanternas.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5_luz_salao1_on": {
+    "name": "mi5_luz_salao1_on",
+    "mapTo": "mi5_luz_salao1_on",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/Lanternas.color.png",
+        "emissive": true,
+        "emissiveFactor": [
+          2,
+          2,
+          2
+        ],
+        "glow": true
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5_luz_salao2": {
+    "name": "mi5_luz_salao2",
+    "mapTo": "mi5_luz_salao2",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/Lanternas.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5_luz_salao2_on": {
+    "name": "mi5_luz_salao2_on",
+    "mapTo": "mi5_luz_salao2_on",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/Lanternas.color.png",
+        "emissive": true,
+        "emissiveFactor": [
+          2,
+          2,
+          2
+        ],
+        "glow": true
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5_luz_salao3": {
+    "name": "mi5_luz_salao3",
+    "mapTo": "mi5_luz_salao3",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/Lanternas.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5_luz_salao3_on": {
+    "name": "mi5_luz_salao3_on",
+    "mapTo": "mi5_luz_salao3_on",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/Lanternas.color.png",
+        "emissive": true,
+        "emissiveFactor": [
+          2,
+          2,
+          2
+        ],
+        "glow": true
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5_luz_porta": {
+    "name": "mi5_luz_porta",
+    "mapTo": "mi5_luz_porta",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/Lanternas.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5_luz_porta_on": {
+    "name": "mi5_luz_porta_on",
+    "mapTo": "mi5_luz_porta_on",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/Lanternas.color.png",
+        "emissive": true,
+        "emissiveFactor": [
+          2,
+          2,
+          2
+        ],
+        "glow": true
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5_luz_motorista": {
+    "name": "mi5_luz_motorista",
+    "mapTo": "mi5_luz_motorista",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/Lanternas.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5_luz_motorista_on": {
+    "name": "mi5_luz_motorista_on",
+    "mapTo": "mi5_luz_motorista_on",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/Lanternas.color.png",
+        "emissive": true,
+        "emissiveFactor": [
+          2,
+          2,
+          2
+        ],
+        "glow": true
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5_parada_solicitada": {
+    "name": "mi5_parada_solicitada",
+    "mapTo": "mi5_parada_solicitada",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.05,
+          0.05,
+          0.05,
+          1
+        ],
+        "roughnessFactor": 0.35,
+        "metallicFactor": 0
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5_led_parada": {
+    "name": "mi5_led_parada",
+    "mapTo": "mi5_led_parada",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.12,
+          0.0096,
+          0.0036,
+          1
+        ],
+        "roughnessFactor": 0.3,
+        "metallicFactor": 0
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5_led_parada_on": {
+    "name": "mi5_led_parada_on",
+    "mapTo": "mi5_led_parada_on",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          0.08,
+          0.03,
+          1
+        ],
+        "roughnessFactor": 0.3,
+        "metallicFactor": 0,
+        "emissive": true,
+        "emissiveFactor": [
+          3,
+          0.24,
+          0.09
+        ],
+        "glow": true
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5_led_alerta": {
+    "name": "mi5_led_alerta",
+    "mapTo": "mi5_led_alerta",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.12,
+          0.0072,
+          0.0024,
+          1
+        ],
+        "roughnessFactor": 0.3,
+        "metallicFactor": 0
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5_led_alerta_on": {
+    "name": "mi5_led_alerta_on",
+    "mapTo": "mi5_led_alerta_on",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          0.06,
+          0.02,
+          1
+        ],
+        "roughnessFactor": 0.3,
+        "metallicFactor": 0,
+        "emissive": true,
+        "emissiveFactor": [
+          3,
+          0.18,
+          0.06
+        ],
+        "glow": true
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5_led_letreiro": {
+    "name": "mi5_led_letreiro",
+    "mapTo": "mi5_led_letreiro",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.018,
+          0.12,
+          0.024,
+          1
+        ],
+        "roughnessFactor": 0.3,
+        "metallicFactor": 0
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5_led_letreiro_on": {
+    "name": "mi5_led_letreiro_on",
+    "mapTo": "mi5_led_letreiro_on",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.15,
+          1,
+          0.2,
+          1
+        ],
+        "roughnessFactor": 0.3,
+        "metallicFactor": 0,
+        "emissive": true,
+        "emissiveFactor": [
+          0.44999999999999996,
+          3,
+          0.6000000000000001
+        ],
+        "glow": true
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5_led_desemb": {
+    "name": "mi5_led_desemb",
+    "mapTo": "mi5_led_desemb",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.12,
+          0.066,
+          0.0024,
+          1
+        ],
+        "roughnessFactor": 0.3,
+        "metallicFactor": 0
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5_led_desemb_on": {
+    "name": "mi5_led_desemb_on",
+    "mapTo": "mi5_led_desemb_on",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          0.55,
+          0.02,
+          1
+        ],
+        "roughnessFactor": 0.3,
+        "metallicFactor": 0,
+        "emissive": true,
+        "emissiveFactor": [
+          3,
+          1.6500000000000001,
+          0.06
+        ],
+        "glow": true
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5_led_exaustores": {
+    "name": "mi5_led_exaustores",
+    "mapTo": "mi5_led_exaustores",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.018,
+          0.12,
+          0.024,
+          1
+        ],
+        "roughnessFactor": 0.3,
+        "metallicFactor": 0
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5_led_exaustores_on": {
+    "name": "mi5_led_exaustores_on",
+    "mapTo": "mi5_led_exaustores_on",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.15,
+          1,
+          0.2,
+          1
+        ],
+        "roughnessFactor": 0.3,
+        "metallicFactor": 0,
+        "emissive": true,
+        "emissiveFactor": [
+          0.44999999999999996,
+          3,
+          0.6000000000000001
+        ],
+        "glow": true
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5_led_cadeirante": {
+    "name": "mi5_led_cadeirante",
+    "mapTo": "mi5_led_cadeirante",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.012,
+          0.041999999999999996,
+          0.12,
+          1
+        ],
+        "roughnessFactor": 0.3,
+        "metallicFactor": 0
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5_led_cadeirante_on": {
+    "name": "mi5_led_cadeirante_on",
+    "mapTo": "mi5_led_cadeirante_on",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.1,
+          0.35,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.3,
+        "metallicFactor": 0,
+        "emissive": true,
+        "emissiveFactor": [
+          0.30000000000000004,
+          1.0499999999999998,
+          3
+        ],
+        "glow": true
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5_led_frente": {
+    "name": "mi5_led_frente",
+    "mapTo": "mi5_led_frente",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "@mi5_led_frente",
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.25,
+        "metallicFactor": 0,
+        "emissiveMap": "@mi5_led_frente",
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": false,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": false
+  },
+  "mi5_led_tras": {
+    "name": "mi5_led_tras",
+    "mapTo": "mi5_led_tras",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "@mi5_led_tras",
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.25,
+        "metallicFactor": 0,
+        "emissiveMap": "@mi5_led_tras",
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": false,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": false
+  },
+  "mi5_icu_tela": {
+    "name": "mi5_icu_tela",
+    "mapTo": "mi5_icu_tela",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "@mi5_icu",
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.25,
+        "metallicFactor": 0,
+        "emissiveMap": "@mi5_icu",
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": false,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": false
+  },
+  "mi5_ac_tela": {
+    "name": "mi5_ac_tela",
+    "mapTo": "mi5_ac_tela",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "@mi5_ac",
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.25,
+        "metallicFactor": 0,
+        "emissiveMap": "@mi5_ac",
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": false,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": false
+  },
+  "mi5_monitor_tela": {
+    "name": "mi5_monitor_tela",
+    "mapTo": "mi5_monitor_tela",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "@mi5_monitor",
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.25,
+        "metallicFactor": 0,
+        "emissiveMap": "@mi5_monitor",
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": false,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": false
+  },
+  "mi5_multiplex_tela": {
+    "name": "mi5_multiplex_tela",
+    "mapTo": "mi5_multiplex_tela",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "@mi5_multiplex",
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.25,
+        "metallicFactor": 0,
+        "emissiveMap": "@mi5_multiplex",
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ]
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": false,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": false
+  }
+}

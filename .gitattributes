@@ -1,2 +1,13 @@
-# Auto detect text files and perform LF normalization
+# Texto: normaliza fim de linha (LF no repositório)
 * text=auto
+
+# Binários grandes vão pelo Git LFS (os .dae passam de 100 MB, o limite do GitHub)
+*.dae   filter=lfs diff=lfs merge=lfs -text
+*.png   filter=lfs diff=lfs merge=lfs -text
+*.dds   filter=lfs diff=lfs merge=lfs -text
+*.jpg   filter=lfs diff=lfs merge=lfs -text
+*.jpeg  filter=lfs diff=lfs merge=lfs -text
+*.ogg   filter=lfs diff=lfs merge=lfs -text
+*.wav   filter=lfs diff=lfs merge=lfs -text
+*.blend filter=lfs diff=lfs merge=lfs -text
+*.zip   filter=lfs diff=lfs merge=lfs -text

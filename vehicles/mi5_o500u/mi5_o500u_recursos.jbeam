@@ -1,0 +1,2657 @@
+// Gerado por tools/gen_recursos.py a partir de build/recursos_cabine.json. Nao edite: rode o script.
+{
+  "mi5_o500u_ac_valeo": {
+    "information": {
+      "authors": "conversao local Millenium V; ideia do Capsule (CYCJoseph)",
+      "name": "Ar-condicionado Valeo (unidade de teto)",
+      "value": 42000
+    },
+    "slotType": "mi5_o500u_arcondicionado",
+    "variables": [
+      [
+        "name",
+        "type",
+        "unit",
+        "category",
+        "default",
+        "min",
+        "max",
+        "title",
+        "description"
+      ],
+      [
+        "$mi5_ac_kw",
+        "range",
+        "kW",
+        "Ar-condicionado",
+        32,
+        18,
+        45,
+        "Capacidade de refrigeracao",
+        "Potencia frigorifica da unidade de teto (onibus urbano de 13 m: 30-35 kW)",
+        {
+          "stepDis": 1
+        }
+      ],
+      [
+        "$mi5_ac_torque",
+        "range",
+        "Nm",
+        "Ar-condicionado",
+        70,
+        0,
+        120,
+        "Carga do compressor",
+        "Torque que o compressor tira do motor quando a embreagem esta acoplada",
+        {
+          "stepDis": 5
+        }
+      ],
+      [
+        "$mi5_ac_clima",
+        "range",
+        "C",
+        "Ar-condicionado",
+        0,
+        0,
+        42,
+        "Temperatura externa",
+        "0 = a do mapa; outro valor fixa o clima (ex.: 33 = verao em Sao Paulo)",
+        {
+          "stepDis": 1
+        }
+      ]
+    ],
+    "controller": [
+      [
+        "fileName"
+      ],
+      [
+        "mi5_arcondicionado",
+        {
+          "capacidadeKW": "$mi5_ac_kw",
+          "torqueCompressor": "$mi5_ac_torque",
+          "climaFixo": "$mi5_ac_clima",
+          "marchaLentaAC": 720,
+          "unidadeNode": "tt9l",
+          "ventNode": "stc1l",
+          "painelNode": "tt1l",
+          "telaMaterial": "@mi5_ac",
+          "telaHtml": "local://local/vehicles/mi5_o500u/display/ac_valeo.html",
+          "somUnidade": "vehicles/mi5_o500u/sounds/mi5_ac_unidade.ogg",
+          "somVent": "vehicles/mi5_o500u/sounds/mi5_ac_ventilacao.ogg",
+          "somBip": "file:>vehicles>mi5_o500u>sounds>mi5_ac_bip.ogg",
+          "somEmbreagem": "file:>vehicles>mi5_o500u>sounds>mi5_ac_embreagem.ogg"
+        }
+      ]
+    ],
+    "flexbodies": [
+      [
+        "mesh",
+        "[group]:",
+        "nonFlexMaterials"
+      ],
+      [
+        "mi5_ac_tela",
+        [
+          "mi5_o500u_frame",
+          "mi5_o500u_frame_upper",
+          "mi5_o500u_side_L",
+          "mi5_o500u_side_R",
+          "mi5_o500u_frontpanel",
+          "mi5_o500u_roof",
+          "mi5_o500u_interior"
+        ],
+        []
+      ]
+    ],
+    "triggers2": [
+      [
+        "id",
+        "idRef:",
+        "idX:",
+        "idY:",
+        "type",
+        "size",
+        "baseRotation",
+        "rotation",
+        "translation",
+        "baseTranslation"
+      ],
+      [
+        "mi5_ac_vent",
+        "tt1l",
+        "tt1r",
+        "tt2l",
+        "box",
+        {
+          "x": 0.016,
+          "y": 0.018,
+          "z": 0.016
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": -0.295,
+          "y": -0.0021,
+          "z": -0.2216
+        },
+        {
+          "color": [
+            0.2,
+            0.8,
+            1,
+            0.35
+          ],
+          "label": "Ventilacao (auto/1-4)"
+        }
+      ],
+      [
+        "mi5_ac_gelar",
+        "tt1l",
+        "tt1r",
+        "tt2l",
+        "box",
+        {
+          "x": 0.016,
+          "y": 0.018,
+          "z": 0.016
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": -0.295,
+          "y": 0.0604,
+          "z": -0.2206
+        },
+        {
+          "color": [
+            0.2,
+            0.8,
+            1,
+            0.35
+          ],
+          "label": "Gelar (compressor)"
+        }
+      ],
+      [
+        "mi5_ac_recirc",
+        "tt1l",
+        "tt1r",
+        "tt2l",
+        "box",
+        {
+          "x": 0.016,
+          "y": 0.018,
+          "z": 0.016
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": -0.2957,
+          "y": 0.0359,
+          "z": -0.2218
+        },
+        {
+          "color": [
+            0.2,
+            0.8,
+            1,
+            0.35
+          ],
+          "label": "Recirculacao"
+        }
+      ],
+      [
+        "mi5_ac_tempdn",
+        "tt1l",
+        "tt1r",
+        "tt2l",
+        "box",
+        {
+          "x": 0.016,
+          "y": 0.018,
+          "z": 0.016
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": -0.295,
+          "y": -0.0247,
+          "z": -0.2216
+        },
+        {
+          "color": [
+            0.2,
+            0.8,
+            1,
+            0.35
+          ],
+          "label": "Temperatura -"
+        }
+      ],
+      [
+        "mi5_ac_tempup",
+        "tt1l",
+        "tt1r",
+        "tt2l",
+        "box",
+        {
+          "x": 0.016,
+          "y": 0.018,
+          "z": 0.016
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": -0.2809,
+          "y": -0.0244,
+          "z": -0.1975
+        },
+        {
+          "color": [
+            0.2,
+            0.8,
+            1,
+            0.35
+          ],
+          "label": "Temperatura +"
+        }
+      ],
+      [
+        "mi5_ac_tela",
+        "tt1l",
+        "tt1r",
+        "tt2l",
+        "box",
+        {
+          "x": 0.02,
+          "y": 0.036,
+          "z": 0.02
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": -0.2849,
+          "y": 0.025,
+          "z": -0.2066
+        },
+        {
+          "color": [
+            0.2,
+            0.8,
+            1,
+            0.35
+          ],
+          "label": "Liga/desliga o ar"
+        }
+      ]
+    ],
+    "triggerEventLinks2": [
+      [
+        "triggerId:triggers2",
+        "triggerInput",
+        "inputAction"
+      ],
+      [
+        "mi5_ac_vent",
+        "action0",
+        "mi5_ac_vent_ciclo"
+      ],
+      [
+        "mi5_ac_gelar",
+        "action0",
+        "mi5_ac_gelar"
+      ],
+      [
+        "mi5_ac_recirc",
+        "action0",
+        "mi5_ac_recirc"
+      ],
+      [
+        "mi5_ac_tempdn",
+        "action0",
+        "mi5_ac_temp_menos"
+      ],
+      [
+        "mi5_ac_tempup",
+        "action0",
+        "mi5_ac_temp_mais"
+      ],
+      [
+        "mi5_ac_tela",
+        "action0",
+        "mi5_ac_liga"
+      ]
+    ],
+    "actionsEnabled": [
+      [
+        "id"
+      ],
+      [
+        "max_rideHeight"
+      ],
+      [
+        "default_rideHeight"
+      ],
+      [
+        "toggle_kneel"
+      ],
+      [
+        "toggle_doors"
+      ],
+      [
+        "toggle_doors_left"
+      ],
+      [
+        "setGearR"
+      ],
+      [
+        "setGearD"
+      ],
+      [
+        "retarder_up"
+      ],
+      [
+        "retarder_down"
+      ],
+      [
+        "toggle_retarder_mode"
+      ],
+      [
+        "mi5_ac_liga"
+      ],
+      [
+        "mi5_ac_vent_mais"
+      ],
+      [
+        "mi5_ac_vent_menos"
+      ],
+      [
+        "mi5_ac_vent_ciclo"
+      ],
+      [
+        "mi5_ac_temp_mais"
+      ],
+      [
+        "mi5_ac_temp_menos"
+      ],
+      [
+        "mi5_ac_gelar"
+      ],
+      [
+        "mi5_ac_recirc"
+      ],
+      [
+        "mi5_luz_salao"
+      ],
+      [
+        "mi5_luz_salao1"
+      ],
+      [
+        "mi5_luz_salao2"
+      ],
+      [
+        "mi5_luz_salao3"
+      ],
+      [
+        "mi5_luz_motorista"
+      ],
+      [
+        "mi5_ventilador"
+      ],
+      [
+        "mi5_limpador_ciclo"
+      ],
+      [
+        "mi5_limpador_borrifar"
+      ],
+      [
+        "mi5_letreiro_proximo"
+      ],
+      [
+        "mi5_letreiro_anterior"
+      ],
+      [
+        "mi5_letreiro_ok"
+      ],
+      [
+        "mi5_letreiro_cancelar"
+      ],
+      [
+        "mi5_letreiro_liga"
+      ]
+    ]
+  },
+  "mi5_o500u_limpadores_pantograficos": {
+    "information": {
+      "authors": "conversao local Millenium V; modos do Capsule (CYCJoseph)",
+      "name": "Limpadores pantograficos",
+      "value": 900
+    },
+    "slotType": "mi5_o500u_limpadores",
+    "controller": [
+      [
+        "fileName"
+      ],
+      [
+        "mi5_limpadores",
+        {
+          "anguloMax": 68,
+          "periodoBaixa": 1.6,
+          "periodoAlta": 1.05,
+          "pausaIntermitente": 3.5,
+          "sinalTranslacao": [
+            1,
+            1,
+            -1
+          ],
+          "limpadores": {
+            "e": {
+              "palheta": "mi5_limpador_e_palheta",
+              "braco": [
+                -0.41601,
+                -0.1763,
+                -0.64556
+              ],
+              "eixo": [
+                -0.12613,
+                0.98408,
+                -0.12525
+              ],
+              "sinal": -1
+            },
+            "d": {
+              "palheta": "mi5_limpador_d_palheta",
+              "braco": [
+                0.41377,
+                -0.18568,
+                -0.65239
+              ],
+              "eixo": [
+                0.12382,
+                0.98356,
+                -0.13144
+              ],
+              "sinal": 1
+            }
+          },
+          "somNode": "fp4",
+          "som1": "file:>vehicles>mi5_o500u>sounds>mi5_limpador_1.ogg",
+          "som2": "file:>vehicles>mi5_o500u>sounds>mi5_limpador_2.ogg"
+        }
+      ]
+    ],
+    "props": [
+      [
+        "func",
+        "mesh",
+        "idRef:",
+        "idX:",
+        "idY:",
+        "baseRotation",
+        "rotation",
+        "translation",
+        "min",
+        "max",
+        "offset",
+        "multiplier"
+      ],
+      [
+        "mi5_limpador_ang",
+        "mi5_limpador_e_braco1",
+        "fm3r",
+        "fm3l",
+        "fm5r",
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": -1,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        -360,
+        360,
+        0,
+        1,
+        {
+          "baseTranslationGlobal": {
+            "x": 0.49694,
+            "y": -6.10207,
+            "z": 2.80574
+          },
+          "baseRotationGlobal": {
+            "x": 7.2531,
+            "y": 0,
+            "z": -7.2461
+          }
+        }
+      ],
+      [
+        "mi5_limpador_ang",
+        "mi5_limpador_e_braco2",
+        "fm3r",
+        "fm3l",
+        "fm5r",
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": -1,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        -360,
+        360,
+        0,
+        1,
+        {
+          "baseTranslationGlobal": {
+            "x": 0.55467,
+            "y": -6.09374,
+            "z": 2.80578
+          },
+          "baseRotationGlobal": {
+            "x": 7.2531,
+            "y": 0,
+            "z": -7.2461
+          }
+        }
+      ],
+      [
+        "mi5_limpador_e_palheta",
+        "mi5_limpador_e_palheta",
+        "fm3r",
+        "fm3l",
+        "fm5r",
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        0,
+        1,
+        0,
+        1,
+        {
+          "baseTranslationGlobal": {
+            "x": 0.08093,
+            "y": -6.27837,
+            "z": 2.16019
+          },
+          "baseRotationGlobal": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        }
+      ],
+      [
+        "mi5_limpador_ang",
+        "mi5_limpador_d_braco1",
+        "fm3r",
+        "fm3l",
+        "fm5r",
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        -360,
+        360,
+        0,
+        1,
+        {
+          "baseTranslationGlobal": {
+            "x": -0.51543,
+            "y": -6.09557,
+            "z": 2.80392
+          },
+          "baseRotationGlobal": {
+            "x": 7.6119,
+            "y": 0,
+            "z": 7.1126
+          }
+        }
+      ],
+      [
+        "mi5_limpador_ang",
+        "mi5_limpador_d_braco2",
+        "fm3r",
+        "fm3l",
+        "fm5r",
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        -360,
+        360,
+        0,
+        1,
+        {
+          "baseTranslationGlobal": {
+            "x": -0.57534,
+            "y": -6.07827,
+            "z": 2.80313
+          },
+          "baseRotationGlobal": {
+            "x": 7.6119,
+            "y": 0,
+            "z": 7.1126
+          }
+        }
+      ],
+      [
+        "mi5_limpador_d_palheta",
+        "mi5_limpador_d_palheta",
+        "fm3r",
+        "fm3l",
+        "fm5r",
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        0,
+        1,
+        0,
+        1,
+        {
+          "baseTranslationGlobal": {
+            "x": -0.10166,
+            "y": -6.28124,
+            "z": 2.15153
+          },
+          "baseRotationGlobal": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        }
+      ]
+    ],
+    "triggers2": [
+      [
+        "id",
+        "idRef:",
+        "idX:",
+        "idY:",
+        "type",
+        "size",
+        "baseRotation",
+        "rotation",
+        "translation",
+        "baseTranslation"
+      ],
+      [
+        "mi5_limpador",
+        "sm1ll",
+        "sm1rr",
+        "sm2ll",
+        "box",
+        {
+          "x": 0.017,
+          "y": 0.012,
+          "z": 0.012
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 1.0656,
+          "y": 0.3814,
+          "z": 0.2048
+        },
+        {
+          "color": [
+            0.2,
+            0.8,
+            1,
+            0.35
+          ],
+          "label": "Limpador (modo)"
+        }
+      ]
+    ],
+    "triggerEventLinks2": [
+      [
+        "triggerId:triggers2",
+        "triggerInput",
+        "inputAction"
+      ],
+      [
+        "mi5_limpador",
+        "action0",
+        "mi5_limpador_ciclo"
+      ]
+    ],
+    "actionsEnabled": [
+      [
+        "id"
+      ],
+      [
+        "max_rideHeight"
+      ],
+      [
+        "default_rideHeight"
+      ],
+      [
+        "toggle_kneel"
+      ],
+      [
+        "toggle_doors"
+      ],
+      [
+        "toggle_doors_left"
+      ],
+      [
+        "setGearR"
+      ],
+      [
+        "setGearD"
+      ],
+      [
+        "retarder_up"
+      ],
+      [
+        "retarder_down"
+      ],
+      [
+        "toggle_retarder_mode"
+      ],
+      [
+        "mi5_ac_liga"
+      ],
+      [
+        "mi5_ac_vent_mais"
+      ],
+      [
+        "mi5_ac_vent_menos"
+      ],
+      [
+        "mi5_ac_vent_ciclo"
+      ],
+      [
+        "mi5_ac_temp_mais"
+      ],
+      [
+        "mi5_ac_temp_menos"
+      ],
+      [
+        "mi5_ac_gelar"
+      ],
+      [
+        "mi5_ac_recirc"
+      ],
+      [
+        "mi5_luz_salao"
+      ],
+      [
+        "mi5_luz_salao1"
+      ],
+      [
+        "mi5_luz_salao2"
+      ],
+      [
+        "mi5_luz_salao3"
+      ],
+      [
+        "mi5_luz_motorista"
+      ],
+      [
+        "mi5_ventilador"
+      ],
+      [
+        "mi5_limpador_ciclo"
+      ],
+      [
+        "mi5_limpador_borrifar"
+      ],
+      [
+        "mi5_letreiro_proximo"
+      ],
+      [
+        "mi5_letreiro_anterior"
+      ],
+      [
+        "mi5_letreiro_ok"
+      ],
+      [
+        "mi5_letreiro_cancelar"
+      ],
+      [
+        "mi5_letreiro_liga"
+      ]
+    ]
+  },
+  "mi5_o500u_letreiro_led": {
+    "information": {
+      "authors": "conversao local Millenium V",
+      "name": "Letreiro de LED Mobitec (linha e destino)",
+      "value": 6500
+    },
+    "slotType": "mi5_o500u_letreiro",
+    "controller": [
+      [
+        "fileName"
+      ],
+      [
+        "mi5_letreiro",
+        {
+          "arquivoLinhas": "vehicles/mi5_o500u/letreiro/linhas.json",
+          "frenteMaterial": "@mi5_led_frente",
+          "frenteHtml": "local://local/vehicles/mi5_o500u/display/led_frente.html",
+          "trasMaterial": "@mi5_led_tras",
+          "trasHtml": "local://local/vehicles/mi5_o500u/display/led_tras.html",
+          "icuMaterial": "@mi5_icu",
+          "icuHtml": "local://local/vehicles/mi5_o500u/display/icu402.html",
+          "somBip": "file:>vehicles>mi5_o500u>sounds>mi5_ac_bip.ogg",
+          "bipNode": "sp1ll"
+        }
+      ]
+    ],
+    "flexbodies": [
+      [
+        "mesh",
+        "[group]:",
+        "nonFlexMaterials"
+      ],
+      [
+        "mi5_led_frente",
+        [
+          "mi5_o500u_frame",
+          "mi5_o500u_frame_upper",
+          "mi5_o500u_side_L",
+          "mi5_o500u_side_R",
+          "mi5_o500u_frontpanel",
+          "mi5_o500u_roof",
+          "mi5_o500u_interior"
+        ],
+        []
+      ],
+      [
+        "mi5_led_tras",
+        [
+          "mi5_o500u_frame",
+          "mi5_o500u_frame_upper",
+          "mi5_o500u_side_L",
+          "mi5_o500u_side_R",
+          "mi5_o500u_frontpanel",
+          "mi5_o500u_roof",
+          "mi5_o500u_interior"
+        ],
+        []
+      ],
+      [
+        "mi5_icu_tela",
+        [
+          "mi5_o500u_frame",
+          "mi5_o500u_frame_upper",
+          "mi5_o500u_side_L",
+          "mi5_o500u_side_R",
+          "mi5_o500u_frontpanel",
+          "mi5_o500u_roof",
+          "mi5_o500u_interior"
+        ],
+        []
+      ]
+    ],
+    "triggers2": [
+      [
+        "id",
+        "idRef:",
+        "idX:",
+        "idY:",
+        "type",
+        "size",
+        "baseRotation",
+        "rotation",
+        "translation",
+        "baseTranslation"
+      ],
+      [
+        "mi5_icu402_up",
+        "sp1ll",
+        "sp1rr",
+        "sp3ll",
+        "box",
+        {
+          "x": 0.014,
+          "y": 0.012,
+          "z": 0.012
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0.1464,
+          "y": 0.3832,
+          "z": 0.4863
+        },
+        {
+          "color": [
+            1,
+            0.7,
+            0.1,
+            0.35
+          ],
+          "label": "Linha seguinte"
+        }
+      ],
+      [
+        "mi5_icu402_right",
+        "sp1ll",
+        "sp1rr",
+        "sp3ll",
+        "box",
+        {
+          "x": 0.014,
+          "y": 0.012,
+          "z": 0.012
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0.2102,
+          "y": 0.3831,
+          "z": 0.4859
+        },
+        {
+          "color": [
+            1,
+            0.7,
+            0.1,
+            0.35
+          ],
+          "label": "Linha seguinte"
+        }
+      ],
+      [
+        "mi5_icu402_down",
+        "sp1ll",
+        "sp1rr",
+        "sp3ll",
+        "box",
+        {
+          "x": 0.014,
+          "y": 0.012,
+          "z": 0.012
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0.1943,
+          "y": 0.3831,
+          "z": 0.486
+        },
+        {
+          "color": [
+            1,
+            0.7,
+            0.1,
+            0.35
+          ],
+          "label": "Linha anterior"
+        }
+      ],
+      [
+        "mi5_icu402_left",
+        "sp1ll",
+        "sp1rr",
+        "sp3ll",
+        "box",
+        {
+          "x": 0.014,
+          "y": 0.012,
+          "z": 0.012
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0.1305,
+          "y": 0.3833,
+          "z": 0.4865
+        },
+        {
+          "color": [
+            1,
+            0.7,
+            0.1,
+            0.35
+          ],
+          "label": "Linha anterior"
+        }
+      ],
+      [
+        "mi5_icu402_ok",
+        "sp1ll",
+        "sp1rr",
+        "sp3ll",
+        "box",
+        {
+          "x": 0.014,
+          "y": 0.012,
+          "z": 0.012
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0.1624,
+          "y": 0.3832,
+          "z": 0.4862
+        },
+        {
+          "color": [
+            1,
+            0.7,
+            0.1,
+            0.35
+          ],
+          "label": "Confirmar linha"
+        }
+      ],
+      [
+        "mi5_icu402_cancel",
+        "sp1ll",
+        "sp1rr",
+        "sp3ll",
+        "box",
+        {
+          "x": 0.014,
+          "y": 0.012,
+          "z": 0.012
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0.1783,
+          "y": 0.3832,
+          "z": 0.4861
+        },
+        {
+          "color": [
+            1,
+            0.7,
+            0.1,
+            0.35
+          ],
+          "label": "Cancelar"
+        }
+      ],
+      [
+        "mi5_bt_letreiro",
+        "sm1ll",
+        "sm1rr",
+        "sm2ll",
+        "box",
+        {
+          "x": 0.017,
+          "y": 0.012,
+          "z": 0.012
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 1.1484,
+          "y": 0.4104,
+          "z": 0.2187
+        },
+        {
+          "color": [
+            1,
+            0.7,
+            0.1,
+            0.35
+          ],
+          "label": "Letreiro liga/desliga"
+        }
+      ]
+    ],
+    "triggerEventLinks2": [
+      [
+        "triggerId:triggers2",
+        "triggerInput",
+        "inputAction"
+      ],
+      [
+        "mi5_icu402_up",
+        "action0",
+        "mi5_letreiro_proximo"
+      ],
+      [
+        "mi5_icu402_right",
+        "action0",
+        "mi5_letreiro_proximo"
+      ],
+      [
+        "mi5_icu402_down",
+        "action0",
+        "mi5_letreiro_anterior"
+      ],
+      [
+        "mi5_icu402_left",
+        "action0",
+        "mi5_letreiro_anterior"
+      ],
+      [
+        "mi5_icu402_ok",
+        "action0",
+        "mi5_letreiro_ok"
+      ],
+      [
+        "mi5_icu402_cancel",
+        "action0",
+        "mi5_letreiro_cancelar"
+      ],
+      [
+        "mi5_bt_letreiro",
+        "action0",
+        "mi5_letreiro_liga"
+      ]
+    ],
+    "actionsEnabled": [
+      [
+        "id"
+      ],
+      [
+        "max_rideHeight"
+      ],
+      [
+        "default_rideHeight"
+      ],
+      [
+        "toggle_kneel"
+      ],
+      [
+        "toggle_doors"
+      ],
+      [
+        "toggle_doors_left"
+      ],
+      [
+        "setGearR"
+      ],
+      [
+        "setGearD"
+      ],
+      [
+        "retarder_up"
+      ],
+      [
+        "retarder_down"
+      ],
+      [
+        "toggle_retarder_mode"
+      ],
+      [
+        "mi5_ac_liga"
+      ],
+      [
+        "mi5_ac_vent_mais"
+      ],
+      [
+        "mi5_ac_vent_menos"
+      ],
+      [
+        "mi5_ac_vent_ciclo"
+      ],
+      [
+        "mi5_ac_temp_mais"
+      ],
+      [
+        "mi5_ac_temp_menos"
+      ],
+      [
+        "mi5_ac_gelar"
+      ],
+      [
+        "mi5_ac_recirc"
+      ],
+      [
+        "mi5_luz_salao"
+      ],
+      [
+        "mi5_luz_salao1"
+      ],
+      [
+        "mi5_luz_salao2"
+      ],
+      [
+        "mi5_luz_salao3"
+      ],
+      [
+        "mi5_luz_motorista"
+      ],
+      [
+        "mi5_ventilador"
+      ],
+      [
+        "mi5_limpador_ciclo"
+      ],
+      [
+        "mi5_limpador_borrifar"
+      ],
+      [
+        "mi5_letreiro_proximo"
+      ],
+      [
+        "mi5_letreiro_anterior"
+      ],
+      [
+        "mi5_letreiro_ok"
+      ],
+      [
+        "mi5_letreiro_cancelar"
+      ],
+      [
+        "mi5_letreiro_liga"
+      ]
+    ]
+  },
+  "mi5_o500u_letreiro_fixo": {
+    "information": {
+      "authors": "conversao local Millenium V",
+      "name": "Letreiro fixo (MILLENIUM V / modelo)",
+      "value": 0
+    },
+    "slotType": "mi5_o500u_letreiro"
+  },
+  "mi5_o500u_cabine_sptrans": {
+    "information": {
+      "authors": "conversao local Millenium V; ideias do Capsule (CYCJoseph)",
+      "name": "Comandos e iluminacao da cabine (padrao SPTrans)",
+      "value": 2500
+    },
+    "slotType": "mi5_o500u_cabine",
+    "variables": [
+      [
+        "name",
+        "type",
+        "unit",
+        "category",
+        "default",
+        "min",
+        "max",
+        "title",
+        "description"
+      ],
+      [
+        "$mi5_limitador",
+        "range",
+        "km/h",
+        "Cabine",
+        0,
+        0,
+        90,
+        "Limitador de velocidade",
+        "Corta o acelerador acima desta velocidade (0 = desligado)",
+        {
+          "stepDis": 5
+        }
+      ]
+    ],
+    "controller": [
+      [
+        "fileName"
+      ],
+      [
+        "mi5_cabine",
+        {
+          "limitadorKmh": "$mi5_limitador",
+          "portaNodes": [
+            "sp3rr",
+            "sm15rr"
+          ],
+          "portaNodesL": [
+            "sp7ll",
+            "sp9ll"
+          ],
+          "bipPorta": "file:>vehicles>mi5_o500u>sounds>mi5_porta_bip.ogg",
+          "ventiladorNode": "sp1ll",
+          "somVentilador": "vehicles/mi5_o500u/sounds/mi5_ventilador.ogg",
+          "cliqueNode": "gp1r",
+          "monitorMaterial": "@mi5_monitor",
+          "monitorHtml": "local://local/vehicles/mi5_o500u/display/monitor.html",
+          "multiplexMaterial": "@mi5_multiplex",
+          "multiplexHtml": "local://local/vehicles/mi5_o500u/display/multiplex.html"
+        }
+      ]
+    ],
+    "flexbodies": [
+      [
+        "mesh",
+        "[group]:",
+        "nonFlexMaterials"
+      ],
+      [
+        "mi5_monitor_tela",
+        [
+          "mi5_o500u_frame",
+          "mi5_o500u_frame_upper",
+          "mi5_o500u_side_L",
+          "mi5_o500u_side_R",
+          "mi5_o500u_frontpanel",
+          "mi5_o500u_roof",
+          "mi5_o500u_interior"
+        ],
+        []
+      ],
+      [
+        "mi5_multiplex_tela",
+        [
+          "mi5_o500u_frame",
+          "mi5_o500u_frame_upper",
+          "mi5_o500u_side_L",
+          "mi5_o500u_side_R",
+          "mi5_o500u_frontpanel",
+          "mi5_o500u_roof",
+          "mi5_o500u_interior"
+        ],
+        []
+      ]
+    ],
+    "props": [
+      [
+        "func",
+        "mesh",
+        "idRef:",
+        "idX:",
+        "idY:",
+        "baseRotation",
+        "rotation",
+        "translation",
+        "min",
+        "max",
+        "offset",
+        "multiplier"
+      ],
+      {
+        "lightInnerAngle": 0,
+        "lightOuterAngle": 150,
+        "lightBrightness": 0.42,
+        "lightRange": 3.4,
+        "lightColor": {
+          "r": 255,
+          "g": 247,
+          "b": 232,
+          "a": 255
+        },
+        "lightAttenuation": {
+          "x": 0,
+          "y": 1,
+          "z": 1
+        },
+        "lightCastShadows": false,
+        "flareName": "",
+        "flareScale": 0,
+        "cookieName": "",
+        "texSize": 256,
+        "shadowSoftness": 0.5
+      },
+      [
+        "mi5_salao1",
+        "POINTLIGHT",
+        "fm3r",
+        "fm3l",
+        "fm5r",
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        0,
+        0,
+        0,
+        1,
+        {
+          "baseTranslationGlobal": {
+            "x": 0,
+            "y": -4.55,
+            "z": 2.95
+          }
+        }
+      ],
+      [
+        "mi5_salao1",
+        "POINTLIGHT",
+        "fm3r",
+        "fm3l",
+        "fm5r",
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        0,
+        0,
+        0,
+        1,
+        {
+          "baseTranslationGlobal": {
+            "x": 0,
+            "y": -3.25,
+            "z": 2.95
+          }
+        }
+      ],
+      [
+        "mi5_salao2",
+        "POINTLIGHT",
+        "fm3r",
+        "fm3l",
+        "fm5r",
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        0,
+        0,
+        0,
+        1,
+        {
+          "baseTranslationGlobal": {
+            "x": 0,
+            "y": -0.95,
+            "z": 2.95
+          }
+        }
+      ],
+      [
+        "mi5_salao2",
+        "POINTLIGHT",
+        "fm3r",
+        "fm3l",
+        "fm5r",
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        0,
+        0,
+        0,
+        1,
+        {
+          "baseTranslationGlobal": {
+            "x": 0,
+            "y": 0.95,
+            "z": 2.95
+          }
+        }
+      ],
+      [
+        "mi5_salao3",
+        "POINTLIGHT",
+        "fm3r",
+        "fm3l",
+        "fm5r",
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        0,
+        0,
+        0,
+        1,
+        {
+          "baseTranslationGlobal": {
+            "x": 0,
+            "y": 2.65,
+            "z": 2.95
+          }
+        }
+      ],
+      [
+        "mi5_salao3",
+        "POINTLIGHT",
+        "fm3r",
+        "fm3l",
+        "fm5r",
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        0,
+        0,
+        0,
+        1,
+        {
+          "baseTranslationGlobal": {
+            "x": 0,
+            "y": 4.3,
+            "z": 2.95
+          }
+        }
+      ],
+      {
+        "lightBrightness": 0.1,
+        "lightRange": 1.3,
+        "lightColor": {
+          "r": 255,
+          "g": 236,
+          "b": 205,
+          "a": 255
+        }
+      },
+      [
+        "mi5_luz_motorista",
+        "POINTLIGHT",
+        "fm3r",
+        "fm3l",
+        "fm5r",
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        0,
+        0,
+        0,
+        1,
+        {
+          "baseTranslationGlobal": {
+            "x": 0.85,
+            "y": -5.15,
+            "z": 2.7
+          }
+        }
+      ],
+      [
+        "mi5_ventilador_ang",
+        "mi5_ventilador_helice",
+        "fm3r",
+        "fm3l",
+        "fm5r",
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        -1,
+        361,
+        0,
+        1,
+        {
+          "baseTranslationGlobal": {
+            "x": 1.03994,
+            "y": -5.56475,
+            "z": 2.46741
+          },
+          "baseRotationGlobal": {
+            "x": 38.6597,
+            "y": 0,
+            "z": -22.7686
+          }
+        }
+      ]
+    ],
+    "glowMap": {
+      "mi5_luz_salao1": {
+        "simpleFunction": "mi5_salao1",
+        "off": "mi5_luz_salao1",
+        "on": "mi5_luz_salao1_on"
+      },
+      "mi5_luz_salao2": {
+        "simpleFunction": "mi5_salao2",
+        "off": "mi5_luz_salao2",
+        "on": "mi5_luz_salao2_on"
+      },
+      "mi5_luz_salao3": {
+        "simpleFunction": "mi5_salao3",
+        "off": "mi5_luz_salao3",
+        "on": "mi5_luz_salao3_on"
+      },
+      "mi5_luz_porta": {
+        "simpleFunction": "mi5_luz_porta",
+        "off": "mi5_luz_porta",
+        "on": "mi5_luz_porta_on"
+      },
+      "mi5_luz_motorista": {
+        "simpleFunction": "mi5_luz_motorista",
+        "off": "mi5_luz_motorista",
+        "on": "mi5_luz_motorista_on"
+      },
+      "mi5_led_alerta": {
+        "simpleFunction": "hazard",
+        "off": "mi5_led_alerta",
+        "on": "mi5_led_alerta_on"
+      },
+      "mi5_led_letreiro": {
+        "simpleFunction": "mi5_letreiro",
+        "off": "mi5_led_letreiro",
+        "on": "mi5_led_letreiro_on"
+      },
+      "mi5_led_desemb": {
+        "simpleFunction": "mi5_led_desemb",
+        "off": "mi5_led_desemb",
+        "on": "mi5_led_desemb_on"
+      },
+      "mi5_led_exaustores": {
+        "simpleFunction": "mi5_ac",
+        "off": "mi5_led_exaustores",
+        "on": "mi5_led_exaustores_on"
+      },
+      "mi5_led_cadeirante": {
+        "simpleFunction": "kneel",
+        "off": "mi5_led_cadeirante",
+        "on": "mi5_led_cadeirante_on"
+      }
+    },
+    "triggers2": [
+      [
+        "id",
+        "idRef:",
+        "idX:",
+        "idY:",
+        "type",
+        "size",
+        "baseRotation",
+        "rotation",
+        "translation",
+        "baseTranslation"
+      ],
+      [
+        "mi5_bt_salao1",
+        "sm1ll",
+        "sm1rr",
+        "sm2ll",
+        "box",
+        {
+          "x": 0.017,
+          "y": 0.012,
+          "z": 0.012
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 1.1091,
+          "y": 0.3919,
+          "z": 0.222
+        },
+        {
+          "color": [
+            0.2,
+            0.8,
+            1,
+            0.35
+          ],
+          "label": "Luz do salao (frente)"
+        }
+      ],
+      [
+        "mi5_bt_salao2",
+        "sm1ll",
+        "sm1rr",
+        "sm2ll",
+        "box",
+        {
+          "x": 0.017,
+          "y": 0.012,
+          "z": 0.012
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 1.0893,
+          "y": 0.3842,
+          "z": 0.2203
+        },
+        {
+          "color": [
+            0.2,
+            0.8,
+            1,
+            0.35
+          ],
+          "label": "Luz do salao (meio)"
+        }
+      ],
+      [
+        "mi5_bt_salao3",
+        "sm1ll",
+        "sm1rr",
+        "sm2ll",
+        "box",
+        {
+          "x": 0.017,
+          "y": 0.012,
+          "z": 0.012
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 1.0689,
+          "y": 0.3751,
+          "z": 0.2208
+        },
+        {
+          "color": [
+            0.2,
+            0.8,
+            1,
+            0.35
+          ],
+          "label": "Luz do salao (fundo)"
+        }
+      ],
+      [
+        "mi5_bt_luzmot",
+        "sm1ll",
+        "sm1rr",
+        "sm2ll",
+        "box",
+        {
+          "x": 0.017,
+          "y": 0.012,
+          "z": 0.012
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 1.1283,
+          "y": 0.4019,
+          "z": 0.2188
+        },
+        {
+          "color": [
+            0.2,
+            0.8,
+            1,
+            0.35
+          ],
+          "label": "Luz do motorista"
+        }
+      ],
+      [
+        "mi5_bt_ventmot",
+        "sm1ll",
+        "sm1rr",
+        "sm2ll",
+        "box",
+        {
+          "x": 0.017,
+          "y": 0.012,
+          "z": 0.012
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 1.1255,
+          "y": 0.4082,
+          "z": 0.2028
+        },
+        {
+          "color": [
+            0.2,
+            0.8,
+            1,
+            0.35
+          ],
+          "label": "Ventilador do motorista"
+        }
+      ],
+      [
+        "mi5_bt_alerta",
+        "sm1ll",
+        "sm1rr",
+        "sm2ll",
+        "sphere",
+        0.02,
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0.9529,
+          "y": 0.2616,
+          "z": 0.341
+        },
+        {
+          "color": [
+            1,
+            0.2,
+            0.1,
+            0.35
+          ],
+          "label": "Pisca-alerta"
+        }
+      ],
+      [
+        "mi5_bt_suspup",
+        "sm1ll",
+        "sm1rr",
+        "sm2ll",
+        "box",
+        {
+          "x": 0.03,
+          "y": 0.02,
+          "z": 0.012
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 1.0216,
+          "y": 0.2858,
+          "z": 0.343
+        },
+        {
+          "color": [
+            0.2,
+            0.8,
+            1,
+            0.35
+          ],
+          "label": "Elevar suspensao"
+        }
+      ],
+      [
+        "mi5_bt_suspdw",
+        "sm1ll",
+        "sm1rr",
+        "sm2ll",
+        "box",
+        {
+          "x": 0.03,
+          "y": 0.02,
+          "z": 0.012
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 1.019,
+          "y": 0.2902,
+          "z": 0.329
+        },
+        {
+          "color": [
+            0.2,
+            0.8,
+            1,
+            0.35
+          ],
+          "label": "Ajoelhar"
+        }
+      ],
+      [
+        "mi5_bt_porta1",
+        "sm1ll",
+        "sm1rr",
+        "sm2ll",
+        "sphere",
+        0.016,
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 1.0643,
+          "y": 0.5427,
+          "z": -0.0348
+        },
+        {
+          "color": [
+            0.2,
+            0.8,
+            1,
+            0.35
+          ],
+          "label": "Portas (lado direito)"
+        }
+      ],
+      [
+        "mi5_bt_porta2",
+        "sm1ll",
+        "sm1rr",
+        "sm2ll",
+        "sphere",
+        0.016,
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 1.0043,
+          "y": 0.5191,
+          "z": -0.0287
+        },
+        {
+          "color": [
+            0.2,
+            0.8,
+            1,
+            0.35
+          ],
+          "label": "Portas (lado direito)"
+        }
+      ],
+      [
+        "mi5_bt_porta_esq",
+        "sm1ll",
+        "sm1rr",
+        "sm2ll",
+        "sphere",
+        0.016,
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0.2446,
+          "y": 0.325,
+          "z": 0.2035
+        },
+        {
+          "color": [
+            0.2,
+            0.8,
+            1,
+            0.35
+          ],
+          "label": "Portas esquerdas (BRT)"
+        }
+      ],
+      [
+        "mi5_bt_trava_dif",
+        "sm1ll",
+        "sm1rr",
+        "sm2ll",
+        "box",
+        {
+          "x": 0.017,
+          "y": 0.012,
+          "z": 0.012
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 1.0718,
+          "y": 0.3688,
+          "z": 0.2367
+        },
+        {
+          "color": [
+            1,
+            0.75,
+            0.1,
+            0.35
+          ],
+          "label": "Trava do diferencial"
+        }
+      ],
+      [
+        "mi5_ventilador",
+        "sp1ll",
+        "sp1rr",
+        "sp3ll",
+        "sphere",
+        0.07,
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0.1838,
+          "y": 0.3133,
+          "z": 0.3523
+        },
+        {
+          "color": [
+            0.2,
+            0.8,
+            1,
+            0.35
+          ],
+          "label": "Ventilador do motorista"
+        }
+      ]
+    ],
+    "triggerEventLinks2": [
+      [
+        "triggerId:triggers2",
+        "triggerInput",
+        "inputAction"
+      ],
+      [
+        "mi5_bt_salao1",
+        "action0",
+        "mi5_luz_salao1"
+      ],
+      [
+        "mi5_bt_salao2",
+        "action0",
+        "mi5_luz_salao2"
+      ],
+      [
+        "mi5_bt_salao3",
+        "action0",
+        "mi5_luz_salao3"
+      ],
+      [
+        "mi5_bt_luzmot",
+        "action0",
+        "mi5_luz_motorista"
+      ],
+      [
+        "mi5_bt_ventmot",
+        "action0",
+        "mi5_ventilador"
+      ],
+      [
+        "mi5_bt_alerta",
+        "action0",
+        "common:toggle_hazard_signal"
+      ],
+      [
+        "mi5_bt_suspup",
+        "action0",
+        "max_rideHeight"
+      ],
+      [
+        "mi5_bt_suspdw",
+        "action0",
+        "toggle_kneel"
+      ],
+      [
+        "mi5_bt_porta1",
+        "action0",
+        "toggle_doors"
+      ],
+      [
+        "mi5_bt_porta2",
+        "action0",
+        "toggle_doors"
+      ],
+      [
+        "mi5_bt_porta_esq",
+        "action0",
+        "toggle_doors_left"
+      ],
+      [
+        "mi5_bt_trava_dif",
+        "action0",
+        "common:toggleDiffMode"
+      ],
+      [
+        "mi5_ventilador",
+        "action0",
+        "mi5_ventilador"
+      ]
+    ],
+    "actionsEnabled": [
+      [
+        "id"
+      ],
+      [
+        "max_rideHeight"
+      ],
+      [
+        "default_rideHeight"
+      ],
+      [
+        "toggle_kneel"
+      ],
+      [
+        "toggle_doors"
+      ],
+      [
+        "toggle_doors_left"
+      ],
+      [
+        "setGearR"
+      ],
+      [
+        "setGearD"
+      ],
+      [
+        "retarder_up"
+      ],
+      [
+        "retarder_down"
+      ],
+      [
+        "toggle_retarder_mode"
+      ],
+      [
+        "mi5_ac_liga"
+      ],
+      [
+        "mi5_ac_vent_mais"
+      ],
+      [
+        "mi5_ac_vent_menos"
+      ],
+      [
+        "mi5_ac_vent_ciclo"
+      ],
+      [
+        "mi5_ac_temp_mais"
+      ],
+      [
+        "mi5_ac_temp_menos"
+      ],
+      [
+        "mi5_ac_gelar"
+      ],
+      [
+        "mi5_ac_recirc"
+      ],
+      [
+        "mi5_luz_salao"
+      ],
+      [
+        "mi5_luz_salao1"
+      ],
+      [
+        "mi5_luz_salao2"
+      ],
+      [
+        "mi5_luz_salao3"
+      ],
+      [
+        "mi5_luz_motorista"
+      ],
+      [
+        "mi5_ventilador"
+      ],
+      [
+        "mi5_limpador_ciclo"
+      ],
+      [
+        "mi5_limpador_borrifar"
+      ],
+      [
+        "mi5_letreiro_proximo"
+      ],
+      [
+        "mi5_letreiro_anterior"
+      ],
+      [
+        "mi5_letreiro_ok"
+      ],
+      [
+        "mi5_letreiro_cancelar"
+      ],
+      [
+        "mi5_letreiro_liga"
+      ]
+    ]
+  }
+}

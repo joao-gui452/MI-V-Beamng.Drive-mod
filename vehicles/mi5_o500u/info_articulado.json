@@ -1,0 +1,10 @@
+{
+  "Configuration": "O 500 UA - Articulado 18,5 m (A)",
+  "Description": "Millenium V articulado sobre chassi Mercedes-Benz O 500 UA: motor traseiro OM 457 LA 360 cv (pusher), ZF EcoLife 6 marchas, eixo intermediario ZF AVN 132, junta giratoria com controle anti-L (ATC) e fole. Proporcoes do articulado do LC3D: 3 portas a direita e 3 portas BRT a esquerda. Sem passageiros.",
+  "Transmission": "Automatic",
+  "Drivetrain": "RWD",
+  "Fuel Type": "Diesel",
+  "Config Type": "Factory",
+  "defaultPaintName1": "White",
+  "Value": 520000
+}

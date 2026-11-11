@@ -1,0 +1,31 @@
+{
+  "mi5_vidro_quebrado": {
+    "name": "mi5_vidro_quebrado",
+    "mapTo": "mi5_vidro_quebrado",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/citybus/citybus_glass_dmg_b.color.png",
+        "normalMap": "/vehicles/citybus/citybus_glass_dmg_n.normal.png",
+        "opacityMap": "/vehicles/citybus/citybus_glass_dmg_o.data.png",
+        "metallicFactor": 1,
+        "roughnessFactor": 0.064,
+        "pixelSpecular": true
+      },
+      {},
+      {},
+      {}
+    ],
+    "alphaRef": 20,
+    "alphaTest": true,
+    "castShadows": false,
+    "doubleSided": false,
+    "dynamicCubemap": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "translucent": true,
+    "translucentBlendOp": "PreMulAlpha",
+    "translucentRecvShadows": true,
+    "version": 1.5
+  }
+}

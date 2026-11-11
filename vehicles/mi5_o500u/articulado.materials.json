@@ -1,0 +1,827 @@
+{
+  "mi5a_quadro": {
+    "name": "mi5a_quadro",
+    "mapTo": "mi5a_quadro",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.06,
+          0.06,
+          0.065,
+          1
+        ],
+        "roughnessFactor": 0.55,
+        "metallicFactor": 0.3,
+        "useAnisotropic": true
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5a_lc_sanfona": {
+    "name": "mi5a_lc_sanfona",
+    "mapTo": "mi5a_lc_sanfona",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.7,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/sanfona.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5a_lc_assoalho": {
+    "name": "mi5a_lc_assoalho",
+    "mapTo": "mi5a_lc_assoalho",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.7,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/assoalho.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5a_lc_bakecinzafinal": {
+    "name": "mi5a_lc_bakecinzafinal",
+    "mapTo": "mi5a_lc_bakecinzafinal",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.7,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/bakecinzafinal.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "alphaTest": true,
+    "alphaRef": 100
+  },
+  "mi5a_lc_divisoria_articulacao": {
+    "name": "mi5a_lc_divisoria_articulacao",
+    "mapTo": "mi5a_lc_divisoria_articulacao",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.7,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/divisoria_articulacao.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5a_lc_millennium_base": {
+    "name": "mi5a_lc_millennium_base",
+    "mapTo": "mi5a_lc_millennium_base",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.45,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/millennium_base.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5a_lc_bancos_plastico": {
+    "name": "mi5a_lc_bancos_plastico",
+    "mapTo": "mi5a_lc_bancos_plastico",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.7,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/bancos_plastico.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5a_lc_bancomi5": {
+    "name": "mi5a_lc_bancomi5",
+    "mapTo": "mi5a_lc_bancomi5",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.7,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/bancomi5.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5a_lc_caixas_portas": {
+    "name": "mi5a_lc_caixas_portas",
+    "mapTo": "mi5a_lc_caixas_portas",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.7,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/caixas_portas.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "alphaTest": true,
+    "alphaRef": 100
+  },
+  "mi5a_lc_retrovisores_portas": {
+    "name": "mi5a_lc_retrovisores_portas",
+    "mapTo": "mi5a_lc_retrovisores_portas",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.7,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/retrovisores_portas.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5a_lc_faixa3m": {
+    "name": "mi5a_lc_faixa3m",
+    "mapTo": "mi5a_lc_faixa3m",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.7,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/faixa3m.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5a_lc_bakefosco": {
+    "name": "mi5a_lc_bakefosco",
+    "mapTo": "mi5a_lc_bakefosco",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.7,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/bakefosco.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "alphaTest": true,
+    "alphaRef": 100
+  },
+  "mi5a_lc_millennium_base2": {
+    "name": "mi5a_lc_millennium_base2",
+    "mapTo": "mi5a_lc_millennium_base2",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.45,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/millennium_base2.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5a_lc_piso": {
+    "name": "mi5a_lc_piso",
+    "mapTo": "mi5a_lc_piso",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.7,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/piso.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5a_lc_vidro_fosco": {
+    "name": "mi5a_lc_vidro_fosco",
+    "mapTo": "mi5a_lc_vidro_fosco",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.1,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/vidro_fosco.color.png",
+        "opacityFactor": 0.35
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "translucent": true,
+    "translucentBlendOp": "PreMulAlpha"
+  },
+  "mi5a_lc_lanternasvipv": {
+    "name": "mi5a_lc_lanternasvipv",
+    "mapTo": "mi5a_lc_lanternasvipv",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.7,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/lanternasvipv.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "alphaTest": true,
+    "alphaRef": 100
+  },
+  "mi5a_lc_vidroclaro": {
+    "name": "mi5a_lc_vidroclaro",
+    "mapTo": "mi5a_lc_vidroclaro",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.1,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/vidroclaro.color.png",
+        "opacityFactor": 0.35
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "translucent": true,
+    "translucentBlendOp": "PreMulAlpha"
+  },
+  "mi5a_lc_adesivos": {
+    "name": "mi5a_lc_adesivos",
+    "mapTo": "mi5a_lc_adesivos",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.7,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/adesivos.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "alphaTest": true,
+    "alphaRef": 100
+  },
+  "mi5a_lc_vip_base": {
+    "name": "mi5a_lc_vip_base",
+    "mapTo": "mi5a_lc_vip_base",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.7,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/vip_base.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5a_lc_detalhes_bake": {
+    "name": "mi5a_lc_detalhes_bake",
+    "mapTo": "mi5a_lc_detalhes_bake",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.7,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/detalhes_bake.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5a_lc_bagulhosint": {
+    "name": "mi5a_lc_bagulhosint",
+    "mapTo": "mi5a_lc_bagulhosint",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.7,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/bagulhosint.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5a_lc_piso_tampas": {
+    "name": "mi5a_lc_piso_tampas",
+    "mapTo": "mi5a_lc_piso_tampas",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.7,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/piso_tampas.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5a_lc_bagulhosmep": {
+    "name": "mi5a_lc_bagulhosmep",
+    "mapTo": "mi5a_lc_bagulhosmep",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.7,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/bagulhosmep.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5a_lc_moedeiro": {
+    "name": "mi5a_lc_moedeiro",
+    "mapTo": "mi5a_lc_moedeiro",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.7,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/moedeiro.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5a_lc_catraca": {
+    "name": "mi5a_lc_catraca",
+    "mapTo": "mi5a_lc_catraca",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.7,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/catraca.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5a_lc_skin_traseira": {
+    "name": "mi5a_lc_skin_traseira",
+    "mapTo": "mi5a_lc_skin_traseira",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.3,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/skin_traseira.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5a_lc_295": {
+    "name": "mi5a_lc_295",
+    "mapTo": "mi5a_lc_295",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.7,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/295.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5a_lc_roda_dianteira": {
+    "name": "mi5a_lc_roda_dianteira",
+    "mapTo": "mi5a_lc_roda_dianteira",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.7,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/roda_dianteira.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5a_lc_roda_auxiliar": {
+    "name": "mi5a_lc_roda_auxiliar",
+    "mapTo": "mi5a_lc_roda_auxiliar",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.7,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/roda_auxiliar.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5a_lc_roda_de_tracao": {
+    "name": "mi5a_lc_roda_de_tracao",
+    "mapTo": "mi5a_lc_roda_de_tracao",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.7,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/lc3d/roda_de_tracao.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  }
+}

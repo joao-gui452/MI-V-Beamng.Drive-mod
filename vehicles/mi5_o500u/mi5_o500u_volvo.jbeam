@@ -1,0 +1,2063 @@
+// Gerado por Mi5 MBB O500U Blend/tools/gen_volvo_jbeam.py a partir do mi5_o500u.jbeam.
+{
+  "mi5_o500u_engine_volvo_d8c": {
+    "information": {
+      "authors": "BeamNG (estrutura base); conversao local Millenium V; config Volvo",
+      "name": "Volvo D8C 7.7L - 250 cv (B250RLE)",
+      "value": 17500
+    },
+    "slotType": "mi5_o500u_engine",
+    "slots2": [
+      [
+        "name",
+        "allowTypes",
+        "denyTypes",
+        "default",
+        "description"
+      ],
+      [
+        "mi5_o500u_transmission",
+        [
+          "mi5_o500u_transmission"
+        ],
+        [],
+        "mi5_o500u_transmission_6A",
+        "Transmission"
+      ],
+      [
+        "mi5_o500u_radiator",
+        [
+          "mi5_o500u_radiator"
+        ],
+        [],
+        "mi5_o500u_radiator",
+        "Radiator"
+      ],
+      [
+        "mi5_o500u_engine_ecu",
+        [
+          "mi5_o500u_engine_ecu"
+        ],
+        [],
+        "mi5_o500u_engine_ecu",
+        "Engine Management",
+        {
+          "coreSlot": true
+        }
+      ],
+      [
+        "mi5_o500u_oilpan",
+        [
+          "mi5_o500u_oilpan"
+        ],
+        [],
+        "mi5_o500u_oilpan",
+        "Oil Pan",
+        {
+          "coreSlot": true
+        }
+      ],
+      [
+        "mi5_o500u_engine_internals",
+        [
+          "mi5_o500u_engine_internals"
+        ],
+        [],
+        "mi5_o500u_engine_internals",
+        "Engine Long Block",
+        {
+          "coreSlot": true
+        }
+      ],
+      [
+        "mi5_o500u_air_compressor",
+        [
+          "mi5_o500u_air_compressor"
+        ],
+        [],
+        "mi5_o500u_air_compressor",
+        "Air Compressor"
+      ],
+      [
+        "mi5_o500u_air_tank",
+        [
+          "mi5_o500u_air_tank"
+        ],
+        [],
+        "mi5_o500u_air_tank",
+        "Air Tank"
+      ],
+      [
+        "mi5_o500u_auxilliary_air_tank",
+        [
+          "mi5_o500u_auxilliary_air_tank"
+        ],
+        [],
+        "mi5_o500u_auxilliary_air_tank",
+        "Auxiliary Air Tank"
+      ],
+      [
+        "mi5_o500u_turbo",
+        [
+          "mi5_o500u_turbo"
+        ],
+        [],
+        "mi5_o500u_turbo_volvo_d8c",
+        "Turbocharger",
+        {
+          "coreSlot": true
+        }
+      ],
+      [
+        "skin_marca",
+        [
+          "skin_marca"
+        ],
+        [],
+        "mi5_o500u_marca_volvo",
+        "Emblemas, volante e painel"
+      ]
+    ],
+    "powertrain": [
+      [
+        "type",
+        "name",
+        "inputName",
+        "inputIndex"
+      ],
+      [
+        "combustionEngine",
+        "mainEngine",
+        "dummy",
+        0
+      ]
+    ],
+    "mainEngine": {
+      "torque": [
+        [
+          "rpm",
+          "torque"
+        ],
+        [
+          0,
+          0.0
+        ],
+        [
+          200,
+          265.8
+        ],
+        [
+          400,
+          334.8
+        ],
+        [
+          650,
+          382.4
+        ],
+        [
+          800,
+          448.6
+        ],
+        [
+          1000,
+          504.2
+        ],
+        [
+          1100,
+          503.4
+        ],
+        [
+          1400,
+          510.5
+        ],
+        [
+          1800,
+          523.5
+        ],
+        [
+          1900,
+          514.3
+        ],
+        [
+          2000,
+          497.0
+        ],
+        [
+          2100,
+          489.4
+        ],
+        [
+          2200,
+          484.9
+        ],
+        [
+          2400,
+          372.3
+        ],
+        [
+          2600,
+          196.8
+        ]
+      ],
+      "idleRPM": 650,
+      "maxRPM": 2400,
+      "inertia": 2.1,
+      "friction": 30,
+      "idleRPMRoughness": 75,
+      "revLimiterType": "soft",
+      "dynamicFriction": 0.3,
+      "engineBrakeTorque": 100,
+      "burnEfficiency": [
+        [
+          0,
+          0.2
+        ],
+        [
+          0.1,
+          0.25
+        ],
+        [
+          0.3,
+          0.32
+        ],
+        [
+          0.4,
+          0.46
+        ],
+        [
+          0.7,
+          0.44
+        ],
+        [
+          1,
+          0.42
+        ]
+      ],
+      "energyStorage": "mainTank",
+      "requiredEnergyType": "diesel",
+      "particulates": 0.15,
+      "instantAfterFireCoef": 0.0,
+      "sustainedAfterFireCoef": 0.0,
+      "thermalsEnabled": true,
+      "engineBlockMaterial": "iron",
+      "oilVolume": 25,
+      "engineBlockAirCoolingEfficiency": 70,
+      "maxTorqueRating": 3300,
+      "maxOverTorqueDamage": 1300,
+      "cylinderWallTemperatureDamageThreshold": 160,
+      "headGasketDamageThreshold": 1500000,
+      "pistonRingDamageThreshold": 1500000,
+      "connectingRodDamageThreshold": 1500000,
+      "torqueReactionNodes:": [
+        "en4l",
+        "en3l",
+        "en1r"
+      ],
+      "waterDamage": {
+        "[engineGroup]:": [
+          "intake"
+        ]
+      },
+      "radiator": {
+        "[engineGroup]:": [
+          "radiator"
+        ]
+      },
+      "engineBlock": {
+        "[engineGroup]:": [
+          "engine_block"
+        ]
+      },
+      "breakTriggerBeam": "engine",
+      "uiName": "Volvo D8C",
+      "soundConfig": "soundConfig",
+      "soundConfigExhaust": "soundConfigExhaust",
+      "starterSample": "event:>Engine>Starter>i6diesel_bus_eng",
+      "shutOffSampleEngine": "event:>Engine>Shutoff>i6diesel_bus_eng",
+      "starterVolume": 0.76,
+      "shutOffVolumeEngine": 0.76,
+      "starterThrottleKillTime": 1.3,
+      "idleRPMStartRate": 2,
+      "idleRPMStartCoef": 0.5,
+      "deformGroups": [
+        "mainEngine",
+        "mainEngine_intake",
+        "mainEngine_accessories"
+      ],
+      "deformGroups_oilPan": [
+        "oilpan_damage"
+      ]
+    },
+    "variables": [
+      [
+        "name",
+        "type",
+        "unit",
+        "category",
+        "default",
+        "min",
+        "max",
+        "title",
+        "description"
+      ],
+      [
+        "$somMotorVolvo",
+        "range",
+        "dB",
+        "Engine",
+        -5,
+        -15,
+        0,
+        "Volume do motor (Volvo D8C)",
+        "Volume do som do motor e do escape do B250RLE.",
+        {
+          "stepDis": 1
+        }
+      ],
+      [
+        "$somEstouro",
+        "range",
+        "dB",
+        "Engine",
+        3,
+        -12,
+        9,
+        "Estouro do diesel (Volvo D8C)",
+        "Ganho dos agudos do motor, onde fica o estouro da combustao. Mais = estouro mais aparente.",
+        {
+          "stepDis": 1
+        }
+      ]
+    ],
+    "soundConfig": {
+      "sampleName": "I6D_3_engine",
+      "mainGain": "$somMotorVolvo",
+      "onLoadGain": 1.0,
+      "offLoadGain": 0.7,
+      "maxLoadMix": 1.0,
+      "minLoadMix": 0.0,
+      "lowShelfGain": 0,
+      "lowShelfFreq": 160,
+      "highShelfGain": "$somEstouro",
+      "highShelfFreq": 2500,
+      "eqLowGain": 0,
+      "eqLowFreq": 250,
+      "eqLowWidth": 0.1,
+      "eqHighGain": 0,
+      "eqHighFreq": 1600,
+      "eqHighWidth": 0.1,
+      "fundamentalFrequencyCylinderCount": 6,
+      "eqFundamentalGain": 0
+    },
+    "soundConfigExhaust": {
+      "sampleName": "i6dt_12800cc_stock_2014_01_mn_exh",
+      "mainGain": "$somMotorVolvo",
+      "onLoadGain": 1.0,
+      "offLoadGain": 0.35,
+      "maxLoadMix": 1.0,
+      "minLoadMix": 0,
+      "lowShelfGain": 0,
+      "lowShelfFreq": 110,
+      "highShelfGain": 0,
+      "highShelfFreq": 3000,
+      "eqLowGain": 0,
+      "eqLowFreq": 120,
+      "eqLowWidth": 0.1,
+      "eqHighGain": 0,
+      "eqHighFreq": 2400,
+      "eqHighWidth": 0.1,
+      "fundamentalFrequencyCylinderCount": 6,
+      "eqFundamentalGain": 0
+    },
+    "vehicleController": {},
+    "nodes": [
+      [
+        "id",
+        "posX",
+        "posY",
+        "posZ"
+      ],
+      {
+        "selfCollision": true
+      },
+      {
+        "collision": true
+      },
+      {
+        "nodeWeight": 125
+      },
+      {
+        "frictionCoef": 0.5
+      },
+      {
+        "nodeMaterial": "|NM_METAL"
+      },
+      {
+        "group": "mi5_o500u_engine_L"
+      },
+      {
+        "engineGroup": "engine_block"
+      },
+      [
+        "en1l",
+        0.2304,
+        6.448894,
+        0.5145,
+        {
+          "chemEnergy": 1000,
+          "burnRate": 0.39,
+          "flashPoint": 700,
+          "specHeat": 0.1,
+          "selfIgnitionCoef": false,
+          "smokePoint": 600,
+          "baseTemp": "thermals",
+          "conductionRadius": 0.21
+        }
+      ],
+      [
+        "en2l",
+        0.2304,
+        5.377379,
+        0.4345,
+        {
+          "chemEnergy": 1000,
+          "burnRate": 0.39,
+          "flashPoint": 700,
+          "specHeat": 0.1,
+          "selfIgnitionCoef": false,
+          "smokePoint": 600,
+          "baseTemp": "thermals",
+          "conductionRadius": 0.21
+        }
+      ],
+      [
+        "en3l",
+        0.2304,
+        6.345615,
+        1.645761,
+        {
+          "chemEnergy": 1000,
+          "burnRate": 0.39,
+          "flashPoint": 700,
+          "specHeat": 0.1,
+          "selfIgnitionCoef": false,
+          "smokePoint": 600,
+          "baseTemp": "thermals",
+          "conductionRadius": 0.21
+        }
+      ],
+      [
+        "en4l",
+        0.2304,
+        5.274101,
+        1.558683,
+        {
+          "isExhaust": "mainEngine",
+          "chemEnergy": 1000,
+          "burnRate": 0.39,
+          "flashPoint": 700,
+          "specHeat": 0.1,
+          "selfIgnitionCoef": false,
+          "smokePoint": 600,
+          "baseTemp": "thermals",
+          "conductionRadius": 0.21
+        }
+      ],
+      {
+        "group": "mi5_o500u_engine_R"
+      },
+      [
+        "en1r",
+        -0.2304,
+        6.448894,
+        0.5145
+      ],
+      {
+        "engineGroup": [
+          "engine_block",
+          "exhaust_manifold"
+        ]
+      },
+      [
+        "en2r",
+        -0.2304,
+        5.377379,
+        0.4345
+      ],
+      {
+        "engineGroup": "engine_block"
+      },
+      [
+        "en3r",
+        -0.2304,
+        6.345615,
+        1.645761
+      ],
+      [
+        "en4r",
+        -0.2304,
+        5.274101,
+        1.558683
+      ],
+      {
+        "group": "mi5_o500u_engine_piping"
+      },
+      {
+        "nodeWeight": 2.5
+      },
+      [
+        "in0",
+        -0.7488,
+        5.829223,
+        1.69552,
+        {
+          "engineGroup": "intake"
+        }
+      ],
+      [
+        "ex0",
+        1.0176,
+        6.435984,
+        1.558683
+      ],
+      [
+        "ex6",
+        1.0176,
+        6.435984,
+        2.056271
+      ],
+      {
+        "engineGroup": ""
+      },
+      {
+        "selfCollision": true
+      },
+      {
+        "collision": true
+      },
+      {
+        "group": ""
+      }
+    ],
+    "beams": [
+      [
+        "id1:",
+        "id2:"
+      ],
+      {
+        "beamPrecompression": 1,
+        "beamType": "|NORMAL",
+        "beamLongBound": 1,
+        "beamShortBound": 1
+      },
+      {
+        "beamSpring": 20001000,
+        "beamDamp": 5000
+      },
+      {
+        "beamDeform": 250000,
+        "beamStrength": "FLT_MAX"
+      },
+      {
+        "deformGroup": "mainEngine",
+        "deformationTriggerRatio": 0.001
+      },
+      [
+        "en1r",
+        "en1l"
+      ],
+      [
+        "en1r",
+        "en2r"
+      ],
+      [
+        "en1r",
+        "en2l"
+      ],
+      [
+        "en1r",
+        "en3r"
+      ],
+      [
+        "en1r",
+        "en3l"
+      ],
+      [
+        "en1r",
+        "en4r"
+      ],
+      [
+        "en1r",
+        "en4l"
+      ],
+      [
+        "en1l",
+        "en2r"
+      ],
+      [
+        "en1l",
+        "en2l"
+      ],
+      [
+        "en1l",
+        "en3r"
+      ],
+      [
+        "en1l",
+        "en3l"
+      ],
+      [
+        "en1l",
+        "en4r"
+      ],
+      [
+        "en1l",
+        "en4l"
+      ],
+      [
+        "en2r",
+        "en2l"
+      ],
+      [
+        "en2r",
+        "en3r"
+      ],
+      [
+        "en2r",
+        "en3l"
+      ],
+      [
+        "en2r",
+        "en4r"
+      ],
+      [
+        "en2r",
+        "en4l"
+      ],
+      [
+        "en2l",
+        "en3r"
+      ],
+      [
+        "en2l",
+        "en3l"
+      ],
+      [
+        "en2l",
+        "en4r"
+      ],
+      [
+        "en2l",
+        "en4l"
+      ],
+      [
+        "en3r",
+        "en3l"
+      ],
+      [
+        "en3r",
+        "en4r"
+      ],
+      [
+        "en3r",
+        "en4l"
+      ],
+      [
+        "en3l",
+        "en4r"
+      ],
+      [
+        "en3l",
+        "en4l",
+        {
+          "isExhaust": "mainEngine"
+        }
+      ],
+      [
+        "en4r",
+        "en4l"
+      ],
+      {
+        "beamSpring": 4001000,
+        "beamDamp": 2500
+      },
+      {
+        "beamDeform": 50000,
+        "beamStrength": 295000
+      },
+      {
+        "deformGroup": "mainEngine_accessories",
+        "deformationTriggerRatio": 0.1
+      },
+      [
+        "en1l",
+        "fm18l",
+        {
+          "name": "engine",
+          "disableMeshBreaking": true,
+          "disableTriangleBreaking": true
+        }
+      ],
+      [
+        "en1r",
+        "fm18r",
+        {
+          "name": "engine",
+          "disableMeshBreaking": true,
+          "disableTriangleBreaking": true
+        }
+      ],
+      [
+        "en3r",
+        "fm18r"
+      ],
+      [
+        "en3l",
+        "fm18l"
+      ],
+      [
+        "en1r",
+        "fm18l"
+      ],
+      [
+        "en1l",
+        "fm18r"
+      ],
+      [
+        "en2l",
+        "fs16l"
+      ],
+      [
+        "en2r",
+        "fs16r"
+      ],
+      [
+        "en2l",
+        "fm16l"
+      ],
+      [
+        "en2r",
+        "fm16r"
+      ],
+      [
+        "en4l",
+        "fm16l"
+      ],
+      [
+        "en4r",
+        "fm16l"
+      ],
+      {
+        "beamSpring": 51000,
+        "beamDamp": 500
+      },
+      {
+        "beamDeform": 2000,
+        "beamStrength": 5000
+      },
+      {
+        "deformGroup": "mainEngine_turbo",
+        "deformationTriggerRatio": 0.01
+      },
+      [
+        "ex0",
+        "ex6",
+        {
+          "isExhaust": "mainEngine"
+        }
+      ],
+      [
+        "ex0",
+        "en3l",
+        {
+          "isExhaust": "mainEngine"
+        }
+      ],
+      [
+        "ex0",
+        "en4l"
+      ],
+      [
+        "ex0",
+        "en1l"
+      ],
+      {
+        "deformGroup": "mainEngine_piping",
+        "deformationTriggerRatio": 0.01
+      },
+      [
+        "ex6",
+        "en3l"
+      ],
+      [
+        "ex6",
+        "en4l"
+      ],
+      {
+        "beamDeform": 2000,
+        "beamStrength": 10000
+      },
+      {
+        "deformGroup": "mainEngine_intercooler",
+        "deformationTriggerRatio": 0.01
+      },
+      [
+        "en3r",
+        "in0"
+      ],
+      [
+        "en4r",
+        "in0"
+      ],
+      [
+        "en1r",
+        "in0"
+      ],
+      [
+        "en2r",
+        "in0"
+      ],
+      {
+        "deformGroup": "",
+        "deformationTriggerRatio": ""
+      },
+      {
+        "beamType": "|SUPPORT",
+        "beamLongBound": 5
+      },
+      {
+        "beamSpring": 10001000,
+        "beamDamp": 250
+      },
+      {
+        "beamDeform": 150000,
+        "beamStrength": 850000
+      },
+      {
+        "beamPrecompression": 0.8
+      },
+      [
+        "en4l",
+        "sm18r"
+      ],
+      [
+        "en4r",
+        "sm18l"
+      ],
+      [
+        "en2l",
+        "fm18r"
+      ],
+      [
+        "en2r",
+        "fm18l"
+      ],
+      [
+        "en1l",
+        "fm18ll"
+      ],
+      [
+        "en1r",
+        "fm18rr"
+      ],
+      [
+        "en2r",
+        "fm16rr"
+      ],
+      [
+        "en2l",
+        "fm16ll"
+      ],
+      [
+        "sp16l",
+        "en2r"
+      ],
+      [
+        "sp16r",
+        "en2l"
+      ],
+      [
+        "sp18l",
+        "en1r"
+      ],
+      [
+        "sp18r",
+        "en1l"
+      ],
+      {
+        "beamPrecompression": 1
+      },
+      {
+        "deformGroup": ""
+      },
+      {
+        "beamPrecompression": 1,
+        "beamType": "|NORMAL",
+        "beamLongBound": 1,
+        "beamShortBound": 1
+      }
+    ],
+    "triangles": [
+      [
+        "id1:",
+        "id2:",
+        "id3:"
+      ],
+      {
+        "dragCoef": 5.63
+      },
+      {
+        "groundModel": "metal"
+      },
+      {
+        "optional": true
+      },
+      [
+        "en1r",
+        "tra2r",
+        "en4r"
+      ],
+      [
+        "en4r",
+        "en3r",
+        "en1r"
+      ],
+      [
+        "en1r",
+        "en1l",
+        "tra2l"
+      ],
+      [
+        "tra2l",
+        "tra2r",
+        "en1r"
+      ],
+      [
+        "en3l",
+        "en1l",
+        "en1r"
+      ],
+      [
+        "en1r",
+        "en3r",
+        "en3l"
+      ],
+      [
+        "en4r",
+        "tra2r",
+        "tra2l"
+      ],
+      [
+        "tra2l",
+        "en4l",
+        "en4r"
+      ],
+      [
+        "en3r",
+        "en4r",
+        "en4l"
+      ],
+      [
+        "en4l",
+        "en3l",
+        "en3r"
+      ],
+      [
+        "tra2l",
+        "en1l",
+        "en3l"
+      ],
+      [
+        "en3l",
+        "en4l",
+        "tra2l"
+      ],
+      [
+        "tra2l",
+        "en1l",
+        "en4l"
+      ],
+      [
+        "en3l",
+        "en4l",
+        "en1l"
+      ],
+      {
+        "optional": false
+      },
+      {
+        "triangleType": "NONCOLLIDABLE"
+      },
+      [
+        "ex6",
+        "ex0",
+        "en3l"
+      ],
+      [
+        "en3r",
+        "in0",
+        "en4r"
+      ],
+      {
+        "triangleType": "NORMALTYPE"
+      },
+      {
+        "group": ""
+      }
+    ]
+  },
+  "mi5_o500u_turbo_volvo_d8c": {
+    "information": {
+      "authors": "BeamNG (estrutura base); conversao local Millenium V; config Volvo",
+      "name": "Turbo + intercooler Volvo D8C",
+      "value": 4200
+    },
+    "slotType": "mi5_o500u_turbo",
+    "turbocharger": {
+      "hissLoopEvent": "event:>Vehicle>Forced_Induction>turbo_bus_01>turbo_hiss",
+      "whineLoopEvent": "event:>Vehicle>Forced_Induction>turbo_bus_01>turbo_spin",
+      "bovEnabled": false,
+      "bovSoundVolumeCoef": 0.0,
+      "hissVolumePerPSI": 0.0,
+      "whineVolumePer10kRPM": 0.0,
+      "whinePitchPer10kRPM": 0.074,
+      "wastegateStart": 21,
+      "wastegateLimit": 22,
+      "maxExhaustPower": 12000,
+      "backPressureCoef": 6e-05,
+      "frictionCoef": 12,
+      "inertia": 10,
+      "damageThresholdTemperature": 750,
+      "pressurePSI": [
+        [
+          0,
+          0
+        ],
+        [
+          30000,
+          8
+        ],
+        [
+          60000,
+          14
+        ],
+        [
+          90000,
+          28
+        ],
+        [
+          150000,
+          38
+        ],
+        [
+          200000,
+          44
+        ],
+        [
+          250000,
+          51
+        ],
+        [
+          300000,
+          55
+        ]
+      ],
+      "engineDef": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          200,
+          0.37,
+          0.1
+        ],
+        [
+          400,
+          0.51,
+          0.3
+        ],
+        [
+          600,
+          0.64,
+          0.54
+        ],
+        [
+          800,
+          0.75,
+          0.75
+        ],
+        [
+          1000,
+          0.78,
+          0.87
+        ],
+        [
+          1200,
+          0.79,
+          0.9
+        ],
+        [
+          1400,
+          0.78,
+          0.87
+        ],
+        [
+          1500,
+          0.775,
+          0.81
+        ],
+        [
+          1600,
+          0.77,
+          0.75
+        ],
+        [
+          1800,
+          0.76,
+          0.67
+        ],
+        [
+          2000,
+          0.74,
+          0.59
+        ],
+        [
+          2200,
+          0.66,
+          0.51
+        ],
+        [
+          2400,
+          0.61,
+          0.43
+        ],
+        [
+          2600,
+          0.5,
+          0.35
+        ],
+        [
+          2800,
+          0.33,
+          0.26
+        ],
+        [
+          3000,
+          0.22,
+          0.18
+        ]
+      ]
+    },
+    "mainEngine": {
+      "turbocharger": "turbocharger",
+      "deformGroups_turbo": [
+        "mainEngine_turbo",
+        "mainEngine_intercooler",
+        "mainEngine_piping"
+      ]
+    },
+    "controller": [
+      [
+        "fileName"
+      ],
+      [
+        "mi5_turbo_d8c",
+        {
+          "soundFile": "vehicles/mi5_o500u/sounds/b250rle/turbo_assobio.ogg",
+          "soundNode": "en4l",
+          "outsideVolume": 0.4,
+          "idleWhineVolume": 0.013,
+          "idleWhinePercent": "$somCambio",
+          "idleWhinePitch": 0.7,
+          "idleWhineFadeStart": 100,
+          "idleWhineFadeRange": 300,
+          "turboVolume": 0.25,
+          "turboPercent": "$somTurbo",
+          "turboPitch": 1.0,
+          "turboCabinVolume": 0.22,
+          "fullSpoolRatio": 0.25
+        }
+      ]
+    ],
+    "variables": [
+      [
+        "name",
+        "type",
+        "unit",
+        "category",
+        "default",
+        "min",
+        "max",
+        "title",
+        "description"
+      ],
+      [
+        "$somTurbo",
+        "range",
+        "%",
+        "Engine",
+        40,
+        0,
+        300,
+        "Assobio do turbo (Volvo D8C)",
+        "Volume do assobio do turbo, que segue a rotacao da turbina.",
+        {
+          "stepDis": 5
+        }
+      ],
+      [
+        "$somCambio",
+        "range",
+        "%",
+        "Engine",
+        180,
+        0,
+        300,
+        "Assobio em marcha lenta (Volvo D8C)",
+        "Volume do assobio que aparece so em marcha lenta (lembra o cambio).",
+        {
+          "stepDis": 5
+        }
+      ]
+    ]
+  },
+  "mi5_o500u_marca_volvo": {
+    "information": {
+      "authors": "conversao local Millenium V; config Volvo; painel, volante e rodas do Caio Millennium V Volvo B250RLE (ver CREDITS.txt)",
+      "name": "Emblemas Volvo, volante e painel de instrumentos",
+      "value": 300
+    },
+    "slotType": "skin_marca",
+    "skinName": "volvo",
+    "flexbodies": [
+      [
+        "mesh",
+        "[group]:",
+        "nonFlexMaterials"
+      ],
+      [
+        "mi5_sign_front_volvo",
+        [
+          "mi5_o500u_frame",
+          "mi5_o500u_frame_upper",
+          "mi5_o500u_side_L",
+          "mi5_o500u_side_R",
+          "mi5_o500u_frontpanel",
+          "mi5_o500u_roof",
+          "mi5_o500u_interior"
+        ],
+        []
+      ],
+      [
+        "mi5_sign_rear_volvo",
+        [
+          "mi5_o500u_frame",
+          "mi5_o500u_frame_upper",
+          "mi5_o500u_side_L",
+          "mi5_o500u_side_R",
+          "mi5_o500u_frontpanel",
+          "mi5_o500u_roof",
+          "mi5_o500u_interior"
+        ],
+        []
+      ],
+      [
+        "mi5v_painel",
+        [
+          "mi5_o500u_frame",
+          "mi5_o500u_frame_upper",
+          "mi5_o500u_side_L",
+          "mi5_o500u_side_R",
+          "mi5_o500u_frontpanel",
+          "mi5_o500u_roof",
+          "mi5_o500u_interior"
+        ],
+        []
+      ]
+    ],
+    "props": [
+      [
+        "func",
+        "mesh",
+        "idRef:",
+        "idX:",
+        "idY:",
+        "baseRotation",
+        "rotation",
+        "translation",
+        "min",
+        "max",
+        "offset",
+        "multiplier"
+      ],
+      [
+        "wheelspeed",
+        "mi5v_pont_vel",
+        "fm3r",
+        "fm3l",
+        "fm5r",
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -6.588
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        2.69,
+        36.111,
+        -2.69,
+        1,
+        {
+          "baseTranslationGlobal": {
+            "x": 0.5999067425727844,
+            "y": -5.704652309417725,
+            "z": 1.7116577625274658
+          },
+          "baseRotationGlobal": {
+            "x": 62.166,
+            "y": 0,
+            "z": 0
+          }
+        }
+      ],
+      [
+        "rpm",
+        "mi5v_pont_rpm",
+        "fm3r",
+        "fm3l",
+        "fm5r",
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -0.0665
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        240,
+        3000,
+        -240,
+        1,
+        {
+          "baseTranslationGlobal": {
+            "x": 0.7308019399642944,
+            "y": -5.704431056976318,
+            "z": 1.7114654779434204
+          },
+          "baseRotationGlobal": {
+            "x": 62.166,
+            "y": 0,
+            "z": 0
+          }
+        }
+      ],
+      [
+        "turboBoost",
+        "mi5v_pont_turbo",
+        "fm3r",
+        "fm3l",
+        "fm5r",
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -2.35
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        0,
+        22,
+        0,
+        1,
+        {
+          "baseTranslationGlobal": {
+            "x": 0.8062009811401367,
+            "y": -5.674195766448975,
+            "z": 1.6560883522033691
+          },
+          "baseRotationGlobal": {
+            "x": 62.166,
+            "y": 0,
+            "z": 0
+          }
+        }
+      ],
+      [
+        "watertemp",
+        "mi5v_pont_temp",
+        "fm3r",
+        "fm3l",
+        "fm5r",
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -0.636
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        70,
+        110,
+        -70,
+        1,
+        {
+          "baseTranslationGlobal": {
+            "x": 0.7518672347068787,
+            "y": -5.67337703704834,
+            "z": 1.6554144620895386
+          },
+          "baseRotationGlobal": {
+            "x": 62.166,
+            "y": 0,
+            "z": 0
+          }
+        }
+      ],
+      [
+        "fuel",
+        "mi5v_pont_comb",
+        "fm3r",
+        "fm3l",
+        "fm5r",
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -77.6
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        0,
+        1,
+        0,
+        1,
+        {
+          "baseTranslationGlobal": {
+            "x": 0.5777698159217834,
+            "y": -5.6734795570373535,
+            "z": 1.6555603742599487
+          },
+          "baseRotationGlobal": {
+            "x": 62.166,
+            "y": 0,
+            "z": 0
+          }
+        }
+      ],
+      [
+        "airpressure",
+        "mi5v_pont_ar",
+        "fm3r",
+        "fm3l",
+        "fm5r",
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": -0.111
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        550,
+        1000,
+        -550,
+        1,
+        {
+          "baseTranslationGlobal": {
+            "x": 0.523219883441925,
+            "y": -5.674544811248779,
+            "z": 1.656778335571289
+          },
+          "baseRotationGlobal": {
+            "x": 62.166,
+            "y": 0,
+            "z": 0
+          }
+        }
+      ],
+      [
+        "steering",
+        "mi5v_volante",
+        "fm3r",
+        "fm3l",
+        "fm5r",
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        -1000,
+        1000,
+        0,
+        1,
+        {
+          "baseTranslationGlobal": {
+            "x": 0.6640074849128723,
+            "y": -5.467260360717773,
+            "z": 1.7301490306854248
+          },
+          "baseRotationGlobal": {
+            "x": 27.0,
+            "y": 0,
+            "z": 0
+          }
+        }
+      ]
+    ],
+    "glowMap": {
+      "mi5v_ponteiro": {
+        "simpleFunction": "lowhighbeam",
+        "off": "mi5v_ponteiro",
+        "on": "mi5v_ponteiro_on"
+      },
+      "mi5v_ind_fundo": {
+        "simpleFunction": "lowhighbeam",
+        "off": "mi5v_ind_fundo",
+        "on": "mi5v_ind_fundo_on"
+      },
+      "mi5v_ind_aviso": {
+        "simpleFunction": "checkengine",
+        "off": "mi5v_ind_aviso",
+        "on": "mi5v_ind_aviso_on"
+      },
+      "mi5v_ind_bateria": {
+        "simpleFunction": "battery",
+        "off": "mi5v_ind_bateria",
+        "on": "mi5v_ind_bateria_on"
+      },
+      "mi5v_ind_alto": {
+        "simpleFunction": "highbeam",
+        "off": "mi5v_ind_alto",
+        "on": "mi5v_ind_alto_on"
+      },
+      "mi5v_ind_freio": {
+        "simpleFunction": "parkingbrake",
+        "off": "mi5v_ind_freio",
+        "on": "mi5v_ind_freio_on"
+      },
+      "mi5v_ind_pare": {
+        "simpleFunction": "brakelights",
+        "off": "mi5v_ind_pare",
+        "on": "mi5v_ind_pare_on"
+      },
+      "mi5v_ind_setad": {
+        "simpleFunction": "signal_R",
+        "off": "mi5v_ind_setad",
+        "on": "mi5v_ind_setad_on"
+      },
+      "mi5v_ind_setae": {
+        "simpleFunction": "signal_L",
+        "off": "mi5v_ind_setae",
+        "on": "mi5v_ind_setae_on"
+      },
+      "mi5v_ind_porta1": {
+        "simpleFunction": "dooropen",
+        "off": "mi5v_ind_porta1",
+        "on": "mi5v_ind_porta1_on"
+      },
+      "mi5v_ind_porta2": {
+        "simpleFunction": "dooropen",
+        "off": "mi5v_ind_porta2",
+        "on": "mi5v_ind_porta2_on"
+      },
+      "mi5_painel_instr": {
+        "simpleFunction": "lowhighbeam",
+        "off": "mi5_invisivel",
+        "on": "mi5_invisivel"
+      },
+      "mi5_mat_052": {
+        "simpleFunction": "highbeam",
+        "off": "mi5_invisivel",
+        "on": "mi5_invisivel"
+      },
+      "mi5_mat_053": {
+        "simpleFunction": "parkingbrake",
+        "off": "mi5_invisivel",
+        "on": "mi5_invisivel"
+      },
+      "mi5_mat_055": {
+        "simpleFunction": "signal_R",
+        "off": "mi5_invisivel",
+        "on": "mi5_invisivel"
+      },
+      "mi5_mat_056": {
+        "simpleFunction": "signal_L",
+        "off": "mi5_invisivel",
+        "on": "mi5_invisivel"
+      }
+    }
+  },
+  "mi5_o500u_wheel_F_alcoa": {
+    "information": {
+      "authors": "BeamNG (estrutura base); conversao local Millenium V; rodas do Caio Millennium V Volvo B250RLE (ver CREDITS.txt)",
+      "name": "Rodas Alcoa Volvo (dianteiras)",
+      "value": 400
+    },
+    "slotType": "mi5_o500u_wheel_F",
+    "slots2": [
+      [
+        "name",
+        "allowTypes",
+        "denyTypes",
+        "default",
+        "description"
+      ],
+      [
+        "mi5_o500u_tire_F",
+        [
+          "mi5_o500u_tire_F"
+        ],
+        [],
+        "mi5_o500u_tire_F",
+        "Front Tires"
+      ]
+    ],
+    "nodes": [
+      [
+        "id",
+        "posX",
+        "posY",
+        "posZ"
+      ],
+      {
+        "selfCollision": true
+      },
+      {
+        "collision": true
+      },
+      {
+        "frictionCoef": 0.5
+      },
+      {
+        "nodeMaterial": "|NM_METAL"
+      },
+      {
+        "group": "wheelhub_FR"
+      },
+      {
+        "nodeWeight": 25
+      },
+      [
+        "fw1r",
+        -0.768,
+        -3.50017,
+        0.5215,
+        {
+          "staticCollision": false
+        }
+      ],
+      [
+        "fw1rr",
+        -1.2288,
+        -3.50017,
+        0.5215
+      ],
+      {
+        "group": "wheelhub_FL"
+      },
+      [
+        "fw1l",
+        0.768,
+        -3.50017,
+        0.5215,
+        {
+          "staticCollision": false
+        }
+      ],
+      [
+        "fw1ll",
+        1.2288,
+        -3.50017,
+        0.5215
+      ]
+    ],
+    "beams": [
+      [
+        "id1:",
+        "id2:"
+      ],
+      {
+        "beamSpring": 2501000,
+        "beamDamp": 150
+      },
+      {
+        "beamPrecompression": 1,
+        "beamType": "|NORMAL",
+        "beamLongBound": 1,
+        "beamShortBound": 1
+      },
+      {
+        "beamDeform": 200000,
+        "beamStrength": "FLT_MAX"
+      },
+      [
+        "fw1r",
+        "fw1rr"
+      ],
+      [
+        "fw1l",
+        "fw1ll"
+      ],
+      {
+        "beamPrecompression": 1,
+        "beamType": "|NORMAL",
+        "beamLongBound": 1,
+        "beamShortBound": 1
+      }
+    ],
+    "pressureWheels": [
+      [
+        "name",
+        "hubGroup",
+        "group",
+        "node1:",
+        "node2:",
+        "nodeS",
+        "nodeArm:",
+        "wheelDir"
+      ],
+      {
+        "enableTireLbeams": true,
+        "disableMeshBreaking": false,
+        "disableHubMeshBreaking": false
+      },
+      {
+        "hubRadius": 0.3
+      },
+      {
+        "wheelOffset": -0.062
+      },
+      {
+        "hubWidth": 0.255
+      },
+      {
+        "numRays": 20
+      },
+      {
+        "hubTreadBeamSpring": 2701000,
+        "hubTreadBeamDamp": 80
+      },
+      {
+        "hubPeripheryBeamSpring": 2701000,
+        "hubPeripheryBeamDamp": 80
+      },
+      {
+        "hubSideBeamSpring": 3401000,
+        "hubSideBeamDamp": 80
+      },
+      {
+        "hubBeamDeform": 150000,
+        "hubBeamStrength": 420000
+      },
+      {
+        "hubNodeWeight": 1.0
+      },
+      {
+        "hubNodeMaterial": "|NM_METAL",
+        "hasTire": false
+      },
+      {
+        "hubFrictionCoef": 0.5
+      }
+    ],
+    "flexbodies": [
+      [
+        "mesh",
+        "[group]:",
+        "nonFlexMaterials"
+      ],
+      [
+        "mi5v_roda_FL",
+        [
+          "wheel_FL",
+          "wheelhub_FL",
+          "tire_FL"
+        ],
+        []
+      ],
+      [
+        "mi5v_roda_FR",
+        [
+          "wheel_FR",
+          "wheelhub_FR",
+          "tire_FR"
+        ],
+        []
+      ]
+    ]
+  },
+  "mi5_o500u_wheel_R_alcoa": {
+    "information": {
+      "authors": "BeamNG (estrutura base); conversao local Millenium V; rodas do Caio Millennium V Volvo B250RLE (ver CREDITS.txt)",
+      "name": "Rodas Alcoa Volvo (traseiras)",
+      "value": 800
+    },
+    "slotType": "mi5_o500u_wheel_R",
+    "slots2": [
+      [
+        "name",
+        "allowTypes",
+        "denyTypes",
+        "default",
+        "description"
+      ],
+      [
+        "mi5_o500u_tire_R",
+        [
+          "mi5_o500u_tire_R"
+        ],
+        [],
+        "mi5_o500u_tire_R",
+        "Rear Tires"
+      ]
+    ],
+    "nodes": [
+      [
+        "id",
+        "posX",
+        "posY",
+        "posZ"
+      ],
+      {
+        "selfCollision": true
+      },
+      {
+        "collision": true
+      },
+      {
+        "frictionCoef": 0.5
+      },
+      {
+        "nodeMaterial": "|NM_METAL"
+      },
+      {
+        "group": "wheelhub_RR"
+      },
+      {
+        "nodeWeight": 35
+      },
+      {
+        "chemEnergy": 200,
+        "burnRate": 0.15,
+        "flashPoint": 200,
+        "specHeat": 0.05,
+        "smokePoint": 150,
+        "selfIgnitionCoef": false
+      },
+      [
+        "rw1r",
+        -0.528,
+        2.99681,
+        0.5215,
+        {
+          "staticCollision": false
+        }
+      ],
+      [
+        "rw1rr",
+        -1.0752,
+        2.99681,
+        0.5215
+      ],
+      {
+        "group": "wheelhub_RL"
+      },
+      [
+        "rw1l",
+        0.528,
+        2.99681,
+        0.5215,
+        {
+          "staticCollision": false
+        }
+      ],
+      [
+        "rw1ll",
+        1.0752,
+        2.99681,
+        0.5215
+      ],
+      {
+        "chemEnergy": false,
+        "burnRate": false,
+        "flashPoint": false,
+        "specHeat": false,
+        "smokePoint": false,
+        "selfIgnitionCoef": false
+      }
+    ],
+    "beams": [
+      [
+        "id1:",
+        "id2:"
+      ],
+      {
+        "beamPrecompression": 1,
+        "beamType": "|NORMAL",
+        "beamLongBound": 1,
+        "beamShortBound": 1
+      },
+      {
+        "beamDeform": 150000,
+        "beamStrength": "FLT_MAX"
+      },
+      {
+        "beamSpring": 3001000,
+        "beamDamp": 150
+      },
+      [
+        "rw1r",
+        "rw1rr"
+      ],
+      [
+        "rw1l",
+        "rw1ll"
+      ],
+      {
+        "beamPrecompression": 1,
+        "beamType": "|NORMAL",
+        "beamLongBound": 1,
+        "beamShortBound": 1
+      }
+    ],
+    "pressureWheels": [
+      [
+        "name",
+        "hubGroup",
+        "group",
+        "node1:",
+        "node2:",
+        "nodeS",
+        "nodeArm:",
+        "wheelDir"
+      ],
+      {
+        "enableTireLbeams": true,
+        "disableMeshBreaking": false,
+        "disableHubMeshBreaking": false
+      },
+      {
+        "hubRadius": 0.3
+      },
+      {
+        "wheelOffset": -0.1
+      },
+      {
+        "hubWidth": 0.255
+      },
+      {
+        "numRays": 14
+      },
+      {
+        "hubTreadBeamSpring": 3501000,
+        "hubTreadBeamDamp": 150
+      },
+      {
+        "hubPeripheryBeamSpring": 3501000,
+        "hubPeripheryBeamDamp": 150
+      },
+      {
+        "hubSideBeamSpring": 4001000,
+        "hubSideBeamDamp": 150
+      },
+      {
+        "hubBeamDeform": 110000,
+        "hubBeamStrength": 420000
+      },
+      {
+        "hubNodeWeight": 2.1
+      },
+      {
+        "hubNodeMaterial": "|NM_METAL",
+        "hasTire": false
+      },
+      {
+        "hubFrictionCoef": 0.5
+      }
+    ],
+    "flexbodies": [
+      [
+        "mesh",
+        "[group]:",
+        "nonFlexMaterials"
+      ],
+      [
+        "mi5v_roda_RL",
+        [
+          "wheel_RL",
+          "wheelhub_RL",
+          "tire_RL",
+          "wheel_RL2",
+          "tire_RL2"
+        ],
+        []
+      ],
+      [
+        "mi5v_roda_RR",
+        [
+          "wheel_RR",
+          "wheelhub_RR",
+          "tire_RR",
+          "wheel_RR2",
+          "tire_RR2"
+        ],
+        []
+      ]
+    ]
+  }
+}

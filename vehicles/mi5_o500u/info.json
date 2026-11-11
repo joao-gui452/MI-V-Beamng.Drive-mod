@@ -1,0 +1,34 @@
+{
+  "Name": "Millenium V O 500 U",
+  "Brand": "Caio / Mercedes-Benz",
+  "Author": "Modelo fornecido pelo usuario; fisica adaptada do Wentward/BeamNG",
+  "Country": "Brazil",
+  "Type": "Truck",
+  "Body Style": "Bus",
+  "Drivetrain": "RWD",
+  "Transmission": "Automatic",
+  "Fuel Type": "Diesel",
+  "Region": "southAmerica",
+  "Derby Class": "Heavy Truck",
+  "default_pc": "urbano",
+  "Description": "Caio Millenium V com chassi Mercedes-Benz O 500 U. Conversao local.",
+  "Years": {
+    "min": 2022,
+    "max": 2026
+  },
+  "paints": {
+    "White": {
+      "baseColor": [
+        0.85,
+        0.85,
+        0.85,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.45,
+      "clearcoat": 0.5,
+      "clearcoatRoughness": 0.2
+    }
+  },
+  "defaultPaintName1": "White"
+}

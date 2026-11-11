@@ -1,0 +1,21 @@
+# O que entra no git: o mod (vehicles/), os scripts do projeto (tools/) e o LEIA-ME.
+# Fontes pesadas e de terceiros, backups e saídas de build ficam só no disco.
+# Sem "/" no fim de propósito: assim os padrões também pegam as junctions que as
+# cópias de trabalho (C:\tmp\mt) criam para as pastas grandes de leitura.
+
+/Referências/*
+!/Referências/Mi5 MBB O500U Blend
+/Referências/Mi5 MBB O500U Blend/*
+!/Referências/Mi5 MBB O500U Blend/tools
+!/Referências/Mi5 MBB O500U Blend/LEIA-ME.md
+
+# Lixo de execução
+__pycache__
+*.pyc
+*.blend1
+*.cdae
+*.mt_tmp
+*.conflito
+*.orig
+Thumbs.db
+desktop.ini

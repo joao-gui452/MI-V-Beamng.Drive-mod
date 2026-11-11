@@ -1,0 +1,28 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;padding:0;background:#040404;overflow:hidden}canvas{display:block}</style>
+<script src="mi5_led.js"></script></head><body><canvas id="c" width="1024" height="128"></canvas><script>
+// Front destination sign, 160 x 20 dots: route number in double size on the left, destination and "via"
+// messages taking turns on the right (Lua: mi5_letreiro.lua)
+var canvas = document.getElementById('c'), state = null, frame = 0, lastKey = '';
+function pages(d) { var p = [d.destino || '']; (d.mensagens || []).forEach(function (m) { if (m) p.push(m); }); return p; }
+function render() {
+  var d = state || {on: 0}, g = mi5Grid(160, 20);
+  if (d.on) {
+    var p = pages(d), txt = p[frame % p.length], x0 = 1;
+    if (d.numero) {
+      var n = mi5Text(d.numero, 2, 1);
+      if (n.w > 84) n = mi5Text(d.numero, 1, 1);
+      mi5Blit(g, n, 2, Math.floor((20 - n.h) / 2));
+      x0 = n.w + 7;
+    }
+    mi5Fill(g, txt, x0, 160 - x0 - 1);
+  }
+  mi5Draw(canvas, g, d.cor, d.on);
+}
+window.update = function (d) {
+  var key = [d.on, d.numero, d.destino, (d.mensagens || []).join('|'), d.cor].join('#');
+  state = d;
+  if (key !== lastKey) { lastKey = key; frame = 0; render(); }
+};
+setInterval(function () { if (state && state.on && pages(state).length > 1) { frame++; render(); } }, 3500);
+render();
+</script></body></html>

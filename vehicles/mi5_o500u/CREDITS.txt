@@ -1,0 +1,33 @@
+Millenium V / Mercedes-Benz O 500 U — local conversion, version 0.1 beta.
+
+Model and textures: user-supplied Mi5O500UAtt.blend and accompanying textures.
+Original asset paths mention P3D Edits and LFD. These references are retained
+without claiming ownership of the supplied model or textures.
+
+Physics and bus controller: adapted from the installed BeamNG Wentward citybus,
+BeamNG GmbH, version 0.39.4. The bus.lua controller retains the original bCDDL
+1.1 source notice. License reference: http://beamng.com/bCDDL-1.1.txt
+
+Conversion/build scripts, local integration and additional dashboard: created
+for this local project. This is a third-party local mod, not an official vehicle.
+
+Retarder (2026-10-11): sounds/retarder.ogg and the retarder concept (5 stages, lever
+input, brake-pedal auto mode, sound volume/pitch behaviour) come from the Capsule mod
+by CYCJoseph (capsule_retarder.lua / capsule_retarder.ogg, bCDDL 1.1 notice retained in
+lua/controller/mi5_retarder.lua). Copied locally at the user's request for personal use.
+
+Capsule-style cabin systems (2026-10-13): the idea and set of features (A/C with fan
+speeds and saved settings, interior lights, wiper modes with mist,
+clickable controls, route display) follow the Capsule mod by CYCJoseph. Copied sounds,
+converted to mono: sounds/mi5_ac_unidade.ogg (capsule_ac.ogg), mi5_ac_ventilacao.ogg
+(capsule_vent.ogg), mi5_limpador_1.ogg and mi5_limpador_2.ogg (capsule_wiper_1/2.ogg).
+Copied locally at the user's request for personal use. The code, the LED font and
+displays, the door buzzer, panel beep, A/C clutch and driver-fan sounds were made for this project (tools/gen_recursos.py). The moving
+and lit parts are the original objects of the supplied Millenium V model.
+
+Volvo config parts (2026-11-01): wheels, steering wheel, steering column and instrument panel
+(mi5_volvo_caio.dae, textures/caio/) come from the OMSI mod "Caio Millennium V Volvo B250RLE",
+copied locally at the user's request for personal use. Credits from its Creditos.txt:
+Volvo steering wheel, stalks and steering column by Franklin Magalhaes (FKN); Volvo instrument
+panel by R. Kamargo (RKC edit); buttons by R.Kmargo (RKC); Alcoa wheels by Victor Ortega;
+conversion by Marcos Henrique (Zane).

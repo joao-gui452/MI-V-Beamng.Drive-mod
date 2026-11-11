@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box}html,body{margin:0;width:320px;height:204px;overflow:hidden;background:#000}
+#m{width:320px;height:204px;font-family:Arial,Helvetica,sans-serif;color:#e6edf2;background:#0d1620}
+#m.off{background:#050608}#m.off>*{display:none}
+#hd{height:26px;line-height:26px;padding:0 8px;background:#164a7a;font-size:15px;font-weight:bold;display:flex;justify-content:space-between}
+#ln{padding:6px 8px 0;font-size:30px;font-weight:bold;color:#ffc23d;white-space:nowrap;overflow:hidden}
+#ds{padding:0 8px;font-size:17px;white-space:nowrap;overflow:hidden;color:#fff}
+#gr{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;padding:8px 8px 0}
+.c{background:#16222e;border-radius:3px;padding:3px 5px;font-size:12px;color:#9fb3c2}
+.c b{display:block;font-size:17px;color:#fff}
+.warn b{color:#ff6b4a}.ok b{color:#7be38a}
+#msg{position:absolute;left:0;right:0;bottom:0;height:26px;line-height:26px;padding:0 8px;font-size:13px;background:#1d2b38;color:#ffd77a;white-space:nowrap;overflow:hidden}
+</style></head><body><div id="m" class="off" style="position:relative">
+<div id="hd"><span>MONITOR DE BORDO</span><span id="ck">--:--</span></div>
+<div id="ln">----</div><div id="ds"></div>
+<div id="gr">
+<div class="c" id="cv">VELOCIDADE<b id="v">0 km/h</b></div><div class="c" id="cp">PORTAS<b id="p">-</b></div><div class="c">SALAO<b id="t">-</b></div>
+<div class="c">AR<b id="a">-</b></div><div class="c">DIESEL<b id="f">-</b></div><div class="c">BATERIA<b id="b">-</b></div>
+</div>
+<div id="msg"></div></div><script>
+// On-board monitor over the dash (NX6000 of the model). Lua: mi5_cabine.lua
+function $(i) { return document.getElementById(i); }
+window.update = function (d) {
+  $('m').className = d.on ? '' : 'off';
+  if (!d.on) return;
+  $('ck').textContent = d.clock;
+  $('ln').textContent = d.linha || 'SEM LINHA';
+  $('ds').textContent = d.destino || '';
+  $('v').textContent = d.speed + ' km/h' + (d.limit ? ' / ' + d.limit : '');
+  $('cv').className = 'c' + (d.limit && d.speed > d.limit ? ' warn' : '');
+  $('p').textContent = d.doors ? 'ABERTAS' : 'FECHADAS'; $('cp').className = 'c ' + (d.doors ? 'warn' : 'ok');
+  $('a').textContent = d.air.toFixed(1) + ' bar';
+  $('f').textContent = d.fuel + ' %';
+  $('b').textContent = d.battery.toFixed(1) + ' V';
+  $('t').textContent = d.tCab != null ? Math.round(d.tCab) + ' °C' : '-';
+  $('msg').textContent = 'CENTRAL: ' + d.msg;
+};
+</script></body></html>

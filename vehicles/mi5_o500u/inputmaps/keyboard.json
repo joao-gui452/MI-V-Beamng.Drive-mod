@@ -1,0 +1,101 @@
+{
+  "devicetype": "keyboard",
+  "guid": "{6F1D2B61-D5A0-11CF-BFC7-444553540000}",
+  "name": "Keyboard",
+  "version": 1,
+  "vidpid": "6F1D2B61",
+  "bindings": [
+    {
+      "control": "alt g",
+      "action": "default_rideHeight"
+    },
+    {
+      "control": "g",
+      "action": "toggle_kneel"
+    },
+    {
+      "control": "o",
+      "action": "toggle_doors"
+    },
+    {
+      "control": "shift o",
+      "action": "toggle_doors_left"
+    },
+    {
+      "control": "shift g",
+      "action": "max_rideHeight"
+    },
+    {
+      "control": "pageup",
+      "action": "retarder_up"
+    },
+    {
+      "control": "pagedown",
+      "action": "retarder_down"
+    },
+    {
+      "control": "alt h",
+      "action": "toggle_retarder_mode"
+    },
+    {
+      "control": "shift ;",
+      "action": "mi5_ac_liga"
+    },
+    {
+      "control": "apostrophe",
+      "action": "mi5_ac_vent_mais"
+    },
+    {
+      "control": ";",
+      "action": "mi5_ac_vent_menos"
+    },
+    {
+      "control": "ctrl apostrophe",
+      "action": "mi5_ac_temp_mais"
+    },
+    {
+      "control": "ctrl ;",
+      "action": "mi5_ac_temp_menos"
+    },
+    {
+      "control": "alt ;",
+      "action": "mi5_ac_gelar"
+    },
+    {
+      "control": "alt apostrophe",
+      "action": "mi5_ac_recirc"
+    },
+    {
+      "control": "y",
+      "action": "mi5_luz_salao"
+    },
+    {
+      "control": "shift y",
+      "action": "mi5_luz_motorista"
+    },
+    {
+      "control": "i",
+      "action": "mi5_ventilador"
+    },
+    {
+      "control": "shift backslash",
+      "action": "mi5_limpador_ciclo"
+    },
+    {
+      "control": "backslash",
+      "action": "mi5_limpador_borrifar"
+    },
+    {
+      "control": "]",
+      "action": "mi5_letreiro_proximo"
+    },
+    {
+      "control": "[",
+      "action": "mi5_letreiro_anterior"
+    },
+    {
+      "control": "shift ]",
+      "action": "mi5_letreiro_liga"
+    }
+  ]
+}

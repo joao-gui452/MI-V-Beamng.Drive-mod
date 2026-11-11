@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;padding:0;overflow:hidden;width:256px;height:102px;background:#081120}
+#s{position:relative;width:256px;height:102px;font-family:Arial,Helvetica,sans-serif;color:#e9f4ff;background:radial-gradient(#173a66,#0a1a33)}
+#s.off{background:#070b12;color:transparent}
+#s.off *{visibility:hidden}
+#set{position:absolute;left:10px;top:4px;font-size:64px;font-weight:bold;letter-spacing:-2px}
+#set sup{font-size:30px;vertical-align:top;position:relative;top:6px}
+#int{position:absolute;left:12px;bottom:4px;font-size:16px;opacity:.85}
+#fan{position:absolute;right:12px;top:10px;width:96px;height:44px}
+#fan i{position:absolute;bottom:0;width:16px;background:#e9f4ff;opacity:.18}
+#fan i.on{opacity:1}
+#auto{position:absolute;right:14px;top:58px;font-size:15px;font-weight:bold}
+#ico{position:absolute;right:12px;bottom:4px;font-size:20px}
+#ico span{margin-left:8px;opacity:.2}#ico span.on{opacity:1}
+.blink{animation:b 1.2s steps(1) infinite}@keyframes b{50%{opacity:.25}}
+</style></head><body><div id="s" class="off">
+<div id="set">22<sup>°C</sup></div><div id="int">INT 25° · EXT 25°</div>
+<div id="fan"><i style="left:0;height:12px"></i><i style="left:26px;height:22px"></i><i style="left:52px;height:33px"></i><i style="left:78px;height:44px"></i></div>
+<div id="auto">AUTO</div><div id="ico"><span id="sn">&#10052;</span><span id="rc">&#8635;</span></div>
+</div><script>
+// Valeo A/C panel display on the ceiling over the driver (Lua: mi5_arcondicionado.lua)
+window.update = function (d) {
+  var s = document.getElementById('s');
+  s.className = d.on ? '' : 'off';
+  if (!d.on) return;
+  document.getElementById('set').innerHTML = d.set + '<sup>°C</sup>';
+  document.getElementById('int').textContent = 'INT ' + d.cabin + '° · EXT ' + d.out + '°';
+  var bars = document.querySelectorAll('#fan i');
+  for (var i = 0; i < bars.length; i++) bars[i].className = i < d.fan ? 'on' : '';
+  document.getElementById('auto').style.visibility = d.auto ? 'visible' : 'hidden';
+  var sn = document.getElementById('sn');
+  sn.className = d.gelar ? (d.comp ? 'on' : 'on blink') : '';
+  document.getElementById('rc').className = d.recirc ? 'on' : '';
+};
+</script></body></html>

@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;padding:0;overflow:hidden;width:256px;height:92px}
+#lcd{width:256px;height:92px;box-sizing:border-box;padding:6px 9px;font-family:"Lucida Console",Consolas,monospace;font-weight:bold;
+ color:#1d2a0e;background:#a6c35f;transition:background .3s}
+#lcd.off{background:#323a28;color:#323a28}
+.l{height:26px;line-height:26px;font-size:21px;white-space:nowrap;overflow:hidden}
+.s{font-size:15px}
+.r{float:right}
+.blink{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+</style></head><body><div id="lcd" class="off"><div class="l s" id="a"></div><div class="l" id="b"></div><div class="l s" id="c"></div></div><script>
+// Mobitec ICU402 controller over the driver: active line, or the one being chosen while browsing (Lua: mi5_letreiro.lua)
+function n(s) { return (s || '').toString().normalize('NFD').replace(/[\u0300-\u036f]/g, '').toUpperCase(); }
+function two(i) { return (i < 10 ? '0' : '') + i; }
+window.update = function (d) {
+  var lcd = document.getElementById('lcd');
+  lcd.className = d.icu ? '' : 'off';
+  if (!d.icu) return;
+  var a = document.getElementById('a'), b = document.getElementById('b'), c = document.getElementById('c');
+  if (d.menu) {
+    a.innerHTML = 'SELECIONAR <span class="r">' + two(d.idx) + '/' + two(d.total) + '</span>';
+    b.textContent = n((d.bnumero ? d.bnumero + ' ' : '') + d.bdestino);
+    c.innerHTML = '<span class="blink">OK = CONFIRMA</span>';
+  } else {
+    a.innerHTML = (d.jogo ? 'ROTA DO JOGO' : 'LINHA <span class="r">' + two(d.idx) + '/' + two(d.total) + '</span>');
+    b.textContent = n((d.numero ? d.numero + ' ' : '') + d.destino);
+    c.textContent = d.sinal ? n((d.mensagens && d.mensagens[0]) || 'MOBITEC ICU402') : 'LETREIRO DESLIGADO';
+  }
+};
+</script></body></html>

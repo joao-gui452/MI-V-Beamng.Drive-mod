@@ -1,0 +1,193 @@
+// Gerado por tools/gen_recursos.py (interacao) a partir de tools/acoes_veiculo.json. Nao edite: rode o script.
+{
+  "fileversion": 2,
+  "actions": {
+    "max_rideHeight": {
+      "order": 1.1,
+      "onDown": "controller.getControllerSafe('bus').maxRideHeight()",
+      "title": "Elevar suspensao",
+      "desc": "Elevar suspensao"
+    },
+    "default_rideHeight": {
+      "order": 1.2,
+      "onDown": "controller.getControllerSafe('bus').normalRideHeight()",
+      "title": "Altura normal",
+      "desc": "Altura normal"
+    },
+    "toggle_kneel": {
+      "order": 1.3,
+      "onDown": "controller.getControllerSafe('bus').toggleKneel()",
+      "title": "Ajoelhar suspensao",
+      "desc": "Ajoelhar suspensao"
+    },
+    "toggle_doors": {
+      "order": 2.1,
+      "onDown": "controller.getControllerSafe('bus').toggleDoors()",
+      "title": "Abrir/fechar portas",
+      "desc": "Abrir/fechar portas"
+    },
+    "toggle_doors_left": {
+      "order": 2.2,
+      "onDown": "controller.getControllerSafe('bus').toggleDoorsLeft()",
+      "title": "Abrir/fechar portas esquerdas (BRT)",
+      "desc": "Abre ou fecha so as duas portas do lado esquerdo, usadas nas estacoes de corredor BRT"
+    },
+    "setGearR": {
+      "order": 3.1,
+      "onDown": "controller.mainController.shiftToGearIndex(-1)",
+      "title": "Selecionar re",
+      "desc": "Selecionar re"
+    },
+    "setGearD": {
+      "order": 3.2,
+      "onDown": "controller.mainController.shiftToGearIndex( 2)",
+      "title": "Selecionar D",
+      "desc": "Selecionar D"
+    },
+    "retarder_up": {
+      "order": 4.1,
+      "onChange": "controller.getControllerSafe('mi5_retarder').retarderInput(VALUE)",
+      "title": "Retarder +",
+      "desc": "Aumenta o estagio do retarder (segure para subir)"
+    },
+    "retarder_down": {
+      "order": 4.2,
+      "onChange": "controller.getControllerSafe('mi5_retarder').retarderInput(-VALUE)",
+      "title": "Retarder -",
+      "desc": "Diminui o estagio do retarder (segure para descer)"
+    },
+    "toggle_retarder_mode": {
+      "order": 4.3,
+      "onDown": "controller.getControllerSafe('mi5_retarder').toggleMode()",
+      "title": "Retarder: modo auto/manual",
+      "desc": "Alterna entre automatico (pedal de freio + alavanca) e manual (so alavanca)"
+    },
+    "mi5_ac_liga": {
+      "order": 5.1,
+      "onDown": "controller.getControllerSafe('mi5_arcondicionado').toggle()",
+      "title": "Ar-condicionado: liga/desliga",
+      "desc": "Liga ou desliga o painel Valeo do ar-condicionado"
+    },
+    "mi5_ac_vent_mais": {
+      "order": 5.2,
+      "onDown": "controller.getControllerSafe('mi5_arcondicionado').fanUp()",
+      "title": "Ar-condicionado: ventilacao +",
+      "desc": "Aumenta a ventilacao (AUTO, 1 a 4)"
+    },
+    "mi5_ac_vent_menos": {
+      "order": 5.3,
+      "onDown": "controller.getControllerSafe('mi5_arcondicionado').fanDown()",
+      "title": "Ar-condicionado: ventilacao -",
+      "desc": "Diminui a ventilacao (4 a 1, AUTO)"
+    },
+    "mi5_ac_vent_ciclo": {
+      "order": 5.4,
+      "onDown": "controller.getControllerSafe('mi5_arcondicionado').fanCycle()",
+      "title": "Ar-condicionado: botao de ventilacao",
+      "desc": "Alterna AUTO, 1, 2, 3, 4"
+    },
+    "mi5_ac_temp_mais": {
+      "order": 5.5,
+      "onDown": "controller.getControllerSafe('mi5_arcondicionado').tempUp()",
+      "title": "Ar-condicionado: temperatura +",
+      "desc": "Sobe a temperatura desejada (17 a 27 C)"
+    },
+    "mi5_ac_temp_menos": {
+      "order": 5.6,
+      "onDown": "controller.getControllerSafe('mi5_arcondicionado').tempDown()",
+      "title": "Ar-condicionado: temperatura -",
+      "desc": "Desce a temperatura desejada (17 a 27 C)"
+    },
+    "mi5_ac_gelar": {
+      "order": 5.7,
+      "onDown": "controller.getControllerSafe('mi5_arcondicionado').toggleGelar()",
+      "title": "Ar-condicionado: gelar (compressor)",
+      "desc": "Liga/desliga o compressor (sem ele, so ventilacao)"
+    },
+    "mi5_ac_recirc": {
+      "order": 5.8,
+      "onDown": "controller.getControllerSafe('mi5_arcondicionado').toggleRecirc()",
+      "title": "Ar-condicionado: recirculacao",
+      "desc": "Alterna recirculacao e ar externo"
+    },
+    "mi5_luz_salao": {
+      "order": 6.1,
+      "onDown": "controller.getControllerSafe('mi5_cabine').toggleSaloon()",
+      "title": "Luz do salao (todas)",
+      "desc": "Acende/apaga as tres secoes de luz do salao"
+    },
+    "mi5_luz_salao1": {
+      "order": 6.2,
+      "onDown": "controller.getControllerSafe('mi5_cabine').toggleCircuit(1)",
+      "title": "Luz do salao: frente",
+      "desc": "Circuito da frente"
+    },
+    "mi5_luz_salao2": {
+      "order": 6.3,
+      "onDown": "controller.getControllerSafe('mi5_cabine').toggleCircuit(2)",
+      "title": "Luz do salao: meio",
+      "desc": "Circuito do meio"
+    },
+    "mi5_luz_salao3": {
+      "order": 6.4,
+      "onDown": "controller.getControllerSafe('mi5_cabine').toggleCircuit(3)",
+      "title": "Luz do salao: fundo",
+      "desc": "Circuito do fundo"
+    },
+    "mi5_luz_motorista": {
+      "order": 6.5,
+      "onDown": "controller.getControllerSafe('mi5_cabine').toggleDriverLight()",
+      "title": "Luz do motorista",
+      "desc": "Luz sobre o posto do motorista"
+    },
+    "mi5_ventilador": {
+      "order": 6.8,
+      "onDown": "controller.getControllerSafe('mi5_cabine').cycleFan()",
+      "title": "Ventilador do motorista",
+      "desc": "Desligado, velocidade 1, velocidade 2"
+    },
+    "mi5_limpador_ciclo": {
+      "order": 7.1,
+      "onDown": "controller.getControllerSafe('mi5_limpadores').cycle()",
+      "title": "Limpador: modo",
+      "desc": "Desligado, intermitente, baixa, alta"
+    },
+    "mi5_limpador_borrifar": {
+      "order": 7.2,
+      "onDown": "controller.getControllerSafe('mi5_limpadores').setMist(true)",
+      "onUp": "controller.getControllerSafe('mi5_limpadores').setMist(false)",
+      "title": "Limpador: passada (segure)",
+      "desc": "Limpa enquanto a tecla estiver apertada"
+    },
+    "mi5_letreiro_proximo": {
+      "order": 8.1,
+      "onDown": "controller.getControllerSafe('mi5_letreiro').next()",
+      "title": "Letreiro: proxima linha",
+      "desc": "Avanca na lista de linhas (aplica em 2 s ou no OK)"
+    },
+    "mi5_letreiro_anterior": {
+      "order": 8.2,
+      "onDown": "controller.getControllerSafe('mi5_letreiro').previous()",
+      "title": "Letreiro: linha anterior",
+      "desc": "Volta na lista de linhas (aplica em 2 s ou no OK)"
+    },
+    "mi5_letreiro_ok": {
+      "order": 8.3,
+      "onDown": "controller.getControllerSafe('mi5_letreiro').ok()",
+      "title": "Letreiro: confirmar",
+      "desc": "Aplica a linha escolhida"
+    },
+    "mi5_letreiro_cancelar": {
+      "order": 8.4,
+      "onDown": "controller.getControllerSafe('mi5_letreiro').cancel()",
+      "title": "Letreiro: cancelar",
+      "desc": "Volta para a linha atual"
+    },
+    "mi5_letreiro_liga": {
+      "order": 8.5,
+      "onDown": "controller.getControllerSafe('mi5_letreiro').toggleSign()",
+      "title": "Letreiro: liga/desliga",
+      "desc": "Liga ou desliga os letreiros de LED"
+    }
+  }
+}

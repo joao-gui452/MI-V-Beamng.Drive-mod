@@ -1,0 +1,27 @@
+{
+  "format": 2,
+  "model": "mi5_o500u",
+  "mainPartName": "mi5_o500ua",
+  "parts": {
+    "mi5_o500ua_load": "",
+    "brakepad_F": "brakepad_F_premium",
+    "brakepad_R": "brakepad_R_premium",
+    "soundscape_horn": "soundscape_horn_12",
+    "mi5_o500u_engine": "mi5_o500ua_engine_om457",
+    "mi5_o500u_converter": "mi5_o500u_converter_ua",
+    "mi5_o500u_transmission": "mi5_o500u_transmission_6A",
+    "mi5_o500u_turbo": "mi5_o500u_turbo_om926",
+    "mi5_o500u_retarder": "mi5_o500u_retarder_ecolife",
+    "mi5_o500u_finaldrive_R": "mi5_o500u_finaldrive_R_456",
+    "mi5_o500u_steering_F": "mi5_o500ua_steering_F",
+    "mi5_o500u_shock_R": "mi5_o500ua_shock_R",
+    "mi5_o500u_wheel_F": "mi5_o500ua_wheel_F_steel",
+    "mi5_o500u_wheel_R": "mi5_o500ua_wheel_R_steel"
+  },
+  "vars": {
+    "$fuel": 250,
+    "$tirepressure_F": 95,
+    "$tirepressure_R": 95,
+    "$ffbstrength": 0.75
+  }
+}

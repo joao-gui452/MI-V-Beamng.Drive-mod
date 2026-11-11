@@ -1,0 +1,305 @@
+{
+  "mi5_lanternas_on": {
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/Lanternas.color.png",
+        "emissiveMap": "/vehicles/mi5_o500u/textures/Lanternas_g.color.png",
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ],
+        "emissiveIntensityNits": 100000
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "name": "mi5_lanternas_on",
+    "mapTo": "mi5_lanternas_on"
+  },
+  "mi5_drl_on": {
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/Lanternas.color.png",
+        "emissiveMap": "/vehicles/mi5_o500u/textures/Lanternas.color.png",
+        "emissiveFactor": [
+          0.9,
+          0.95,
+          1
+        ],
+        "emissiveIntensityNits": 15000
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "name": "mi5_drl_on",
+    "mapTo": "mi5_drl_on"
+  },
+  "mi5_farol_baixo_on": {
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/Lanternas.color.png",
+        "emissiveMap": "/vehicles/mi5_o500u/textures/Lanternas.color.png",
+        "emissiveFactor": [
+          1,
+          0.97,
+          0.9
+        ],
+        "emissiveIntensityNits": 8000
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "name": "mi5_farol_baixo_on",
+    "mapTo": "mi5_farol_baixo_on"
+  },
+  "mi5_farol_alto_on": {
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/Lanternas.color.png",
+        "emissiveMap": "/vehicles/mi5_o500u/textures/Lanternas.color.png",
+        "emissiveFactor": [
+          1,
+          0.97,
+          0.9
+        ],
+        "emissiveIntensityNits": 15000
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "name": "mi5_farol_alto_on",
+    "mapTo": "mi5_farol_alto_on"
+  },
+  "mi5_seta_on": {
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/Lanternas.color.png",
+        "emissiveMap": "/vehicles/mi5_o500u/textures/Lanternas.color.png",
+        "emissiveFactor": [
+          1,
+          0.42,
+          0.03
+        ],
+        "emissiveIntensityNits": 150000
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "name": "mi5_seta_on",
+    "mapTo": "mi5_seta_on"
+  },
+  "mi5_re_on": {
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/Lanternas.color.png",
+        "emissiveMap": "/vehicles/mi5_o500u/textures/Lanternas.color.png",
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ],
+        "emissiveIntensityNits": 30000
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "name": "mi5_re_on",
+    "mapTo": "mi5_re_on"
+  },
+  "mi5_painel_alto_on": {
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.1,
+          0.25,
+          0.9,
+          1
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "emissive": true,
+        "emissiveFactor": [
+          0.05,
+          0.15,
+          0.7
+        ],
+        "glow": true
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "name": "mi5_painel_alto_on",
+    "mapTo": "mi5_painel_alto_on"
+  },
+  "mi5_painel_freiomao_on": {
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.9,
+          0.08,
+          0.05,
+          1
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "emissive": true,
+        "emissiveFactor": [
+          0.7,
+          0.03,
+          0.02
+        ],
+        "glow": true
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "name": "mi5_painel_freiomao_on",
+    "mapTo": "mi5_painel_freiomao_on"
+  },
+  "mi5_painel_seta_on": {
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.1,
+          0.8,
+          0.1,
+          1
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "emissive": true,
+        "emissiveFactor": [
+          0.05,
+          0.6,
+          0.08
+        ],
+        "glow": true
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "name": "mi5_painel_seta_on",
+    "mapTo": "mi5_painel_seta_on"
+  }
+}

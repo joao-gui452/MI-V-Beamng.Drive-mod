@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;padding:0;background:#040404;overflow:hidden}canvas{display:block}</style>
+<script src="mi5_led.js"></script></head><body><canvas id="c" width="512" height="160"></canvas><script>
+// Rear route sign, 96 x 30 dots: the route number as large as it fits (Lua: mi5_letreiro.lua)
+var canvas = document.getElementById('c'), lastKey = '';
+window.update = function (d) {
+  var key = [d.on, d.numero, d.destino, d.cor].join('#');
+  if (key === lastKey) return;
+  lastKey = key;
+  var g = mi5Grid(96, 30);
+  if (d.on) {
+    if (d.numero) {
+      var t = mi5Text(d.numero, 3, 1);
+      if (t.w > 94) t = mi5Text(d.numero, 2, 1);
+      if (t.w > 94) t = mi5Text(d.numero, 1, 1);
+      mi5Blit(g, t, Math.floor((96 - t.w) / 2), Math.floor((30 - t.h) / 2));
+    } else {
+      mi5Fill(g, d.destino, 1, 94);
+    }
+  }
+  mi5Draw(canvas, g, d.cor, d.on);
+};
+mi5Draw(canvas, mi5Grid(96, 30), 'ambar', false);
+</script></body></html>

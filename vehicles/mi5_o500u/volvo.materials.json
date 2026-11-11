@@ -1,0 +1,1431 @@
+{
+  "mi5_mat_001.skin_marca.volvo": {
+    "name": "mi5_mat_001.skin_marca.volvo",
+    "mapTo": "mi5_mat_001.skin_marca.volvo",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/Millennium_Base_volvo.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5_mat_049.skin_marca.volvo": {
+    "name": "mi5_mat_049.skin_marca.volvo",
+    "mapTo": "mi5_mat_049.skin_marca.volvo",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/Plaquetas_chassi_volvo.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5_mat_066.skin_marca.volvo": {
+    "name": "mi5_mat_066.skin_marca.volvo",
+    "mapTo": "mi5_mat_066.skin_marca.volvo",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "emissiveFactor": [
+          0,
+          0,
+          0
+        ],
+        "emissive": false,
+        "opacityFactor": 0
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "alphaTest": true,
+    "alphaRef": 127,
+    "castShadows": false
+  },
+  "mi5_sign_volvo": {
+    "name": "mi5_sign_volvo",
+    "mapTo": "mi5_sign_volvo",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          0.48,
+          0.04,
+          1
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "emissiveFactor": [
+          1,
+          0.48,
+          0.04
+        ],
+        "emissive": true
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5_alavanca_seta": {
+    "name": "mi5_alavanca_seta",
+    "mapTo": "mi5_alavanca_seta",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5_adesivo_painel": {
+    "name": "mi5_adesivo_painel",
+    "mapTo": "mi5_adesivo_painel",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/Adesivos.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "alphaTest": true,
+    "alphaRef": 127
+  },
+  "mi5_mat_019.skin_marca.volvo": {
+    "name": "mi5_mat_019.skin_marca.volvo",
+    "mapTo": "mi5_mat_019.skin_marca.volvo",
+    "class": "Material",
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "opacityFactor": 0,
+        "emissive": false,
+        "emissiveFactor": [
+          0,
+          0,
+          0
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0
+      },
+      {},
+      {},
+      {}
+    ],
+    "alphaTest": true,
+    "alphaRef": 127,
+    "castShadows": false
+  },
+  "mi5_mat_054.skin_marca.volvo": {
+    "name": "mi5_mat_054.skin_marca.volvo",
+    "mapTo": "mi5_mat_054.skin_marca.volvo",
+    "class": "Material",
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "opacityFactor": 0,
+        "emissive": false,
+        "emissiveFactor": [
+          0,
+          0,
+          0
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0
+      },
+      {},
+      {},
+      {}
+    ],
+    "alphaTest": true,
+    "alphaRef": 127,
+    "castShadows": false
+  },
+  "mi5_mat_051.skin_marca.volvo": {
+    "name": "mi5_mat_051.skin_marca.volvo",
+    "mapTo": "mi5_mat_051.skin_marca.volvo",
+    "class": "Material",
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": false,
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "opacityFactor": 0,
+        "emissive": false,
+        "emissiveFactor": [
+          0,
+          0,
+          0
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0
+      },
+      {},
+      {},
+      {}
+    ],
+    "alphaTest": true,
+    "alphaRef": 127,
+    "castShadows": false
+  },
+  "mi5_painel_instr.skin_marca.volvo": {
+    "name": "mi5_painel_instr.skin_marca.volvo",
+    "mapTo": "mi5_painel_instr.skin_marca.volvo",
+    "class": "Material",
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "opacityFactor": 0,
+        "emissive": false,
+        "emissiveFactor": [
+          0,
+          0,
+          0
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0
+      },
+      {},
+      {},
+      {}
+    ],
+    "alphaTest": true,
+    "alphaRef": 127,
+    "castShadows": false
+  },
+  "mi5_mat_050.skin_marca.volvo": {
+    "name": "mi5_mat_050.skin_marca.volvo",
+    "mapTo": "mi5_mat_050.skin_marca.volvo",
+    "class": "Material",
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "opacityFactor": 0,
+        "emissive": false,
+        "emissiveFactor": [
+          0,
+          0,
+          0
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0
+      },
+      {},
+      {},
+      {}
+    ],
+    "alphaTest": true,
+    "alphaRef": 127,
+    "castShadows": false
+  },
+  "mi5_mat_052.skin_marca.volvo": {
+    "name": "mi5_mat_052.skin_marca.volvo",
+    "mapTo": "mi5_mat_052.skin_marca.volvo",
+    "class": "Material",
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "opacityFactor": 0,
+        "emissive": false,
+        "emissiveFactor": [
+          0,
+          0,
+          0
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0
+      },
+      {},
+      {},
+      {}
+    ],
+    "alphaTest": true,
+    "alphaRef": 127,
+    "castShadows": false
+  },
+  "mi5_mat_053.skin_marca.volvo": {
+    "name": "mi5_mat_053.skin_marca.volvo",
+    "mapTo": "mi5_mat_053.skin_marca.volvo",
+    "class": "Material",
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "opacityFactor": 0,
+        "emissive": false,
+        "emissiveFactor": [
+          0,
+          0,
+          0
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0
+      },
+      {},
+      {},
+      {}
+    ],
+    "alphaTest": true,
+    "alphaRef": 127,
+    "castShadows": false
+  },
+  "mi5_mat_055.skin_marca.volvo": {
+    "name": "mi5_mat_055.skin_marca.volvo",
+    "mapTo": "mi5_mat_055.skin_marca.volvo",
+    "class": "Material",
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "opacityFactor": 0,
+        "emissive": false,
+        "emissiveFactor": [
+          0,
+          0,
+          0
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0
+      },
+      {},
+      {},
+      {}
+    ],
+    "alphaTest": true,
+    "alphaRef": 127,
+    "castShadows": false
+  },
+  "mi5_mat_056.skin_marca.volvo": {
+    "name": "mi5_mat_056.skin_marca.volvo",
+    "mapTo": "mi5_mat_056.skin_marca.volvo",
+    "class": "Material",
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "opacityFactor": 0,
+        "emissive": false,
+        "emissiveFactor": [
+          0,
+          0,
+          0
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0
+      },
+      {},
+      {},
+      {}
+    ],
+    "alphaTest": true,
+    "alphaRef": 127,
+    "castShadows": false
+  },
+  "mi5_alavanca_seta.skin_marca.volvo": {
+    "name": "mi5_alavanca_seta.skin_marca.volvo",
+    "mapTo": "mi5_alavanca_seta.skin_marca.volvo",
+    "class": "Material",
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "opacityFactor": 0,
+        "emissive": false,
+        "emissiveFactor": [
+          0,
+          0,
+          0
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0
+      },
+      {},
+      {},
+      {}
+    ],
+    "alphaTest": true,
+    "alphaRef": 127,
+    "castShadows": false
+  },
+  "mi5_adesivo_painel.skin_marca.volvo": {
+    "name": "mi5_adesivo_painel.skin_marca.volvo",
+    "mapTo": "mi5_adesivo_painel.skin_marca.volvo",
+    "class": "Material",
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true,
+    "alphaTest": true,
+    "alphaRef": 127,
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "opacityFactor": 0,
+        "emissive": false,
+        "emissiveFactor": [
+          0,
+          0,
+          0
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0
+      },
+      {},
+      {},
+      {}
+    ],
+    "castShadows": false
+  },
+  "mi5v_alcoa": {
+    "name": "mi5v_alcoa",
+    "mapTo": "mi5v_alcoa",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.5,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/Alcoa_Volvo.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5v_volante": {
+    "name": "mi5v_volante",
+    "mapTo": "mi5v_volante",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/Interior_Volante.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5v_coluna": {
+    "name": "mi5v_coluna",
+    "mapTo": "mi5v_coluna",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/Interior_Base_Volante.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5v_botoes": {
+    "name": "mi5v_botoes",
+    "mapTo": "mi5v_botoes",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.55,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/botoes2.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5v_caixa": {
+    "name": "mi5v_caixa",
+    "mapTo": "mi5v_caixa",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          0.4,
+          0.4,
+          0.4,
+          1
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/Painel.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5v_pneu": {
+    "name": "mi5v_pneu",
+    "mapTo": "mi5v_pneu",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.92,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/Pneu_Volvo.color.png",
+        "normalMap": "/vehicles/mi5_o500u/textures/caio/Pneu_Volvo.normal.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": false
+  },
+  "mi5v_ponteiro": {
+    "name": "mi5v_ponteiro",
+    "mapTo": "mi5v_ponteiro",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.55,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/indicadores3.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5v_ponteiro_on": {
+    "name": "mi5v_ponteiro_on",
+    "mapTo": "mi5v_ponteiro_on",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.55,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/indicadores3.color.png",
+        "emissiveMap": "/vehicles/mi5_o500u/textures/caio/indicadores3_on.color.png",
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ],
+        "emissiveIntensityNits": 50
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5v_ind_fundo": {
+    "name": "mi5v_ind_fundo",
+    "mapTo": "mi5v_ind_fundo",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.55,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/indicadores3.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5v_ind_fundo_on": {
+    "name": "mi5v_ind_fundo_on",
+    "mapTo": "mi5v_ind_fundo_on",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.55,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/indicadores3.color.png",
+        "emissiveMap": "/vehicles/mi5_o500u/textures/caio/indicadores3_on.color.png",
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ],
+        "emissiveIntensityNits": 50
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5v_ind_aviso": {
+    "name": "mi5v_ind_aviso",
+    "mapTo": "mi5v_ind_aviso",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.55,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/indicadores3.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5v_ind_aviso_on": {
+    "name": "mi5v_ind_aviso_on",
+    "mapTo": "mi5v_ind_aviso_on",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.55,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/indicadores3.color.png",
+        "emissiveMap": "/vehicles/mi5_o500u/textures/caio/indicadores3_on.color.png",
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ],
+        "emissiveIntensityNits": 50
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5v_ind_bateria": {
+    "name": "mi5v_ind_bateria",
+    "mapTo": "mi5v_ind_bateria",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.55,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/indicadores3.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5v_ind_bateria_on": {
+    "name": "mi5v_ind_bateria_on",
+    "mapTo": "mi5v_ind_bateria_on",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.55,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/indicadores3.color.png",
+        "emissiveMap": "/vehicles/mi5_o500u/textures/caio/indicadores3_on.color.png",
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ],
+        "emissiveIntensityNits": 50
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5v_ind_alto": {
+    "name": "mi5v_ind_alto",
+    "mapTo": "mi5v_ind_alto",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.55,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/indicadores3.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5v_ind_alto_on": {
+    "name": "mi5v_ind_alto_on",
+    "mapTo": "mi5v_ind_alto_on",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.55,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/indicadores3.color.png",
+        "emissiveMap": "/vehicles/mi5_o500u/textures/caio/indicadores3_on.color.png",
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ],
+        "emissiveIntensityNits": 50
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5v_ind_freio": {
+    "name": "mi5v_ind_freio",
+    "mapTo": "mi5v_ind_freio",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.55,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/indicadores3.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5v_ind_freio_on": {
+    "name": "mi5v_ind_freio_on",
+    "mapTo": "mi5v_ind_freio_on",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.55,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/indicadores3.color.png",
+        "emissiveMap": "/vehicles/mi5_o500u/textures/caio/indicadores3_on.color.png",
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ],
+        "emissiveIntensityNits": 50
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5v_ind_pare": {
+    "name": "mi5v_ind_pare",
+    "mapTo": "mi5v_ind_pare",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.55,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/indicadores3.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5v_ind_pare_on": {
+    "name": "mi5v_ind_pare_on",
+    "mapTo": "mi5v_ind_pare_on",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.55,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/indicadores3.color.png",
+        "emissiveMap": "/vehicles/mi5_o500u/textures/caio/indicadores3_on.color.png",
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ],
+        "emissiveIntensityNits": 50
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5v_ind_setad": {
+    "name": "mi5v_ind_setad",
+    "mapTo": "mi5v_ind_setad",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.55,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/indicadores3.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5v_ind_setad_on": {
+    "name": "mi5v_ind_setad_on",
+    "mapTo": "mi5v_ind_setad_on",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.55,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/indicadores3.color.png",
+        "emissiveMap": "/vehicles/mi5_o500u/textures/caio/indicadores3_on.color.png",
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ],
+        "emissiveIntensityNits": 50
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5v_ind_setae": {
+    "name": "mi5v_ind_setae",
+    "mapTo": "mi5v_ind_setae",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.55,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/indicadores3.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5v_ind_setae_on": {
+    "name": "mi5v_ind_setae_on",
+    "mapTo": "mi5v_ind_setae_on",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.55,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/indicadores3.color.png",
+        "emissiveMap": "/vehicles/mi5_o500u/textures/caio/indicadores3_on.color.png",
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ],
+        "emissiveIntensityNits": 50
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5v_ind_porta1": {
+    "name": "mi5v_ind_porta1",
+    "mapTo": "mi5v_ind_porta1",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.55,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/indicadores3.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5v_ind_porta1_on": {
+    "name": "mi5v_ind_porta1_on",
+    "mapTo": "mi5v_ind_porta1_on",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.55,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/indicadores3.color.png",
+        "emissiveMap": "/vehicles/mi5_o500u/textures/caio/indicadores3_on.color.png",
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ],
+        "emissiveIntensityNits": 50
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5v_ind_porta2": {
+    "name": "mi5v_ind_porta2",
+    "mapTo": "mi5v_ind_porta2",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.55,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/indicadores3.color.png"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5v_ind_porta2_on": {
+    "name": "mi5v_ind_porta2_on",
+    "mapTo": "mi5v_ind_porta2_on",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.55,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "/vehicles/mi5_o500u/textures/caio/indicadores3.color.png",
+        "emissiveMap": "/vehicles/mi5_o500u/textures/caio/indicadores3_on.color.png",
+        "emissiveFactor": [
+          1,
+          1,
+          1
+        ],
+        "emissiveIntensityNits": 50
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": true
+  },
+  "mi5v_fis": {
+    "name": "mi5v_fis",
+    "mapTo": "mi5v_fis",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughnessFactor": 0.67,
+        "metallicFactor": 0,
+        "useAnisotropic": true,
+        "baseColorMap": "@mi5DashVolvo",
+        "emissiveFactor": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "emissiveMap": "@mi5DashVolvo"
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5,
+    "dynamicCubemap": false
+  }
+}

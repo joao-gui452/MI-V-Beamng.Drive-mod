@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:256px;height:95px;overflow:hidden}
+#l{width:256px;height:95px;box-sizing:border-box;padding:5px 9px;font-family:"Lucida Console",Consolas,monospace;font-weight:bold;
+ font-size:17px;line-height:28px;color:#e4f1ff;background:#1b4f8f;white-space:pre}
+#l.off{background:#0b1622;color:transparent}
+</style></head><body><div id="l" class="off"></div><script>
+// Multiplex keypad LCD on the dash. Lua: mi5_cabine.lua
+function pad(s, n) { s = String(s); while (s.length < n) s += ' '; return s; }
+window.update = function (d) {
+  var l = document.getElementById('l');
+  l.className = d.on ? '' : 'off';
+  if (!d.on) return;
+  var t = (d.tCab === null || d.tCab === undefined) ? '--' : Math.round(d.tCab);
+  l.textContent = pad('BAT ' + d.battery.toFixed(1) + 'V', 13) + d.clock + '\n' +
+    pad('PORTAS ' + (d.doors ? 'ABERTAS' : 'OK'), 15) + (d.kneel ? 'AJOEL' : '') + '\n' +
+    pad('SALAO ' + d.salao + '/3', 11) + 'INT ' + t + '\u00b0' + (d.difLock ? ' DIF' : '');
+};
+</script></body></html>

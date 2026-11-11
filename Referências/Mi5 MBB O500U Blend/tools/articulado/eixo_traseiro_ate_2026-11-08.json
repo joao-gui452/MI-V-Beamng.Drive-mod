@@ -1,0 +1,1485 @@
+{
+ "mi5_o500u_axle_R": {
+  "information": {
+   "authors": "BeamNG (estrutura base); conversao local Millenium V",
+   "name": "Live Rear Axle",
+   "value": 1800
+  },
+  "slotType": "mi5_o500u_axle_R",
+  "slots2": [
+   [
+    "name",
+    "allowTypes",
+    "denyTypes",
+    "default",
+    "description"
+   ],
+   [
+    "mi5_o500u_brake_R",
+    [
+     "mi5_o500u_brake_R"
+    ],
+    [],
+    "mi5_o500u_brake_R",
+    "Rear Brakes"
+   ],
+   [
+    "mi5_o500u_wheel_R",
+    [
+     "mi5_o500u_wheel_R"
+    ],
+    [],
+    "mi5_o500u_wheel_R_steel",
+    "Rear Wheels"
+   ],
+   [
+    "mi5_o500u_wheeldata_R",
+    [
+     "mi5_o500u_wheeldata_R"
+    ],
+    [],
+    "mi5_o500u_wheeldata_R",
+    "Rear Spindles",
+    {
+     "coreSlot": true
+    }
+   ],
+   [
+    "mi5_o500u_shock_R",
+    [
+     "mi5_o500u_shock_R"
+    ],
+    [],
+    "mi5_o500u_shock_R",
+    "Rear Shocks"
+   ],
+   [
+    "mi5_o500u_airbag_R",
+    [
+     "mi5_o500u_airbag_R"
+    ],
+    [],
+    "mi5_o500u_airbag_R",
+    "Rear Airbags"
+   ],
+   [
+    "mi5_o500u_differential_R",
+    [
+     "mi5_o500u_differential_R"
+    ],
+    [],
+    "mi5_o500u_differential_R",
+    "Rear Differential"
+   ]
+  ],
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "collision": true
+   },
+   {
+    "selfCollision": true
+   },
+   {
+    "nodeWeight": 75
+   },
+   {
+    "group": "mi5_o500u_axle_R"
+   },
+   [
+    "ax1",
+    0.0,
+    2.790889,
+    0.5185,
+    {
+     "group": [
+      "mi5_o500u_axle_R",
+      "mi5_o500u_lowerarm_R"
+     ]
+    }
+   ],
+   [
+    "ax2",
+    0.0,
+    3.311809,
+    0.5185
+   ],
+   [
+    "ax3",
+    0.0,
+    3.001974,
+    0.7945,
+    {
+     "selfCollision": false,
+     "group": [
+      "mi5_o500u_axle_R",
+      "mi5_o500u_upperarm_R"
+     ]
+    }
+   ],
+   [
+    "ax4",
+    0.0,
+    3.001974,
+    0.2945
+   ],
+   {
+    "nodeWeight": 35
+   },
+   [
+    "ax1l",
+    0.768,
+    2.790889,
+    0.5185
+   ],
+   [
+    "ax1r",
+    -0.768,
+    2.790889,
+    0.5185
+   ],
+   [
+    "ax2l",
+    0.768,
+    3.311809,
+    0.5185
+   ],
+   [
+    "ax2r",
+    -0.768,
+    3.311809,
+    0.5185
+   ],
+   [
+    "ax3l",
+    0.768,
+    3.001974,
+    0.7545
+   ],
+   [
+    "ax3r",
+    -0.768,
+    3.001974,
+    0.7545
+   ],
+   [
+    "ax4l",
+    0.768,
+    3.001974,
+    0.2945,
+    {
+     "group": [
+      "mi5_o500u_axle_R",
+      "mi5_o500u_lowerarm_R"
+     ]
+    }
+   ],
+   [
+    "ax4r",
+    -0.768,
+    3.001974,
+    0.2945,
+    {
+     "group": [
+      "mi5_o500u_axle_R",
+      "mi5_o500u_lowerarm_R"
+     ]
+    }
+   ],
+   {
+    "selfCollision": false
+   },
+   {
+    "group": [
+     "mi5_o500u_airbags_R",
+     "mi5_o500u_axle_R"
+    ]
+   },
+   [
+    "ab1l",
+    0.576,
+    2.293538,
+    0.4345
+   ],
+   [
+    "ab1r",
+    -0.576,
+    2.293538,
+    0.4345
+   ],
+   [
+    "ab2l",
+    0.576,
+    4.034759,
+    0.4345
+   ],
+   [
+    "ab2r",
+    -0.576,
+    4.034759,
+    0.4345
+   ],
+   {
+    "group": [
+     "mi5_o500u_airbags_R",
+     "mi5_o500u_frame"
+    ]
+   },
+   [
+    "ab3l",
+    0.576,
+    2.293538,
+    0.6645
+   ],
+   [
+    "ab3r",
+    -0.576,
+    2.293538,
+    0.6645
+   ],
+   [
+    "ab4l",
+    0.576,
+    4.034759,
+    0.6645
+   ],
+   [
+    "ab4r",
+    -0.576,
+    4.034759,
+    0.6645
+   ],
+   {
+    "group": ""
+   },
+   {
+    "collision": false
+   },
+   {
+    "selfCollision": false
+   },
+   {
+    "nodeWeight": 25
+   },
+   [
+    "fm13lb",
+    0.4416,
+    2.171381,
+    0.4295
+   ],
+   [
+    "fm13rb",
+    -0.4416,
+    2.171381,
+    0.4295
+   ],
+   {
+    "group": ""
+   }
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1,
+    "beamShortBound": 1
+   },
+   {
+    "deformLimitExpansion": 1.1
+   },
+   {
+    "beamSpring": 60001000,
+    "beamDamp": 1000
+   },
+   {
+    "beamDeform": 150000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "ax1",
+    "ax2"
+   ],
+   [
+    "ax3",
+    "ax4"
+   ],
+   [
+    "ax1",
+    "ax4"
+   ],
+   [
+    "ax4",
+    "ax2"
+   ],
+   [
+    "ax3",
+    "ax2"
+   ],
+   [
+    "ax3",
+    "ax1"
+   ],
+   [
+    "ax3l",
+    "ax4l"
+   ],
+   [
+    "ax3l",
+    "ax3"
+   ],
+   [
+    "ax4l",
+    "ax4"
+   ],
+   [
+    "ax3l",
+    "ax1"
+   ],
+   [
+    "ax4l",
+    "ax1"
+   ],
+   [
+    "ax4l",
+    "ax2"
+   ],
+   [
+    "ax3l",
+    "ax2"
+   ],
+   [
+    "ax1l",
+    "ax1"
+   ],
+   [
+    "ax2l",
+    "ax2"
+   ],
+   [
+    "ax1l",
+    "ax3"
+   ],
+   [
+    "ax1l",
+    "ax4"
+   ],
+   [
+    "ax2l",
+    "ax3"
+   ],
+   [
+    "ax2l",
+    "ax4"
+   ],
+   [
+    "ax3r",
+    "ax4r"
+   ],
+   [
+    "ax3r",
+    "ax3"
+   ],
+   [
+    "ax4r",
+    "ax4"
+   ],
+   [
+    "ax3r",
+    "ax1"
+   ],
+   [
+    "ax4r",
+    "ax1"
+   ],
+   [
+    "ax3r",
+    "ax2"
+   ],
+   [
+    "ax4r",
+    "ax2"
+   ],
+   [
+    "ax1r",
+    "ax1"
+   ],
+   [
+    "ax2r",
+    "ax2"
+   ],
+   [
+    "ax1r",
+    "ax3"
+   ],
+   [
+    "ax1r",
+    "ax4"
+   ],
+   [
+    "ax2r",
+    "ax3"
+   ],
+   [
+    "ax2r",
+    "ax4"
+   ],
+   {
+    "beamSpring": 40001000,
+    "beamDamp": 1000
+   },
+   [
+    "ax3r",
+    "ax3l"
+   ],
+   [
+    "ax4r",
+    "ax4l"
+   ],
+   {
+    "beamSpring": 60001000,
+    "beamDamp": 1000
+   },
+   [
+    "ab1l",
+    "ax1l"
+   ],
+   [
+    "ab1l",
+    "ax4l"
+   ],
+   [
+    "ab1l",
+    "ax3l"
+   ],
+   [
+    "ab1l",
+    "ax4"
+   ],
+   [
+    "ab1l",
+    "ax1"
+   ],
+   [
+    "ab1l",
+    "ax3"
+   ],
+   [
+    "ab2l",
+    "ax2l"
+   ],
+   [
+    "ab2l",
+    "ax4l"
+   ],
+   [
+    "ab2l",
+    "ax3l"
+   ],
+   [
+    "ab2l",
+    "ax4"
+   ],
+   [
+    "ab2l",
+    "ax2"
+   ],
+   [
+    "ab2l",
+    "ax3"
+   ],
+   [
+    "ab1r",
+    "ax1r"
+   ],
+   [
+    "ab1r",
+    "ax4r"
+   ],
+   [
+    "ab1r",
+    "ax3r"
+   ],
+   [
+    "ab1r",
+    "ax4"
+   ],
+   [
+    "ab1r",
+    "ax1"
+   ],
+   [
+    "ab1r",
+    "ax3"
+   ],
+   [
+    "ab2r",
+    "ax2r"
+   ],
+   [
+    "ab2r",
+    "ax4r"
+   ],
+   [
+    "ab2r",
+    "ax3r"
+   ],
+   [
+    "ab2r",
+    "ax4"
+   ],
+   [
+    "ab2r",
+    "ax2"
+   ],
+   [
+    "ab2r",
+    "ax3"
+   ],
+   {
+    "beamSpring": 40001000,
+    "beamDamp": 2000
+   },
+   [
+    "ab3l",
+    "fm13l"
+   ],
+   [
+    "ab3l",
+    "fm11l"
+   ],
+   [
+    "ab3l",
+    "fm13r"
+   ],
+   [
+    "ab3l",
+    "fm11r"
+   ],
+   [
+    "ab3l",
+    "fs13l"
+   ],
+   [
+    "ab3l",
+    "fs13r"
+   ],
+   [
+    "ab4l",
+    "fs16l"
+   ],
+   [
+    "ab4l",
+    "fm16l"
+   ],
+   [
+    "ab4l",
+    "fs15l"
+   ],
+   [
+    "ab4l",
+    "fs15r"
+   ],
+   [
+    "ab4l",
+    "fs16r"
+   ],
+   [
+    "ab3r",
+    "fm13r"
+   ],
+   [
+    "ab3r",
+    "fm11r"
+   ],
+   [
+    "ab3r",
+    "fm13l"
+   ],
+   [
+    "ab3r",
+    "fm11l"
+   ],
+   [
+    "ab3r",
+    "fs13r"
+   ],
+   [
+    "ab3r",
+    "fs13l"
+   ],
+   [
+    "ab4r",
+    "fs16r"
+   ],
+   [
+    "ab4r",
+    "fm16r"
+   ],
+   [
+    "ab4r",
+    "fs15r"
+   ],
+   [
+    "ab4r",
+    "fs15l"
+   ],
+   [
+    "ab4r",
+    "fs16l"
+   ],
+   {
+    "beamSpring": 100001000,
+    "beamDamp": 5000
+   },
+   [
+    "ax4l",
+    "ax1l"
+   ],
+   [
+    "ax4l",
+    "ax2l"
+   ],
+   [
+    "ax3l",
+    "ax1l"
+   ],
+   [
+    "ax3l",
+    "ax2l"
+   ],
+   [
+    "ax4r",
+    "ax1r"
+   ],
+   [
+    "ax4r",
+    "ax2r"
+   ],
+   [
+    "ax3r",
+    "ax1r"
+   ],
+   [
+    "ax3r",
+    "ax2r"
+   ],
+   {
+    "beamSpring": 20001000,
+    "beamDamp": 500
+   },
+   {
+    "beamDeform": 250000,
+    "beamStrength": 2925000
+   },
+   [
+    "fm13lb",
+    "fm13l"
+   ],
+   [
+    "fm13lb",
+    "fm13r"
+   ],
+   [
+    "fm13lb",
+    "fm11l"
+   ],
+   [
+    "fm13lb",
+    "fs13l"
+   ],
+   [
+    "fm13lb",
+    "fs11l"
+   ],
+   [
+    "fm13lb",
+    "fs14l"
+   ],
+   [
+    "fm13lb",
+    "fm13ll"
+   ],
+   [
+    "fm13rb",
+    "fm13r"
+   ],
+   [
+    "fm13rb",
+    "fm13l"
+   ],
+   [
+    "fm13rb",
+    "fm11r"
+   ],
+   [
+    "fm13rb",
+    "fs13r"
+   ],
+   [
+    "fm13rb",
+    "fs11r"
+   ],
+   [
+    "fm13rb",
+    "fs14r"
+   ],
+   [
+    "fm13rb",
+    "fm13rr"
+   ],
+   {
+    "beamSpring": 50001000,
+    "beamDamp": 10000
+   },
+   {
+    "beamDeform": 250000,
+    "beamStrength": 2925000
+   },
+   [
+    "ax4l",
+    "fm13lb",
+    {
+     "dampCutoffHz": 500
+    }
+   ],
+   [
+    "ax4r",
+    "fm13rb",
+    {
+     "dampCutoffHz": 500
+    }
+   ],
+   [
+    "ax3",
+    "fs13l",
+    {
+     "dampCutoffHz": 500
+    }
+   ],
+   [
+    "ax3",
+    "fs13r",
+    {
+     "dampCutoffHz": 500
+    }
+   ],
+   {
+    "beamSpring": 40001000,
+    "beamDamp": 500
+   },
+   {
+    "beamDeform": 200000,
+    "beamStrength": 2000000
+   },
+   {
+    "optional": true
+   },
+   {
+    "breakGroup": "wheel_RL"
+   },
+   [
+    "rw1l",
+    "ax3l",
+    {
+     "name": "axle_RL1"
+    }
+   ],
+   [
+    "rw1l",
+    "ax4l",
+    {
+     "name": "axle_RL2"
+    }
+   ],
+   [
+    "rw1l",
+    "ax1l"
+   ],
+   [
+    "rw1l",
+    "ax2l"
+   ],
+   [
+    "rw1ll",
+    "ax3l"
+   ],
+   [
+    "rw1ll",
+    "ax4l"
+   ],
+   [
+    "rw1ll",
+    "ax1l"
+   ],
+   [
+    "rw1ll",
+    "ax2l"
+   ],
+   {
+    "breakGroup": "wheel_RR"
+   },
+   [
+    "rw1r",
+    "ax3r",
+    {
+     "name": "axle_RR1"
+    }
+   ],
+   [
+    "rw1r",
+    "ax4r",
+    {
+     "name": "axle_RR2"
+    }
+   ],
+   [
+    "rw1r",
+    "ax1r"
+   ],
+   [
+    "rw1r",
+    "ax2r"
+   ],
+   [
+    "rw1rr",
+    "ax3r"
+   ],
+   [
+    "rw1rr",
+    "ax4r"
+   ],
+   [
+    "rw1rr",
+    "ax1r"
+   ],
+   [
+    "rw1rr",
+    "ax2r"
+   ],
+   {
+    "breakGroup": ""
+   },
+   {
+    "optional": false
+   },
+   {
+    "beamPrecompression": 1.0,
+    "beamType": "|BOUNDED",
+    "beamLongBound": 1,
+    "beamShortBound": 1
+   },
+   {
+    "beamSpring": 0,
+    "beamDamp": 15000,
+    "beamDeform": 200000,
+    "beamStrength": 350000
+   },
+   {
+    "beamLimitSpring": 0,
+    "beamLimitDamp": 0
+   },
+   {
+    "beamType": "|SUPPORT",
+    "beamLongBound": 5
+   },
+   {
+    "beamSpring": 20001000,
+    "beamDamp": 1000
+   },
+   {
+    "beamDeform": 250000,
+    "beamStrength": 850000
+   },
+   {
+    "beamPrecompression": 0.77
+   },
+   [
+    "ax4l",
+    "fs14l",
+    {
+     "beamPrecompression": 0.7427
+    }
+   ],
+   [
+    "ax4r",
+    "fs14r",
+    {
+     "beamPrecompression": 0.7427
+    }
+   ],
+   {
+    "beamPrecompression": 1
+   },
+   {
+    "beamSpring": 10001000,
+    "beamDamp": 500
+   },
+   {
+    "beamPrecompression": 0.8
+   },
+   [
+    "ax4l",
+    "fs14lll"
+   ],
+   [
+    "ax4l",
+    "fs14ll"
+   ],
+   [
+    "ax4r",
+    "fs14rrr"
+   ],
+   [
+    "ax4r",
+    "fs14rr"
+   ],
+   {
+    "beamPrecompression": 0.85
+   },
+   [
+    "ax3l",
+    "fs13r"
+   ],
+   [
+    "ax3l",
+    "fs15r"
+   ],
+   [
+    "ax3r",
+    "fs13l"
+   ],
+   [
+    "ax3r",
+    "fs15l"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1,
+    "beamShortBound": 1
+   }
+  ],
+  "triangles": [
+   [
+    "id1:",
+    "id2:",
+    "id3:"
+   ],
+   {
+    "dragCoef": 11.25
+   },
+   {
+    "groundModel": "metal"
+   },
+   {
+    "triangleType": "NONCOLLIDABLE"
+   },
+   [
+    "ax2",
+    "ax4",
+    "ax1"
+   ],
+   [
+    "ax1",
+    "ax3",
+    "ax2"
+   ],
+   [
+    "ax4r",
+    "ax1r",
+    "ax3r"
+   ],
+   [
+    "ax3r",
+    "ax2r",
+    "ax4r"
+   ],
+   [
+    "ax3l",
+    "ax1l",
+    "ax4l"
+   ],
+   [
+    "ax4l",
+    "ax2l",
+    "ax3l"
+   ],
+   [
+    "ax4l",
+    "ab2l",
+    "ax2l"
+   ],
+   [
+    "ab1l",
+    "ax4l",
+    "ax1l"
+   ],
+   [
+    "ab2r",
+    "ax4r",
+    "ax2r"
+   ],
+   [
+    "ax4r",
+    "ab1r",
+    "ax1r"
+   ],
+   {
+    "triangleType": "NORMALTYPE"
+   }
+  ]
+ },
+ "mi5_o500u_airbag_R": {
+  "information": {
+   "authors": "BeamNG (estrutura base); conversao local Millenium V",
+   "name": "Rear Airbags",
+   "value": 400
+  },
+  "slotType": "mi5_o500u_airbag_R",
+  "airbagBeamData": [
+   [
+    "beamName",
+    "groupName"
+   ],
+   [
+    "airbag_RL1",
+    "rearLeft",
+    {
+     "crossFlowTag": "rear"
+    }
+   ],
+   [
+    "airbag_RL2",
+    "rearLeft",
+    {
+     "crossFlowTag": "rear"
+    }
+   ],
+   [
+    "airbag_RR1",
+    "rearRight",
+    {
+     "crossFlowTag": "rear"
+    }
+   ],
+   [
+    "airbag_RR2",
+    "rearRight",
+    {
+     "crossFlowTag": "rear"
+    }
+   ]
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|PRESSURED"
+   },
+   {
+    "beamSpring": 100,
+    "beamDamp": 0,
+    "beamDeform": 100000,
+    "beamStrength": 250000
+   },
+   {
+    "beamLimitSpring": 0,
+    "beamLimitDamp": 0
+   },
+   {
+    "breakGroup": "airbag_R_break"
+   },
+   {
+    "breakGroupType": 1
+   },
+   [
+    "ab1l",
+    "ab3l",
+    {
+     "pressurePSI": 34.3,
+     "surface": 0.05,
+     "volumeCoef": 1,
+     "pressureLimitPSI": 300,
+     "name": "airbag_RL1",
+     "lengthOffset": -0.188
+    }
+   ],
+   [
+    "ab2l",
+    "ab4l",
+    {
+     "pressurePSI": 34.3,
+     "surface": 0.05,
+     "volumeCoef": 1,
+     "pressureLimitPSI": 300,
+     "name": "airbag_RL2",
+     "soundFile": "event:>Vehicle>Suspension>bus_01>spring_compress_01",
+     "colorFactor": 0.5,
+     "attackFactor": 10,
+     "volumeFactor": 1.6,
+     "decayFactor": 2.0,
+     "noiseFactor": 0.01,
+     "pitchFactor": 0.5,
+     "maxStress": 10,
+     "lengthOffset": -0.188
+    }
+   ],
+   [
+    "ab1r",
+    "ab3r",
+    {
+     "pressurePSI": 34.3,
+     "surface": 0.05,
+     "volumeCoef": 1,
+     "pressureLimitPSI": 300,
+     "name": "airbag_RR1",
+     "soundFile": "event:>Vehicle>Suspension>bus_01>spring_compress_01",
+     "colorFactor": 0.5,
+     "attackFactor": 10,
+     "volumeFactor": 1.6,
+     "decayFactor": 2.0,
+     "noiseFactor": 0.01,
+     "pitchFactor": 0.5,
+     "maxStress": 10,
+     "lengthOffset": -0.188
+    }
+   ],
+   [
+    "ab2r",
+    "ab4r",
+    {
+     "pressurePSI": 34.3,
+     "surface": 0.05,
+     "volumeCoef": 1,
+     "pressureLimitPSI": 300,
+     "name": "airbag_RR2",
+     "lengthOffset": -0.188
+    }
+   ],
+   {
+    "breakGroupType": 0
+   },
+   {
+    "beamPrecompression": 1,
+    "beamType": "|BOUNDED",
+    "beamLongBound": 0.4,
+    "beamShortBound": 0.783
+   },
+   {
+    "beamSpring": 100,
+    "beamDamp": 0,
+    "beamDeform": 150000,
+    "beamStrength": 350000
+   },
+   {
+    "beamLimitSpring": 50001000,
+    "beamLimitDamp": 10000
+   },
+   {
+    "deformGroup": "airbag_R_break",
+    "deformationTriggerRatio": 0.1
+   },
+   {
+    "breakGroup": "airbag_R_break"
+   },
+   [
+    "ab1l",
+    "ab3l",
+    {
+     "beamShortBound": 0.8696
+    }
+   ],
+   [
+    "ab1r",
+    "ab3r",
+    {
+     "beamShortBound": 0.8696
+    }
+   ],
+   [
+    "ab2l",
+    "ab4l",
+    {
+     "beamShortBound": 0.8696
+    }
+   ],
+   [
+    "ab2r",
+    "ab4r",
+    {
+     "beamShortBound": 0.8696
+    }
+   ],
+   {
+    "breakGroup": ""
+   },
+   {
+    "deformGroup": "",
+    "deformationTriggerRatio": ""
+   },
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1,
+    "beamShortBound": 1
+   }
+  ]
+ },
+ "mi5_o500u_shock_R": {
+  "information": {
+   "authors": "BeamNG (estrutura base); conversao local Millenium V",
+   "name": "Rear Shocks",
+   "value": 1200
+  },
+  "slotType": "mi5_o500u_shock_R",
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|BOUNDED",
+    "beamLongBound": 1,
+    "beamShortBound": 1
+   },
+   {
+    "beamSpring": 0,
+    "beamDeform": 120000,
+    "beamStrength": 300000
+   },
+   {
+    "beamLimitSpring": 0,
+    "beamLimitDamp": 0
+   },
+   {
+    "breakGroupType": 1
+   },
+   {
+    "deformGroup": "airbag_R_break",
+    "deformationTriggerRatio": 0.1
+   },
+   {
+    "breakGroup": "airbag_R_break"
+   },
+   [
+    "ab1l",
+    "ab3l",
+    {
+     "beamDamp": 10620.0,
+     "beamDampRebound": 19910.0,
+     "beamDampFast": 8170.0,
+     "beamDampReboundFast": 15320.0,
+     "beamDampVelocitySplit": 0.1,
+     "dampCutoffHz": 500,
+     "beamShortBound": 0.5435,
+     "beamLimitSpring": 200000.0,
+     "beamLimitDamp": 4000.0
+    }
+   ],
+   [
+    "ab1r",
+    "ab3r",
+    {
+     "beamDamp": 10620.0,
+     "beamDampRebound": 19910.0,
+     "beamDampFast": 8170.0,
+     "beamDampReboundFast": 15320.0,
+     "beamDampVelocitySplit": 0.1,
+     "dampCutoffHz": 500,
+     "beamShortBound": 0.5435,
+     "beamLimitSpring": 200000.0,
+     "beamLimitDamp": 4000.0
+    }
+   ],
+   [
+    "ab2l",
+    "ab4l",
+    {
+     "beamDamp": 10620.0,
+     "beamDampRebound": 19910.0,
+     "beamDampFast": 8170.0,
+     "beamDampReboundFast": 15320.0,
+     "beamDampVelocitySplit": 0.1,
+     "dampCutoffHz": 500,
+     "beamShortBound": 0.5435,
+     "beamLimitSpring": 200000.0,
+     "beamLimitDamp": 4000.0
+    }
+   ],
+   [
+    "ab2r",
+    "ab4r",
+    {
+     "beamDamp": 10620.0,
+     "beamDampRebound": 19910.0,
+     "beamDampFast": 8170.0,
+     "beamDampReboundFast": 15320.0,
+     "beamDampVelocitySplit": 0.1,
+     "dampCutoffHz": 500,
+     "beamShortBound": 0.5435,
+     "beamLimitSpring": 200000.0,
+     "beamLimitDamp": 4000.0
+    }
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|BOUNDED",
+    "beamLongBound": 1,
+    "beamShortBound": 1
+   },
+   {
+    "beamSpring": 0,
+    "beamDamp": 0,
+    "beamDeform": "FLT_MAX",
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "ab1l",
+    "ab3l",
+    {
+     "beamShortBound": 0.6522,
+     "beamLimitSpring": 500000.0,
+     "beamLimitDamp": 10000.0,
+     "name": "batente_2_ab1l_ab3l"
+    }
+   ],
+   [
+    "ab2l",
+    "ab4l",
+    {
+     "beamShortBound": 0.6522,
+     "beamLimitSpring": 500000.0,
+     "beamLimitDamp": 10000.0,
+     "name": "batente_2_ab2l_ab4l"
+    }
+   ],
+   [
+    "ab1r",
+    "ab3r",
+    {
+     "beamShortBound": 0.6522,
+     "beamLimitSpring": 500000.0,
+     "beamLimitDamp": 10000.0,
+     "name": "batente_2_ab1r_ab3r"
+    }
+   ],
+   [
+    "ab2r",
+    "ab4r",
+    {
+     "beamShortBound": 0.6522,
+     "beamLimitSpring": 500000.0,
+     "beamLimitDamp": 10000.0,
+     "name": "batente_2_ab2r_ab4r"
+    }
+   ],
+   [
+    "ab1l",
+    "ab3l",
+    {
+     "beamShortBound": 0.7391,
+     "beamLimitSpring": 1250000.0,
+     "beamLimitDamp": 25000.0,
+     "name": "batente_3_ab1l_ab3l"
+    }
+   ],
+   [
+    "ab2l",
+    "ab4l",
+    {
+     "beamShortBound": 0.7391,
+     "beamLimitSpring": 1250000.0,
+     "beamLimitDamp": 25000.0,
+     "name": "batente_3_ab2l_ab4l"
+    }
+   ],
+   [
+    "ab1r",
+    "ab3r",
+    {
+     "beamShortBound": 0.7391,
+     "beamLimitSpring": 1250000.0,
+     "beamLimitDamp": 25000.0,
+     "name": "batente_3_ab1r_ab3r"
+    }
+   ],
+   [
+    "ab2r",
+    "ab4r",
+    {
+     "beamShortBound": 0.7391,
+     "beamLimitSpring": 1250000.0,
+     "beamLimitDamp": 25000.0,
+     "name": "batente_3_ab2r_ab4r"
+    }
+   ],
+   {
+    "beamLimitSpring": 0,
+    "beamLimitDamp": 0
+   },
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1,
+    "beamShortBound": 1
+   },
+   {
+    "breakGroupType": 0
+   },
+   {
+    "deformGroup": "",
+    "deformationTriggerRatio": ""
+   },
+   {
+    "breakGroup": ""
+   },
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1,
+    "beamShortBound": 1
+   }
+  ]
+ },
+ "_frame_tris_colidiveis": [
+  [
+   "fs14rr",
+   "fs14rrr",
+   "fs15r"
+  ],
+  [
+   "fs15rr",
+   "fs15r",
+   "fs14rrr"
+  ],
+  [
+   "fs14lll",
+   "fs14ll",
+   "fs15l"
+  ],
+  [
+   "fs15l",
+   "fs15ll",
+   "fs14lll"
+  ]
+ ]
+}
