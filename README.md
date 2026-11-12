@@ -80,19 +80,17 @@ O [`CLAUDE.md`](CLAUDE.md) da raiz traz as regras que o Claude Code lê em toda 
 
 Várias sessões do Claude podem mexer no mod ao mesmo tempo. A skill `beamng-mod` organiza esse trabalho:
 
-1. Cada tarefa ganha um **git worktree** próprio em `C:\tmp\mt\<id>\current\mods\unpacked\mi_v2`, a partir do último commit, mais as mudanças ainda não commitadas daquela área. Ele também serve de pasta de usuário para um jogo de teste isolado.
-2. A sessão edita e testa só no worktree. Quando termina, copia os arquivos alterados para esta pasta, com verificação e backup em `C:\tmp\mt\_backups\<id>`.
-3. **O Claude nunca faz commit, stage ou push.** As mudanças ficam pendentes aqui para você revisar:
-   ```
-   git status
-   git diff                       # mudanças em texto (jbeam, lua, json, py, md)
-   git diff --stat                # inclui os binários (.dae, texturas, sons) que mudaram
-   git add <arquivos>  &&  git commit -m "..."
-   git restore <arquivo>          # descarta uma mudança que você não aprovou
-   ```
-4. Cada mudança é registrada no `LEIA-ME.md`, com os números medidos antes e depois.
+1. Cada tarefa ganha uma **branch `tarefa/<id>`** com um git worktree próprio em `C:\tmp\mt\<id>\current\mods\unpacked\mi_v2`, a partir do último commit do `main`. O worktree também serve de pasta de usuário para um jogo de teste isolado.
+2. A sessão edita e testa só no worktree. Quando termina, faz o **commit na branch da tarefa**, com a mudança e a seção do `LEIA-ME.md` (números medidos antes e depois). Antes de entregar, ela mescla na branch o que você já aceitou no `main`, para o merge sair limpo.
+3. **O Claude nunca commita no `main`, nunca mexe nesta pasta pelo git e nunca faz push.** Você revisa e aceita cada tarefa separadamente. No GitHub Desktop:
+   - para ver a tarefa: em *Current worktree*, escolha o worktree dela (os commits aparecem em *History*);
+   - para testar no jogo antes de aceitar: peça ao Claude "abre o jogo da tarefa <id>";
+   - para aceitar: volte ao worktree `mi_v2` (`main`) e use *Branch → Merge into current branch → tarefa/<id>*;
+   - para recusar: não mescle e peça ao Claude para descartar a tarefa.
+   Pelo terminal: `git log main..tarefa/<id>`, `git diff main...tarefa/<id>` e `git merge tarefa/<id>`.
+4. Depois do merge, a próxima sessão apaga o worktree e a branch (`mt.py limpar --mescladas`).
 
-Os worktrees partem do último commit. Por isso, **faça o primeiro commit** com o mod inteiro, e depois commite as mudanças que aprovar. Até o primeiro commit, a skill usa uma cópia simples dos arquivos no lugar do worktree.
+O `.gitattributes` mescla o `LEIA-ME.md` com `merge=union`, porque cada tarefa acrescenta uma seção a ele. Com isso, duas branches mexendo nele não dão conflito. O seu jogo normal só mostra uma mudança depois do merge (Ctrl+R no veículo, se o jogo estiver aberto).
 
 ## Git LFS e a cota do GitHub
 

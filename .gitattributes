@@ -11,3 +11,6 @@
 *.wav   filter=lfs diff=lfs merge=lfs -text
 *.blend filter=lfs diff=lfs merge=lfs -text
 *.zip   filter=lfs diff=lfs merge=lfs -text
+
+# LEIA-ME: cada tarefa (branch) acrescenta uma secao; union junta as duas sem conflito
+**/LEIA-ME.md merge=union
