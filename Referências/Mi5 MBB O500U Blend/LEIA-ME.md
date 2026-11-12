@@ -708,6 +708,26 @@ Testado no jogo isolado (smallgrid): articulado e urbano nascem com 0 vigas queb
 
 Pendente (não pedido): as almofadas vermelhas com bolinhas brancas dos bancos de passageiro do articulado (`bancomi5`) e as fitas listradas vermelhas e brancas são da versão de Natal ("Natalino") do LC3D.
 
+## Alterações de 10/11/2026 — traseira do rígido um pouco mais firme e com retorno mais macio
+
+Pedido: a frente absorve a lombada e faz um "vai e vem" suave; a traseira dá um tranco e para seca. Deixar a traseira um pouco mais rígida para compensar o peso do motor.
+
+O que o gravador a 200 Hz mostrou (lombada de 10 cm):
+- O tranco da traseira não vem na compressão. Vem logo depois: o eixo traseiro, pesado, desce de volta enquanto a carroceria ainda sobe, e o amortecimento de retorno rápido (15320 por viga acima de 0,1 m/s) puxa a traseira para baixo de uma vez. Depois disso ela para morta, sem o "vai e vem".
+- O `lengthOffset` das bolsas de ar não muda a rigidez: a física usa superfície × comprimento real da bolsa; o `lengthOffset` só entra na conta de vazão de ar do Lua. Testei −0,13 e −0,09 e nada mudou.
+
+O que mudou (só `mi5_o500u_shock_R`, as 4 vigas ab1-ab3/ab2-ab4), por `tools/traseira_rigidez.py`:
+- Mola linear em paralelo: `beamSpring` 0 → 60000 N/m por viga (o nivelador compensa a carga, a altura não muda).
+- Retorno rápido: `beamDampReboundFast` 15320 → 9190 (×0,6). Compressão e retorno lento não mudaram.
+
+| Lombada 10 cm (pico de aceleração da carroceria, m/s²) | Antes F / T | Depois F / T |
+|---|---|---|
+| Urbano 30 km/h | 7,8 / 9,9 | 7,9 / **8,0** |
+| Urbano 45 km/h | 8,1 / 13,4 | 8,1 / **9,3** |
+| Lotado 45 km/h | 6,6 / 7,8 | 6,3 / 7,4 |
+
+A extensão máxima da bolsa traseira subiu de 8,0 para 9,1 cm (30 km/h), sem batida no fim da extensão. Testado e rejeitado: mola de 120000 (pico 9,8 a 45 e RMS pior a 30) e retorno ainda mais macio (estende 9–10 cm). Curva, troca de faixa, reta e parado (urbano, lotado, volvo): iguais; frenagem de 50 km/h 15,7 → 14,8 m. O articulado não muda (o `gen_art_jbeam.py` fixa o shock_R antigo). Não testado: dirigir de verdade com controle/volante e mapas reais.
+
 ## Arquivos do projeto
 
 - `dist/MilleniumV_O500U_v0.1_beta.zip`: pacote instalável.
