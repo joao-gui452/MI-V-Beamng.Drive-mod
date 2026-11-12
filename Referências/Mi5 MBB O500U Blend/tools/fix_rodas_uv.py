@@ -9,7 +9,7 @@ import bpy, math, shutil, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-ACTIVE = ROOT.parent / 'vehicles/mi5_o500u'
+ACTIVE = next(p for p in ROOT.parents if (p / 'vehicles/mi5_o500u').is_dir()) / 'vehicles/mi5_o500u'  # mi_v2 (projeto em Referencias/ desde 2026-11-08)
 MOD = ROOT / 'mod/vehicles/mi5_o500u'
 TEX = 2048
 # Texture drawings, px with top-left origin. The rim is drawn in slight perspective: its nut circle is centred at

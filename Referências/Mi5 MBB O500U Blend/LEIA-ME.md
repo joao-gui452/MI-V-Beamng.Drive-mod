@@ -728,6 +728,19 @@ O que mudou (só `mi5_o500u_shock_R`, as 4 vigas ab1-ab3/ab2-ab4), por `tools/tr
 
 A extensão máxima da bolsa traseira subiu de 8,0 para 9,1 cm (30 km/h), sem batida no fim da extensão. Testado e rejeitado: mola de 120000 (pico 9,8 a 45 e RMS pior a 30) e retorno ainda mais macio (estende 9–10 cm). Curva, troca de faixa, reta e parado (urbano, lotado, volvo): iguais; frenagem de 50 km/h 15,7 → 14,8 m. O articulado não muda (o `gen_art_jbeam.py` fixa o shock_R antigo). Não testado: dirigir de verdade com controle/volante e mapas reais.
 
+## Alterações de 11/11/2026 — `pos_export.py`: todas as correções depois do export, num comando
+
+Nada muda no jogo. Esta mudança é só de ferramentas.
+
+- **`tools/pos_export.py`** roda, na ordem certa, as correções que o `export_model.py` não inclui: `fix_rodas_uv` → `fix_espelhos` → `fix_volante_uv` → `fix_recursos_cabine` → `fix_volante_botao` → `colisao/pecas_soltas_dae` (com `fix_volvo_alavanca_dae`) → `colisao/pecas_soltas_jbeam` → `fix_materiais_manuais` → `fix_banco_motorista`. Ele para no primeiro erro e grava o log de cada passo em `build/pos_export/`. Antes de começar, copia o build blend para `build/MilleniumV_BeamNG.antes_pos_export.blend`.
+  - `pos_export.py --export`: roda o `export_model.py` no `Mi5O500UAtt_UVcorrigido.blend`, guarda o build blend recém-exportado em `build/MilleniumV_BeamNG.exportado.blend` e leva o `main.materials.json` e o DAE do espelho `mod/` para `vehicles/`. Se o export renumerar os `mi5_mat_*`, roda o `remap_glowmap.py` nos jbeams e `*.materials.json`. Depois roda as correções.
+  - `pos_export.py` (sem `--export`): parte de novo do `exportado.blend` e refaz as correções, sem gastar o tempo do export. `--a-partir <passo>` / `--so <passo>` retomam sobre o build blend atual. `--listar` e `--seco` mostram os passos e os comandos.
+- **Os fixes não podem rodar duas vezes sobre o mesmo build blend.** O `fix_recursos_cabine.py` guarda os materiais originais por índice de face, e o `fix_volante_botao.py` apaga 448 faces do `mi5_body` depois dele: na segunda vez dá `KeyError`. Foi por isso que o `pos_export.py` passou a partir sempre do `exportado.blend`. O `fix_volante_botao.py` também passou a aceitar o botão já movido e o bloco do articulado já cortado.
+- **Novo `tools/fix_materiais_manuais.py`:** três materiais tinham sido afinados à mão no `main.materials.json` e **se perderiam** no próximo export: o vidro das janelas `mi5_mat_003` (single-sided, cor e rugosidade), a tela do painel `mi5_mat_051` (`emissiveMap`) e o vidro dos retrovisores `mirror_mi5_058` (rugosidade 0, emissivo). O script grava os registros atuais por cima dos do export. **Ajuste manual novo de material entra nele, não só no JSON.**
+- **Caminhos:** `fix_rodas_uv`, `fix_espelhos`, `fix_volante_uv`, `fix_volante_botao`, `fix_recursos_cabine`, `fix_painel_dae` e `fix_volvo_alavanca_dae` procuravam `vehicles/mi5_o500u` em `Referências/`, desde que o projeto foi movido. Agora sobem as pastas até achar. Os outros geradores da lista do `README.md` continuam com o caminho antigo.
+- **Teste (worktree isolado, `--export` completo, ~1 min):** comparado com o mod atual, as 99 malhas do `mi5_o500u.dae` têm as mesmas contagens de triângulos e as mesmas posições. Os nós, as transformações e os materiais vinculados são iguais. `mi5_o500ua.dae`, todos os `.jbeam` e os `*.materials.json` são idênticos (no `main.materials.json`, só a formatação muda). Sobram só 40 entradas `<image>` com o caminho das texturas de origem (o jogo não as usa) e um ruído de 6×10⁻⁸ m nos 4 ponteiros do painel. Rodar de novo sem `--export` deu o mesmo resultado. O DAE regenerado no teste **não** foi aplicado ao mod.
+- O `export_model.py` continua gravando só no espelho `mod/`. Não há `exportado.blend` no `build/` do mod ainda: a primeira execução precisa ser com `--export`.
+
 ## Arquivos do projeto
 
 - `dist/MilleniumV_O500U_v0.1_beta.zip`: pacote instalável.

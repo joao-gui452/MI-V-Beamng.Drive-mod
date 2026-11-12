@@ -25,7 +25,7 @@ from mathutils.kdtree import KDTree
 import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent
-ACTIVE = ROOT.parent / 'vehicles/mi5_o500u'
+ACTIVE = next(p for p in ROOT.parents if (p / 'vehicles/mi5_o500u').is_dir()) / 'vehicles/mi5_o500u'  # mi_v2 (projeto em Referencias/ desde 2026-11-08)
 MOD = ROOT / 'mod/vehicles/mi5_o500u'
 SRC = ROOT / 'Mi5O500UAtt_UVcorrigido.blend'
 R = Matrix.Diagonal((-1, -1, 1, 1))   # OMSI/Blender -> BeamNG (+X left, -Y forward), as in export_model.py

@@ -11,7 +11,7 @@ import bpy, bmesh, json, re, shutil, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-ACTIVE = ROOT.parent / 'vehicles/mi5_o500u'
+ACTIVE = next(p for p in ROOT.parents if (p / 'vehicles/mi5_o500u').is_dir()) / 'vehicles/mi5_o500u'  # mi_v2 (projeto em Referencias/ desde 2026-11-08)
 MOD = ROOT / 'mod/vehicles/mi5_o500u'
 KNOB_FACES = 448
 TEX, S = 2048, 4800.0                   # fix_volante_uv.py: px per metre, screen right = local -X
@@ -24,28 +24,31 @@ wheel = bpy.data.objects['mi5_volante']; body = bpy.data.objects['mi5_body']
 bb = bmesh.new(); bb.from_mesh(body.data)
 slots = [i for i, m in enumerate(body.data.materials) if m and m.name == 'mi5_mat_019']
 knob = [f for f in bb.faces if f.material_index in slots]
-assert len(knob) == KNOB_FACES, len(knob)
-
-to_wheel = wheel.matrix_world.inverted() @ body.matrix_world
-bw = bmesh.new(); bw.from_mesh(wheel.data)
-uv = bw.loops.layers.uv['UVMap']
-vmap, made = {}, []
-for f in knob:
-    vs = []
-    for v in f.verts:
-        if v.index not in vmap: vmap[v.index] = bw.verts.new(to_wheel @ v.co)
-        vs.append(vmap[v.index])
-    g = bw.faces.new(vs); g.smooth = True; g.material_index = 0; made.append(g)
-bw.normal_update()
-for g in made:
-    for l in g.loops:
-        if abs(g.normal.z) < FLAT: col, row = FLAT_PX[0] + 32 * BUTTON, FLAT_PX[1]
-        else: col, row = TEX / 2 + S * l.vert.co.x, TEX / 2 + S * l.vert.co.y  # to_px(-x, y)
-        l[uv].uv = (col / TEX, 1 - row / TEX)
-bw.to_mesh(wheel.data); bw.free(); wheel.data.update()
-bmesh.ops.delete(bb, geom=knob, context='FACES')
-bb.to_mesh(body.data); bb.free(); body.data.update()
-print('KNOB moved', KNOB_FACES, 'faces,', len(vmap), 'verts')
+# On a build blend this script already fixed (pos_export.py run twice), the knob is already in mi5_volante.
+assert len(knob) in (0, KNOB_FACES), len(knob)
+if not knob:
+    print('KNOB already in mi5_volante, nothing to move')
+else:
+    to_wheel = wheel.matrix_world.inverted() @ body.matrix_world
+    bw = bmesh.new(); bw.from_mesh(wheel.data)
+    uv = bw.loops.layers.uv['UVMap']
+    vmap, made = {}, []
+    for f in knob:
+        vs = []
+        for v in f.verts:
+            if v.index not in vmap: vmap[v.index] = bw.verts.new(to_wheel @ v.co)
+            vs.append(vmap[v.index])
+        g = bw.faces.new(vs); g.smooth = True; g.material_index = 0; made.append(g)
+    bw.normal_update()
+    for g in made:
+        for l in g.loops:
+            if abs(g.normal.z) < FLAT: col, row = FLAT_PX[0] + 32 * BUTTON, FLAT_PX[1]
+            else: col, row = TEX / 2 + S * l.vert.co.x, TEX / 2 + S * l.vert.co.y  # to_px(-x, y)
+            l[uv].uv = (col / TEX, 1 - row / TEX)
+    bw.to_mesh(wheel.data); bw.free(); wheel.data.update()
+    bmesh.ops.delete(bb, geom=knob, context='FACES')
+    bb.to_mesh(body.data); bb.free(); body.data.update()
+    print('KNOB moved', KNOB_FACES, 'faces,', len(vmap), 'verts')
 
 def update_manifest(dst):
     # build/model_manifest.json lists the DAE meshes for validate_mod.py; same json.dumps layout as fix_recursos_cabine.py
@@ -65,7 +68,10 @@ def cut_articulado(src, dst):
     g0 = s.index('<geometry id="mi5a_carroceria_F-mesh"'); g1 = s.index('</geometry>', g0)
     blocks = list(re.finditer(r'\n[ \t]*<triangles material="mi5_mat_019-material" count="(\d+)">.*?</triangles>',
                               s[g0:g1], re.S))
-    assert len(blocks) == 1 and int(blocks[0].group(1)) == KNOB_FACES, [b.group(1) for b in blocks]
+    assert len(blocks) <= 1 and all(int(b.group(1)) == KNOB_FACES for b in blocks), [b.group(1) for b in blocks]
+    if not blocks:  # already cut (second run)
+        if dst != src: dst.write_bytes(s.encode('utf-8'))
+        print('ARTICULADO knob block already cut'); return
     a, b = g0 + blocks[0].start(), g0 + blocks[0].end()
     dst.write_bytes((s[:a] + s[b:]).encode('utf-8'))
     print('ARTICULADO knob block cut from', dst)

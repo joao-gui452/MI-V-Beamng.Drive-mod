@@ -18,7 +18,9 @@ import shutil
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(os.path.dirname(HERE))  # .../mi_v2
+ROOT = HERE  # .../mi_v2: a primeira pasta acima de tools/ com vehicles/mi5_o500u (projeto em Referencias/ desde 2026-11-08)
+while not os.path.isdir(os.path.join(ROOT, "vehicles", "mi5_o500u")) and os.path.dirname(ROOT) != ROOT:
+    ROOT = os.path.dirname(ROOT)
 OUTS = [os.path.join(ROOT, "vehicles", "mi5_o500u", "mi5_o500u.dae"),
         os.path.normpath(os.path.join(HERE, "..", "mod", "vehicles", "mi5_o500u", "mi5_o500u.dae"))]
 # (malha, material antigo, material novo, caixa, faixa de triangulos esperada)

@@ -58,7 +58,7 @@ Mantenha o nome `mi_v2`: alguns scripts de `tools/` têm esse caminho escrito no
 | `mi5_o500u_volvo.jbeam`, `volvo.materials.json`, `mi5_volvo_caio.dae` | `gen_volvo_jbeam.py`, `gen_volvo_texturas.py`, `gen_volvo_caio.py` |
 | `mi5_o500u_recursos.jbeam`, `recursos.materials.json`, `mi5_o500u.interaction.json` | `gen_recursos.py`, `fix_recursos_cabine.py` |
 | `luzes.materials.json`, `textures/Lanternas_g.color.png` | `gen_luzes.py` |
-| `mi5_o500u.dae`, `main.materials.json` | `export_model.py` (Blender). Depois dele, rode `fix_rodas_uv.py`, `fix_volante_uv.py`, `fix_volante_botao.py`, `fix_volvo_alavanca_dae.py`, `fix_espelhos.py` e `colisao/pecas_soltas_dae.py` |
+| `mi5_o500u.dae`, `main.materials.json` | `export_model.py` (Blender) + as correções que ele não inclui. Rode tudo com `tools/pos_export.py --export`: ele faz o export, leva o resultado para `vehicles/` e roda os fixes na ordem certa (`fix_rodas_uv`, `fix_espelhos`, `fix_volante_uv`, `fix_recursos_cabine`, `fix_volante_botao`, `colisao/pecas_soltas_dae` com `fix_volvo_alavanca_dae`, `colisao/pecas_soltas_jbeam`, `fix_materiais_manuais`, `fix_banco_motorista`). Material afinado à mão no `main.materials.json` entra no `fix_materiais_manuais.py` |
 
 Mudou um arquivo gerado? Mude o gerador e gere de novo. A próxima execução do gerador apaga qualquer edição feita à mão.
 
@@ -66,7 +66,7 @@ Mudou um arquivo gerado? Mude o gerador e gere de novo. A próxima execução do
 O `python` do Windows nesta máquina é um atalho da Microsoft Store. Use o Python do Blender: `"C:\Program Files\Blender Foundation\Blender 4.5\4.5\python\bin\python.exe"`. Os scripts que importam `bpy` rodam com `blender.exe -b --factory-startup --python <script>`.
 
 ### Pendência conhecida: caminhos dos geradores
-Em 08/11/2026 a pasta `Mi5 MBB O500U Blend` foi movida para dentro de `Referências/`. Os geradores que calculam a pasta do mod subindo dois níveis (`gen_volvo_jbeam.py`, `gen_luzes.py`, `gen_b250rle_turbo.py`, `gen_volvo_texturas.py`, `fix_volvo_alavanca_dae.py`, `articulado/lc3d_interior.py`) agora apontam para `Referências/` em vez de `mi_v2/`. Os que gravam em `ROOT/mod/vehicles` gravam no espelho antigo, que não está no git. Confira o caminho antes de rodar qualquer gerador.
+Em 08/11/2026 a pasta `Mi5 MBB O500U Blend` foi movida para dentro de `Referências/`. Os geradores que calculam a pasta do mod subindo dois níveis (`gen_volvo_jbeam.py`, `gen_luzes.py`, `gen_b250rle_turbo.py`, `gen_volvo_texturas.py`, `gen_recursos.py`, `gen_painel_texture.py`, `articulado/gen_art_3d.py`, `articulado/lc3d_interior.py`) agora apontam para `Referências/` em vez de `mi_v2/`. Os fixes usados pelo `pos_export.py` já foram corrigidos (11/11/2026). Os que gravam em `ROOT/mod/vehicles` gravam no espelho antigo, que não está no git. Confira o caminho antes de rodar qualquer gerador.
 
 ### Validação
 - `tools/validate_mod.py`: slots, malhas e texturas das configs.
@@ -75,6 +75,8 @@ Em 08/11/2026 a pasta `Mi5 MBB O500U Blend` foi movida para dentro de `Referênc
 - Compare JBeam gerado pelo conteúdo, não pelos bytes: o `gen_art_jbeam.py` muda a ordem das chaves a cada execução.
 
 ## Trabalho com o Claude Code
+
+O [`CLAUDE.md`](CLAUDE.md) da raiz traz as regras que o Claude Code lê em toda sessão: o que é gerado ou editado à mão, o `pos_export.py`, as armadilhas de caminho e as regras do git.
 
 Várias sessões do Claude podem mexer no mod ao mesmo tempo. A skill `beamng-mod` organiza esse trabalho:
 

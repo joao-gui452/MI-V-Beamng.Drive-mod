@@ -19,7 +19,7 @@ from pathlib import Path
 from mathutils import Vector
 
 ROOT = Path(__file__).resolve().parent.parent
-ACTIVE = ROOT.parent / 'vehicles/mi5_o500u'
+ACTIVE = next(p for p in ROOT.parents if (p / 'vehicles/mi5_o500u').is_dir()) / 'vehicles/mi5_o500u'  # mi_v2 (projeto em Referencias/ desde 2026-11-08)
 MOD = ROOT / 'mod/vehicles/mi5_o500u'
 EYE = Vector((0.69, -4.88, 2.17))  # JBeam "dash" camera, BeamNG coordinates (+X left, -Y forward)
 CAMERA_GAP = 0.02                 # camera sits this far in front of the main pane

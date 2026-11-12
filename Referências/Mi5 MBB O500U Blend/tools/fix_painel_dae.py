@@ -9,7 +9,7 @@ from pathlib import Path
 from mathutils import Matrix
 
 ROOT = Path(__file__).resolve().parent.parent
-ACTIVE = ROOT.parent / 'vehicles/mi5_o500u'
+ACTIVE = next(p for p in ROOT.parents if (p / 'vehicles/mi5_o500u').is_dir()) / 'vehicles/mi5_o500u'  # mi_v2 (projeto em Referencias/ desde 2026-11-08)
 MOD = ROOT / 'mod/vehicles/mi5_o500u'
 TILT = -62.166  # Blender object X rotation; the JBeam baseRotationGlobal.x is its negation
 NEEDLES = ['mi5_pn_ponteiroar', 'mi5_pn_ponteirogas', 'mi5_pn_ponteirorpm', 'mi5_pn_ponteirovel']
