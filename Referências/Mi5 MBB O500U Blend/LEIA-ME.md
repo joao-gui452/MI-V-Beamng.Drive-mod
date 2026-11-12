@@ -699,6 +699,15 @@ Arquivos e scripts:
 - `colisao.materials.json` ganhou `mi5_lente_quebrada`.
 - Continua valendo: **rode `pecas_soltas_dae.py` e depois `pecas_soltas_jbeam.py` depois de `export_model.py` ou de qualquer `fix_*.py` que reexporte o DAE.**
 
+## Alterações de 10/11/2026 — banco do motorista e acrílicos internos do articulado
+
+- **Banco do motorista (rígido e articulado, mesmo material `mi5_mat_011`):** aparecia branco com manchas pretas ("vaca"). O UV do banco foi feito para a textura `banco_caio_motora_new.png`, que não existe em nenhuma das fontes, e o `export_model.py` a troca por `BancoMotora.dds`, que tem outro layout (ilhas pretas sobre fundo branco). O novo `tools/fix_banco_motorista.py` gera `textures/banco_motorista.color.png` (1024², tecido grafite com trama fina, sem depender do UV) e aponta o `mi5_mat_011` para ela no `main.materials.json`. **Rode-o de novo depois do `export_model.py`.**
+- **Acrílicos do articulado:** as divisórias transparentes do LC3D (`mi5a_lc_vidroclaro`) tinham pontos pretos. Elas são sólidos fechados de ~5 mm, e as duas faces translúcidas empilhadas (`doubleSided`) faziam esses pontos, o mesmo problema que o vidro das janelas do rígido teve. Agora elas são `doubleSided: false`. As divisórias foscas (`mi5a_lc_vidro_fosco`) continuam com as duas faces: são as duas camadas que as deixam brancas, e nelas não havia pontos. A mudança está em `tools/articulado/lc3d_interior.py` (`material_json`) e no `articulado.materials.json`. O DAE não foi regenerado.
+
+Testado no jogo isolado (smallgrid): articulado e urbano nascem com 0 vigas quebradas; capturas do banco e do salão do articulado antes e depois; sem erro de textura no log. Não testado: à noite, com as luzes do salão, e a config Volvo.
+
+Pendente (não pedido): as almofadas vermelhas com bolinhas brancas dos bancos de passageiro do articulado (`bancomi5`) e as fitas listradas vermelhas e brancas são da versão de Natal ("Natalino") do LC3D.
+
 ## Arquivos do projeto
 
 - `dist/MilleniumV_O500U_v0.1_beta.zip`: pacote instalável.

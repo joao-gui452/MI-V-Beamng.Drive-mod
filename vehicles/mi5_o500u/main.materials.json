@@ -315,7 +315,7 @@
         "roughnessFactor": 0.67,
         "metallicFactor": 0,
         "useAnisotropic": true,
-        "baseColorMap": "/vehicles/mi5_o500u/textures/BancoMotora.color.png"
+        "baseColorMap": "/vehicles/mi5_o500u/textures/banco_motorista.color.png"
       },
       {},
       {},

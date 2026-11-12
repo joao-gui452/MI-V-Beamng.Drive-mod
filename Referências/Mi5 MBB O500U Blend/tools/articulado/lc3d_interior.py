@@ -375,6 +375,12 @@ def material_json(mats, tex_rel='/vehicles/mi5_o500u/textures/lc3d/'):
         elif d['kind'] == 'glass':
             entry['translucent'] = True; entry['translucentBlendOp'] = 'PreMulAlpha'
             st['opacityFactor'] = 0.35; st['roughnessFactor'] = 0.1
+            # The clear acrylic partitions (black texture, alpha 0.36) are closed solids ~5 mm thick:
+            # double-sided, the stacked translucent faces rendered as black speckle ("acrílicos estranhos",
+            # 2026-11-10), like the rigid's window glass.  The frosted ones (vidro_fosco) stay double-sided:
+            # both layers are what makes them read white, and they never speckled.
+            if 'vidroclaro' in low:
+                entry['doubleSided'] = False
         js[name] = entry
     return js
 
