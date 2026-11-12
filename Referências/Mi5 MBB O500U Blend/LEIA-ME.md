@@ -741,6 +741,23 @@ Nada muda no jogo. Esta mudança é só de ferramentas.
 - **Teste (worktree isolado, `--export` completo, ~1 min):** comparado com o mod atual, as 99 malhas do `mi5_o500u.dae` têm as mesmas contagens de triângulos e as mesmas posições. Os nós, as transformações e os materiais vinculados são iguais. `mi5_o500ua.dae`, todos os `.jbeam` e os `*.materials.json` são idênticos (no `main.materials.json`, só a formatação muda). Sobram só 40 entradas `<image>` com o caminho das texturas de origem (o jogo não as usa) e um ruído de 6×10⁻⁸ m nos 4 ponteiros do painel. Rodar de novo sem `--export` deu o mesmo resultado. O DAE regenerado no teste **não** foi aplicado ao mod.
 - O `export_model.py` continua gravando só no espelho `mod/`. Não há `exportado.blend` no `build/` do mod ainda: a primeira execução precisa ser com `--export`.
 
+## Alterações de 11/11/2026 — traseira do rígido não fica mais presa embaixo depois de obstáculo grande
+
+Pedido: depois de um obstáculo grande a suspensão traseira "trava lá embaixo" (rodas traseiras enfiadas no para-lama, ônibus fica baixo atrás).
+
+Causa: em 08/11 as 4 paredes da caixa de roda traseira (triângulos fs14–fs15) ficaram sem colisão para o eixo usar 11 cm de curso. Num impacto violento (lombada de ~27 cm a 45 km/h), o pneu passa por essas paredes, entra na caixa de roda e fica apoiado do lado errado dos triângulos da frente (fm13–fs13). A bolsa da frente do eixo fica em ~8 cm em vez de 14 e a traseira não volta. Tirar a colisão desses também não resolve: o pneu prende no seguinte (fs11–fs13).
+
+O que mudou, por `tools/caixa_roda_traseira_colidivel.py`: as 4 paredes voltaram a colidir. Curso, borrachas, batente duro, barra estabilizadora (08/11) e a mola/retorno (10/11) não mudaram.
+
+| Obstáculo | Antes (bolsa dianteira do eixo traseiro no fim, cm; normal ≈ 14) | Depois |
+|---|---|---|
+| ~20 cm a 30 e 45 km/h | volta (14,5) | volta |
+| ~27 cm a 45 km/h, urbano | **presa** (9,4 / 9,9) | volta (15,1 / 14,8) |
+| ~27 cm a 45 km/h, lotado | **presa** (8,1 / 9,7) | volta (15,2 / 14,8) |
+| ~30 cm a 45 km/h | **presa** (8,4 / 8,8) | volta (14,8 / 13,9) |
+
+Efeito colateral: na lombada de 10 cm o pneu às vezes encosta na parede no fim do curso. Pico traseiro urbano 30 km/h 8,0 → 8,7 m/s², 45 km/h 9,3 → 10,4 (antes de 08/11 era 13,4); lotado igual. Nos obstáculos grandes o pico traseiro caiu (45 km/h, ~30 cm: 74 → 50 m/s²). O articulado não muda. Não testado: dirigir de verdade com controle/volante e mapas reais.
+
 ## Arquivos do projeto
 
 - `dist/MilleniumV_O500U_v0.1_beta.zip`: pacote instalável.

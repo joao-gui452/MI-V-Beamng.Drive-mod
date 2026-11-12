@@ -4710,28 +4710,16 @@
           "triangleType": "NONCOLLIDABLE"
         }
       ],
-      {
-        "triangleType": "NONCOLLIDABLE"
-      },
       [
         "fs14lll",
         "fs14ll",
         "fs15l"
       ],
-      {
-        "triangleType": "NORMALTYPE"
-      },
-      {
-        "triangleType": "NONCOLLIDABLE"
-      },
       [
         "fs15l",
         "fs15ll",
         "fs14lll"
       ],
-      {
-        "triangleType": "NORMALTYPE"
-      },
       [
         "fs15l",
         "fm15ll",
@@ -4773,28 +4761,16 @@
           "triangleType": "NONCOLLIDABLE"
         }
       ],
-      {
-        "triangleType": "NONCOLLIDABLE"
-      },
       [
         "fs14rr",
         "fs14rrr",
         "fs15r"
       ],
-      {
-        "triangleType": "NORMALTYPE"
-      },
-      {
-        "triangleType": "NONCOLLIDABLE"
-      },
       [
         "fs15rr",
         "fs15r",
         "fs14rrr"
       ],
-      {
-        "triangleType": "NORMALTYPE"
-      },
       [
         "fm15rr",
         "fs15r",
