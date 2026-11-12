@@ -668,6 +668,37 @@ O pico de aceleração atrás continua maior que na frente (13,5 contra 8,5 m/s�
   - Ficou na mesma faixa de antes, só que mais grave. Os tons medidos no áudio do jogo batem com o loop novo.
 - O slider "Zumbido de aspirador (OM 926)" continua de 0 a 300%, padrão 100%.
 
+## Alterações de 10/11/2026 — mais peças que se soltam com o 3D (tampas do motor, painel da frente, faróis e lanternas quebrando)
+
+Continuação da mudança de 08/11. Cada tampa abaixo já era uma peça física no jbeam (com dobradiças que quebram), mas o 3D dela fazia parte da carroceria. Agora cada uma tem malha própria e cai, ou fica pendurada, junto com os seus nós:
+
+| Peça no 3D | Peça física | Onde fica |
+|---|---|---|
+| `mi5_tampa_motor` | `enginedoor` | tampa traseira do motor, com a grade e o filete do 3º freio |
+| `mi5_tampa_RL` / `mi5_tampa_RR` | `accessdoor_RL` / `accessdoor_RR` | grades dos dois lados do motor |
+| `mi5_tampa_FL` | `accessdoor_FL` | bagageiro dianteiro esquerdo, com a seta lateral e o puxador |
+| `mi5_capo_F` | `accessdoor_F` | painel da estrela, entre os faróis |
+
+- **Faróis e lanternas:** cada farol e cada lanterna traseira virou uma malha por material. Quando as vigas do farol ou da lanterna deformam (`headlightglass_L/R_break`, `taillight_glass_L/R_break`, os mesmos grupos que já apagavam a luz), a lente troca para `mi5_lente_quebrada`: a textura das lanternas escurecida, com o relevo de vidro quebrado dos faróis do jogo, e sem brilho. Quebra só o lado atingido. Os faróis continuam presos ao para-choque dianteiro.
+- As lentes das setas traseiras saíram do para-choque traseiro e foram para as lanternas, que ficam na carroceria.
+- **Não separados:** a tampa superior traseira (`accessdoor_R`, a do ar-condicionado) e o letreiro dianteiro não têm peça própria no 3D; o letreiro é parte da cabeça da carroceria. Continuam na carroceria; o vidro do letreiro já trinca desde 08/11.
+
+As tampas são peças próprias da malha, só encostadas na casca. O script as acha pelas ilhas da topologia (sem soldar vértices) dentro de uma caixa medida no 3D, e o recorte segue exatamente o contorno modelado.
+
+Testado no jogo isolado (smallgrid):
+- urbano, lotado, Volvo e articulado nascem com 0 vigas quebradas. O tremor parado ficou em 0,09–0,11 m/s no rígido e 0,36 m/s no articulado (0,37 em 08/11).
+- Quebrando por comando as dobradiças, a tampa do motor e as duas grades laterais caíram no chão com o 3D. O painel da estrela e o bagageiro ficaram pendurados na trava, como deve ser.
+- Com o farol e a lanterna esquerdos quebrados, à noite, os do lado esquerdo apagaram e ficaram escuros. Os do lado direito continuaram acesos.
+- Sem erro de material ou textura no log.
+
+Ainda não testado: uma batida de verdade dirigindo, a tampa que cai atravessando o chão ou o ônibus, e o articulado. O articulado usa o 3D do LC3D e não ganhou estas peças; o jbeam dele não mudou.
+
+Arquivos e scripts:
+- `tools/colisao/pecas_soltas_dae.py`, `tools/colisao/pecas_soltas_jbeam.py`: os mesmos de 08/11, ampliados. O `pecas_soltas_jbeam.py` agora refaz todas as linhas geradas das flexbodies do body a cada execução, em vez de só acrescentar.
+- `mi5_o500u.dae` regenerado.
+- `colisao.materials.json` ganhou `mi5_lente_quebrada`.
+- Continua valendo: **rode `pecas_soltas_dae.py` e depois `pecas_soltas_jbeam.py` depois de `export_model.py` ou de qualquer `fix_*.py` que reexporte o DAE.**
+
 ## Arquivos do projeto
 
 - `dist/MilleniumV_O500U_v0.1_beta.zip`: pacote instalável.

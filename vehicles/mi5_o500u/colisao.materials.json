@@ -27,5 +27,33 @@
     "translucentBlendOp": "PreMulAlpha",
     "translucentRecvShadows": true,
     "version": 1.5
+  },
+  "mi5_lente_quebrada": {
+    "name": "mi5_lente_quebrada",
+    "mapTo": "mi5_lente_quebrada",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/mi5_o500u/textures/Lanternas.color.png",
+        "baseColorFactor": [
+          0.32,
+          0.3,
+          0.29,
+          1
+        ],
+        "normalMap": "/vehicles/common/lights/generic_halogen_glass_dmg_nm.normal.png",
+        "roughnessFactor": 0.85,
+        "metallicFactor": 0,
+        "useAnisotropic": true
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": true,
+    "dynamicCubemap": true,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5
   }
 }

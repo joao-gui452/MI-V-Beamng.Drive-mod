@@ -6,7 +6,17 @@
 #   mi5_retrovisor_L/R  carcaca e braco dos retrovisores externos (material mi5_mat_059)  -> grupo mirror_L/R
 #   mi5_parachoque_F    para-choque dianteiro (ilha mi5_mat_021 de baixo + placa e batentes) -> bumper_F
 #   mi5_farol_L/R       carcaca, lente, DRL e moldura dos farois (ficam no para-choque)      -> bumper_F
-#   mi5_parachoque_R    para-choque traseiro (ilha mi5_mat_021 + lanternas, placa, refletores) -> bumper_R
+#   mi5_parachoque_R    para-choque traseiro (ilha mi5_mat_021 + placa, refletores)          -> bumper_R
+# 2026-11-10:
+#   mi5_capo_F          painel da estrela entre os farois                                     -> accessdoor_F
+#   mi5_tampa_motor     tampa traseira do motor (com a grade e o filete do 3o freio)          -> enginedoor
+#   mi5_tampa_RL/RR     grades dos lados do motor                                             -> accessdoor_RL/RR
+#   mi5_tampa_FL        bagageiro dianteiro esquerdo                                          -> accessdoor_FL
+#   mi5_farol_<L|R>_<mat>, mi5_lanterna_<L|R>_<mat>  farois e lanternas, um mesh por material, para a lente
+#                       virar mi5_lente_quebrada no deformGroup do vidro (headlightglass_*/taillight_glass_*)
+#   As tampas sao pecas proprias da malha, so encostadas na casca: sao achadas pelas ilhas da topologia (sem
+#   soldar vertices), dentro de uma caixa medida no 3D. A tampa superior traseira (hvacdoor) e o letreiro
+#   dianteiro nao tem peca propria no 3D e ficam na carroceria.
 #   mi5_vidro_<grupo>_<mat>  vidros das janelas, para-brisa e letreiros, um mesh por deformGroup e material, para
 #                       o JBeam trocar o material por quebrado quando as vigas do vidro deformam
 # O que fica no mi5_body/mi5_glass nao muda. O .blend NAO e salvo: gen_art_3d.py le o mi5_body inteiro do .blend.
@@ -77,17 +87,53 @@ def split_off(src, faces, name):
 body = bpy.data.objects['mi5_body']; glass = bpy.data.objects['mi5_glass']
 assert body.matrix_world.is_identity and glass.matrix_world.is_identity
 I = islands(body)
-used = set()
+MAT = [body.data.materials[p.material_index].name for p in body.data.polygons]
+used = set()                                   # faces ja atribuidas a uma peca
 plan = {}
 
 
+def free(i): return not any(f in used for f in i['faces'])
+
+
 def take(name, sel, expect):
-    got = [i for i in I if id(i) not in used and sel(i)]
+    got = [i for i in I if free(i) and sel(i)]
     n = sum(len(i['faces']) for i in got)
     print('%-18s %3d ilhas %6d faces' % (name, len(got), n))
     assert expect[0] <= n <= expect[1], (name, n, expect)
-    for i in got: used.add(id(i))
     plan[name] = [f for i in got for f in i['faces']]
+    used.update(plan[name])
+
+
+def topo_islands(obj):
+    """Ilhas pela topologia, SEM soldar vertices na mesma posicao: as tampas sao pecas proprias da malha, so
+    encostadas na casca (a solda as junta ao resto)."""
+    bm = bmesh.new(); bm.from_mesh(obj.data); bm.faces.ensure_lookup_table()
+    seen = set(); out = []
+    for f in bm.faces:
+        if f.index in seen: continue
+        st = [f]; seen.add(f.index); fs = []; mn = [9e9] * 3; mx = [-9e9] * 3
+        while st:
+            g = st.pop(); fs.append(g.index)
+            for v in g.verts:
+                for k in range(3): mn[k] = min(mn[k], v.co[k]); mx[k] = max(mx[k], v.co[k])
+            for e in g.edges:
+                for h in e.link_faces:
+                    if h.index not in seen: seen.add(h.index); st.append(h)
+        out.append({'faces': fs, 'mn': mn, 'mx': mx})
+    bm.free()
+    return out
+
+
+T = topo_islands(body)
+
+
+def take_topo(name, mn, mx, expect):
+    got = [i for i in T if inside(i, mn, mx) and not any(f in used for f in i['faces'])]
+    n = sum(len(i['faces']) for i in got)
+    print('%-18s %3d ilhas(topo) %5d faces' % (name, len(got), n))
+    assert expect[0] <= n <= expect[1], (name, n, expect)
+    plan[name] = [f for i in got for f in i['faces']]
+    used.update(plan[name])
 
 
 def c(i, k): return (i['mn'][k] + i['mx'][k]) / 2
@@ -106,12 +152,40 @@ assert len(big) == 1, len(big)
 B = big[0]
 take('mi5_parachoque_F', lambda i: i is B or (inside(i, B['mn'], (B['mx'][0], B['mx'][1], 0.75)) and i['mn'][1] < -6.2),
      (2500, 4500))
+# Painel da estrela entre os farois (tampa de acesso dianteira, nos kc* do accessdoor_F): ilha mi5_mat_021 de 618
+# faces + estrela e friso dentro dela.
+take('mi5_capo_F', lambda i: inside(i, (-0.9, -6.34, 0.66), (0.9, -6.1, 1.16)), (600, 2500))
+# Lanternas traseiras: lentes nos cantos (mi5_mat_014 freio/posicao, 057 re, 037/038 setas). Antes do para-choque
+# traseiro, que pegava as setas.
+LUZ = {'mi5_mat_014', 'mi5_mat_016', 'mi5_mat_026', 'mi5_mat_028', 'mi5_mat_029', 'mi5_mat_037', 'mi5_mat_038',
+       'mi5_mat_057'}
+for s, sg in (('L', 1), ('R', -1)):
+    take('mi5_lanterna_' + s, lambda i, sg=sg: set(i['mats']) <= LUZ and c(i, 1) > 6.4 and sg * c(i, 0) > 0.75
+         and 1.0 < c(i, 2) < 2.0, (300, 1500))
 big = [i for i in I if i['mats'].get('mi5_mat_021', 0) > 1500 and i['mn'][1] > 6.4 and i['mn'][2] < 0.7]
 assert len(big) == 1, len(big)
 B = big[0]
 # A placa e as luzes dela (z > 1.0 no meio) ficam na tampa do motor, fora do para-choque.
 take('mi5_parachoque_R', lambda i: i is B or (inside(i, B['mn'], B['mx']) and i['mx'][1] > 6.5
-                                              and not (i['mn'][2] > 1.0 and abs(c(i, 0)) < 0.5)), (2000, 3500))
+                                              and not (i['mn'][2] > 1.0 and abs(c(i, 0)) < 0.5)), (1500, 3500))
+
+
+# Tampas: pecas proprias da malha (ilhas pela topologia) dentro da caixa de cada uma, medidas no 3D em 2026-11-10.
+#   tampa_motor  tampa traseira do motor (octogono com a grade e o filete do 3o freio)  -> enginedoor
+#   tampa_RL/RR  grades dos lados do motor                                               -> accessdoor_RL/RR
+#   tampa_FL     bagageiro dianteiro esquerdo (com a seta lateral e o puxador)           -> accessdoor_FL
+TAMPAS = {'mi5_tampa_motor': ((-0.9, 6.45, 1.2), (0.9, 6.8, 2.29), (2500, 4000)),
+          'mi5_tampa_RL': ((1.18, 5.34, 0.70), (1.3, 6.17, 1.46), (2000, 3000)),
+          'mi5_tampa_RR': ((-1.3, 5.33, 0.55), (-1.18, 6.13, 1.42), (2000, 3000)),
+          'mi5_tampa_FL': ((1.18, -5.72, 0.49), (1.3, -4.30, 0.95), (250, 400))}
+for n, (mn, mx, ex) in TAMPAS.items():
+    take_topo(n, mn, mx, ex)
+# Farois e lanternas: um mesh por material, para cada lente trocar pelo material quebrado no deformGroup do vidro
+# do farol/lanterna (o JBeam so troca um material por linha de flexbody).
+for base in ('mi5_farol_L', 'mi5_farol_R', 'mi5_lanterna_L', 'mi5_lanterna_R'):
+    faces = plan.pop(base)
+    for m in sorted({MAT[f] for f in faces}):
+        plan['%s_%s' % (base, m.replace('mi5_mat_', 'm'))] = [f for f in faces if MAT[f] == m]
 
 def split_many(src, groups):
     """groups: {nome: [indices de face no src atual]}. Cada corte renumera as faces do src, entao as faces sao
@@ -165,8 +239,10 @@ for n, obj in split_many(glass, {n: vidros[n][2] for n in names}).items():
     pieces[n] = obj
     print('%-40s %4d faces  %s' % (n, len(obj.data.polygons), vidros[n][0]))
 
-info = {'gerado': '2026-11-08 tools/colisao/pecas_soltas_dae.py',
+info = {'gerado': '2026-11-10 tools/colisao/pecas_soltas_dae.py',
         'pecas': {n: len(o.data.polygons) for n, o in pieces.items() if not n.startswith('mi5_vidro_')},
+        'materiais': {n: sorted({o.data.materials[p.material_index].name for p in o.data.polygons})
+                      for n, o in pieces.items() if not n.startswith('mi5_vidro_')},
         'vidros': {n: {'deformGroup': vidros[n][0], 'material': vidros[n][1], 'faces': len(pieces[n].data.polygons)}
                    for n in names},
         'restam': {'mi5_body': len(body.data.polygons), 'mi5_glass': len(glass.data.polygons)}}
@@ -183,7 +259,10 @@ if DRY:
     cols = [(1, 0, 0, 1), (0, 0.8, 0, 1), (0, 0.3, 1, 1), (1, 0.8, 0, 1), (1, 0, 1, 1), (0, 1, 1, 1)]
     for k, o in enumerate(pieces.values()): o.color = cols[k % len(cols)]
     for nm, loc, tgt, sc_ in [('frente', (-8, -16, 3), (0, -5.5, 1.4), 4.5), ('tras', (8, 16, 3), (0, 6, 1.4), 4.5),
-                              ('ladoL', (20, 0, 1.8), (0, 0, 1.8), 14), ('ladoR', (-20, 0, 1.8), (0, 0, 1.8), 14)]:
+                              ('ladoL', (20, 0, 1.8), (0, 0, 1.8), 14), ('ladoR', (-20, 0, 1.8), (0, 0, 1.8), 14),
+                              ('tras_perto', (0, 20, 1.6), (0, 6, 1.6), 2.8), ('frente_perto', (0, -20, 1.0), (0, -6, 1.0), 2.8),
+                              ('ladoL_tras', (20, 5.5, 1.0), (0, 5.5, 1.0), 2.4), ('ladoR_tras', (-20, 5.5, 1.0), (0, 5.5, 1.0), 2.4),
+                              ('ladoL_frente', (20, -5.0, 1.0), (0, -5.0, 1.0), 2.4)]:
         bpy.ops.object.camera_add(location=loc); cam = bpy.context.object
         cam.rotation_euler = (Vector(tgt) - cam.location).to_track_quat('-Z', 'Y').to_euler()
         cam.data.type = 'ORTHO'; cam.data.ortho_scale = sc_; sc.camera = cam

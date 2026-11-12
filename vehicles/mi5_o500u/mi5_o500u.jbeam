@@ -15846,6 +15846,316 @@
         []
       ],
       [
+        "mi5_capo_F",
+        [
+          "mi5_o500u_frontpanel_door"
+        ],
+        []
+      ],
+      {
+        "deformGroup": "headlightglass_L_break",
+        "deformMaterialBase": "mi5_mat_014",
+        "deformMaterialDamaged": "mi5_lente_quebrada"
+      },
+      [
+        "mi5_farol_L_m014",
+        [
+          "mi5_o500u_bumper_F"
+        ],
+        [],
+        {
+          "deformSound": "event:>Destruction>Vehicle>Glass>glassbreaksound1",
+          "deformVolume": 0.35
+        }
+      ],
+      {
+        "deformGroup": "",
+        "deformMaterialBase": "",
+        "deformMaterialDamaged": ""
+      },
+      [
+        "mi5_farol_L_m021",
+        [
+          "mi5_o500u_bumper_F"
+        ],
+        []
+      ],
+      {
+        "deformGroup": "headlightglass_L_break",
+        "deformMaterialBase": "mi5_mat_026",
+        "deformMaterialDamaged": "mi5_lente_quebrada"
+      },
+      [
+        "mi5_farol_L_m026",
+        [
+          "mi5_o500u_bumper_F"
+        ],
+        [],
+        {
+          "deformSound": "event:>Destruction>Vehicle>Glass>glassbreaksound1",
+          "deformVolume": 0.35
+        }
+      ],
+      {
+        "deformGroup": "headlightglass_L_break",
+        "deformMaterialBase": "mi5_mat_028",
+        "deformMaterialDamaged": "mi5_lente_quebrada"
+      },
+      [
+        "mi5_farol_L_m028",
+        [
+          "mi5_o500u_bumper_F"
+        ],
+        [],
+        {
+          "deformSound": "event:>Destruction>Vehicle>Glass>glassbreaksound1",
+          "deformVolume": 0.35
+        }
+      ],
+      {
+        "deformGroup": "headlightglass_L_break",
+        "deformMaterialBase": "mi5_mat_029",
+        "deformMaterialDamaged": "mi5_lente_quebrada"
+      },
+      [
+        "mi5_farol_L_m029",
+        [
+          "mi5_o500u_bumper_F"
+        ],
+        [],
+        {
+          "deformSound": "event:>Destruction>Vehicle>Glass>glassbreaksound1",
+          "deformVolume": 0.35
+        }
+      ],
+      {
+        "deformGroup": "headlightglass_R_break",
+        "deformMaterialBase": "mi5_mat_014",
+        "deformMaterialDamaged": "mi5_lente_quebrada"
+      },
+      [
+        "mi5_farol_R_m014",
+        [
+          "mi5_o500u_bumper_F"
+        ],
+        [],
+        {
+          "deformSound": "event:>Destruction>Vehicle>Glass>glassbreaksound1",
+          "deformVolume": 0.35
+        }
+      ],
+      {
+        "deformGroup": "",
+        "deformMaterialBase": "",
+        "deformMaterialDamaged": ""
+      },
+      [
+        "mi5_farol_R_m021",
+        [
+          "mi5_o500u_bumper_F"
+        ],
+        []
+      ],
+      {
+        "deformGroup": "headlightglass_R_break",
+        "deformMaterialBase": "mi5_mat_026",
+        "deformMaterialDamaged": "mi5_lente_quebrada"
+      },
+      [
+        "mi5_farol_R_m026",
+        [
+          "mi5_o500u_bumper_F"
+        ],
+        [],
+        {
+          "deformSound": "event:>Destruction>Vehicle>Glass>glassbreaksound1",
+          "deformVolume": 0.35
+        }
+      ],
+      {
+        "deformGroup": "headlightglass_R_break",
+        "deformMaterialBase": "mi5_mat_028",
+        "deformMaterialDamaged": "mi5_lente_quebrada"
+      },
+      [
+        "mi5_farol_R_m028",
+        [
+          "mi5_o500u_bumper_F"
+        ],
+        [],
+        {
+          "deformSound": "event:>Destruction>Vehicle>Glass>glassbreaksound1",
+          "deformVolume": 0.35
+        }
+      ],
+      {
+        "deformGroup": "headlightglass_R_break",
+        "deformMaterialBase": "mi5_mat_029",
+        "deformMaterialDamaged": "mi5_lente_quebrada"
+      },
+      [
+        "mi5_farol_R_m029",
+        [
+          "mi5_o500u_bumper_F"
+        ],
+        [],
+        {
+          "deformSound": "event:>Destruction>Vehicle>Glass>glassbreaksound1",
+          "deformVolume": 0.35
+        }
+      ],
+      {
+        "deformGroup": "taillight_glass_L_break",
+        "deformMaterialBase": "mi5_mat_014",
+        "deformMaterialDamaged": "mi5_lente_quebrada"
+      },
+      [
+        "mi5_lanterna_L_m014",
+        [
+          "mi5_o500u_frame",
+          "mi5_o500u_frame_upper",
+          "mi5_o500u_side_L",
+          "mi5_o500u_side_R",
+          "mi5_o500u_frontpanel",
+          "mi5_o500u_roof",
+          "mi5_o500u_interior"
+        ],
+        [],
+        {
+          "deformSound": "event:>Destruction>Vehicle>Glass>glassbreaksound1",
+          "deformVolume": 0.35
+        }
+      ],
+      {
+        "deformGroup": "taillight_glass_L_break",
+        "deformMaterialBase": "mi5_mat_038",
+        "deformMaterialDamaged": "mi5_lente_quebrada"
+      },
+      [
+        "mi5_lanterna_L_m038",
+        [
+          "mi5_o500u_frame",
+          "mi5_o500u_frame_upper",
+          "mi5_o500u_side_L",
+          "mi5_o500u_side_R",
+          "mi5_o500u_frontpanel",
+          "mi5_o500u_roof",
+          "mi5_o500u_interior"
+        ],
+        [],
+        {
+          "deformSound": "event:>Destruction>Vehicle>Glass>glassbreaksound1",
+          "deformVolume": 0.35
+        }
+      ],
+      {
+        "deformGroup": "taillight_glass_L_break",
+        "deformMaterialBase": "mi5_mat_057",
+        "deformMaterialDamaged": "mi5_lente_quebrada"
+      },
+      [
+        "mi5_lanterna_L_m057",
+        [
+          "mi5_o500u_frame",
+          "mi5_o500u_frame_upper",
+          "mi5_o500u_side_L",
+          "mi5_o500u_side_R",
+          "mi5_o500u_frontpanel",
+          "mi5_o500u_roof",
+          "mi5_o500u_interior"
+        ],
+        [],
+        {
+          "deformSound": "event:>Destruction>Vehicle>Glass>glassbreaksound1",
+          "deformVolume": 0.35
+        }
+      ],
+      {
+        "deformGroup": "taillight_glass_R_break",
+        "deformMaterialBase": "mi5_mat_014",
+        "deformMaterialDamaged": "mi5_lente_quebrada"
+      },
+      [
+        "mi5_lanterna_R_m014",
+        [
+          "mi5_o500u_frame",
+          "mi5_o500u_frame_upper",
+          "mi5_o500u_side_L",
+          "mi5_o500u_side_R",
+          "mi5_o500u_frontpanel",
+          "mi5_o500u_roof",
+          "mi5_o500u_interior"
+        ],
+        [],
+        {
+          "deformSound": "event:>Destruction>Vehicle>Glass>glassbreaksound1",
+          "deformVolume": 0.35
+        }
+      ],
+      {
+        "deformGroup": "taillight_glass_R_break",
+        "deformMaterialBase": "mi5_mat_037",
+        "deformMaterialDamaged": "mi5_lente_quebrada"
+      },
+      [
+        "mi5_lanterna_R_m037",
+        [
+          "mi5_o500u_frame",
+          "mi5_o500u_frame_upper",
+          "mi5_o500u_side_L",
+          "mi5_o500u_side_R",
+          "mi5_o500u_frontpanel",
+          "mi5_o500u_roof",
+          "mi5_o500u_interior"
+        ],
+        [],
+        {
+          "deformSound": "event:>Destruction>Vehicle>Glass>glassbreaksound1",
+          "deformVolume": 0.35
+        }
+      ],
+      {
+        "deformGroup": "taillight_glass_R_break",
+        "deformMaterialBase": "mi5_mat_057",
+        "deformMaterialDamaged": "mi5_lente_quebrada"
+      },
+      [
+        "mi5_lanterna_R_m057",
+        [
+          "mi5_o500u_frame",
+          "mi5_o500u_frame_upper",
+          "mi5_o500u_side_L",
+          "mi5_o500u_side_R",
+          "mi5_o500u_frontpanel",
+          "mi5_o500u_roof",
+          "mi5_o500u_interior"
+        ],
+        [],
+        {
+          "deformSound": "event:>Destruction>Vehicle>Glass>glassbreaksound1",
+          "deformVolume": 0.35
+        }
+      ],
+      {
+        "deformGroup": "",
+        "deformMaterialBase": "",
+        "deformMaterialDamaged": ""
+      },
+      [
+        "mi5_parachoque_F",
+        [
+          "mi5_o500u_bumper_F"
+        ],
+        []
+      ],
+      [
+        "mi5_parachoque_R",
+        [
+          "mi5_o500u_bumper_R"
+        ],
+        []
+      ],
+      [
         "mi5_retrovisor_L",
         [
           "mi5_o500u_mirror_L"
@@ -15860,30 +16170,30 @@
         []
       ],
       [
-        "mi5_parachoque_F",
+        "mi5_tampa_FL",
         [
-          "mi5_o500u_bumper_F"
+          "mi5_o500u_accessdoor_FL"
         ],
         []
       ],
       [
-        "mi5_farol_L",
+        "mi5_tampa_RL",
         [
-          "mi5_o500u_bumper_F"
+          "mi5_o500u_accessdoor_RL"
         ],
         []
       ],
       [
-        "mi5_farol_R",
+        "mi5_tampa_RR",
         [
-          "mi5_o500u_bumper_F"
+          "mi5_o500u_accessdoor_RR"
         ],
         []
       ],
       [
-        "mi5_parachoque_R",
+        "mi5_tampa_motor",
         [
-          "mi5_o500u_bumper_R"
+          "mi5_o500u_enginedoor"
         ],
         []
       ],
@@ -15975,6 +16285,11 @@
           "deformVolume": 0.5
         }
       ],
+      {
+        "deformGroup": "",
+        "deformMaterialBase": "",
+        "deformMaterialDamaged": ""
+      },
       [
         "mi5_vidro_wallglass_1_L_m010",
         [
@@ -16023,6 +16338,11 @@
           "deformVolume": 0.5
         }
       ],
+      {
+        "deformGroup": "",
+        "deformMaterialBase": "",
+        "deformMaterialDamaged": ""
+      },
       [
         "mi5_vidro_wallglass_1_R_m065",
         [
@@ -16168,6 +16488,11 @@
           "deformVolume": 0.5
         }
       ],
+      {
+        "deformGroup": "",
+        "deformMaterialBase": "",
+        "deformMaterialDamaged": ""
+      },
       [
         "mi5_vidro_wallglass_3_L_m065",
         [
@@ -16654,12 +16979,16 @@
       ],
       [
         "mi5_reflexion0",
-        ["mi5_o500u_mirror_L"],
+        [
+          "mi5_o500u_mirror_L"
+        ],
         []
       ],
       [
         "mi5_reflexion1",
-        ["mi5_o500u_mirror_R"],
+        [
+          "mi5_o500u_mirror_R"
+        ],
         []
       ],
       [
