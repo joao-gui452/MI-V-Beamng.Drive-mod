@@ -646,6 +646,28 @@ O pico de aceleração atrás continua maior que na frente (13,5 contra 8,5 m/s�
 - Não testado: dirigir em mapa de verdade, com controle ou volante; só smallgrid com entrada scriptada.
 - Backup: `backup_antes_suspensao_traseira_2026-11-08/`.
 
+## Alterações de 10/11/2026 — zumbido de aspirador mais grave
+
+- O usuário achou o zumbido de 08/11 agudo demais. Ele pediu um som "mais grave, parecendo um aspirador de pó".
+- **Loop novo** (`tools/gen_om926_aspirador.py`):
+
+  | | Antes | Agora |
+  |---|---|---|
+  | Tom do rotor | 1,1 kHz | 420 Hz |
+  | Ronco de motor de aspirador (0,5×) | 550 Hz, −10 dB | 210 Hz, −5 dB |
+  | Harmônicos 2× / 3× | −7 / −14 dB | −11 / −20 dB |
+  | Sopro de ar | 300 Hz–8 kHz, pico em 1,6 kHz | 120 Hz–3 kHz, pico em 700 Hz, no mesmo nível dos tons |
+
+- **Pitch:** antes ia de 0,62 a 1,45. Agora vai de 0,75 a 1,35.
+  - Em marcha lenta: tons em ~160/315/630 Hz. Antes eram ~340/680/1.360 Hz.
+  - Acelerando: ~270/550/1.100 Hz. Antes iam até 4,8 kHz.
+- **Volumes:** o som grave é menos audível que o agudo, então o volume base subiu de 0,75 para 1,5. A cabine ficou em 0,28 (era 0,63) e o lado de fora em 0,32 (era 0,4).
+- **Medido no jogo** (smallgrid, urbano, nível A do zumbido em relação ao total, ±2 dB entre passagens):
+  - Cabine: cerca de −14 dB em marcha lenta e −9 dB acelerando.
+  - Fora: cerca de −12 dB acelerando e −10 dB na desaceleração.
+  - Ficou na mesma faixa de antes, só que mais grave. Os tons medidos no áudio do jogo batem com o loop novo.
+- O slider "Zumbido de aspirador (OM 926)" continua de 0 a 300%, padrão 100%.
+
 ## Arquivos do projeto
 
 - `dist/MilleniumV_O500U_v0.1_beta.zip`: pacote instalável.

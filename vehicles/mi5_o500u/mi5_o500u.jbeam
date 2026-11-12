@@ -34309,16 +34309,16 @@
       ["mi5_aspirador", {
         "soundFile": "vehicles/mi5_o500u/sounds/om926/aspirador.ogg",
         "soundNode": "en4l",
-        "volume": 0.75,
+        "volume": 1.5,
         "percent": "$somAspiradorO500",
         "idleLevel": 0.12,
         "throttleBoost": 0.3,
-        "pitchIdle": 0.62,
-        "pitchFull": 1.45,
+        "pitchIdle": 0.75,
+        "pitchFull": 1.35,
         "rpmShare": 0.45,
         "fullSpoolRatio": 0.25,
-        "outsideVolume": 0.4,
-        "cabinVolume": 0.63
+        "outsideVolume": 0.32,
+        "cabinVolume": 0.28
       }]
     ],
     "soundConfig": {

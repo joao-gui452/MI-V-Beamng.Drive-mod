@@ -4,7 +4,7 @@
 
 -- "Vacuum cleaner" hum of the OM 926 LA (rigid O 500 U): intake/compressor air roar that the
 -- real engine has. One loop (sounds/om926/aspirador.ogg, tools/gen_om926_aspirador.py, rotor
--- tone at 1.1 kHz at pitch 1 + broad air rush) played at the engine.
+-- tone at 420 Hz at pitch 1 + 210 Hz drone + broad air rush up to 3 kHz) played at the engine.
 --   pitch  = pitchIdle at idle, rising to pitchFull with a mix of engine rpm and turbine spool
 --            (the game's turbine has inertia: it rises after the throttle and whistles down on lift)
 --   volume = idleLevel at idle, rising with rpm and spool, a bit more with throttle
