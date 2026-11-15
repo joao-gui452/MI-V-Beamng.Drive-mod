@@ -1,0 +1,29 @@
+{
+  "mi5_espelho_salao": {
+    "name": "mi5_espelho_salao",
+    "mapTo": "mi5_espelho_salao",
+    "class": "Material",
+    "Stages": [
+      {
+        "baseColorMap": "/vehicles/mi5_o500u/textures/espelho_salao.color.png",
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.08,
+        "clearCoatFactor": 1,
+        "clearCoatRoughnessFactor": 0.02
+      },
+      {},
+      {},
+      {}
+    ],
+    "doubleSided": false,
+    "materialTag0": "beamng",
+    "materialTag1": "vehicle",
+    "version": 1.5
+  }
+}
