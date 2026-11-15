@@ -23,6 +23,7 @@ Instruções para o Claude Code neste repositório. O que o repo contém e como 
 | `V/mi5_o500u_volvo.jbeam`, `volvo.materials.json`, `mi5_volvo_caio.dae` | `gen_volvo_jbeam.py`, `gen_volvo_texturas.py`, `gen_volvo_caio.py` |
 | `V/mi5_o500u_recursos.jbeam`, `recursos.materials.json`, `mi5_o500u.interaction.json` | `gen_recursos.py`, `fix_recursos_cabine.py` |
 | `V/luzes.materials.json`, `textures/Lanternas_g.color.png` | `gen_luzes.py` |
+| `V/mi5_espelho_salao.dae`, `espelho_salao.materials.json`, `textures/espelho_salao.color.png` | `espelho_salao/gen_espelho_salao.py` (Blender, sobre o build blend; foto em `espelho_salao/foto_salao.png`). O espelho do salão é foto fixa: `mi5_reflexion3` fica no DAE sem uso e sem entrada em `mirrors` |
 | `V/mi5_o500u.dae`, `V/main.materials.json` | `export_model.py` + **`pos_export.py`** (abaixo) |
 
 ## Depois de um `export_model.py`: `pos_export.py`

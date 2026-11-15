@@ -1596,8 +1596,8 @@
    },
    {
     "group": "",
-    "collision": true,
-    "selfCollision": false
+    "selfCollision": false,
+    "collision": true
    },
    {
     "frictionCoef": 0.5
@@ -4463,9 +4463,9 @@
    },
    {
     "beamPrecompression": 1,
+    "beamType": "|NORMAL",
     "beamLongBound": 1,
-    "beamShortBound": 1,
-    "beamType": "|NORMAL"
+    "beamShortBound": 1
    },
    {
     "beamPrecompression": 1,
@@ -8193,28 +8193,6 @@
      "UiColumn": "mid",
      "UiRow": 0
     }
-   ],
-   [
-    "mi5_reflexion3",
-    "fp4r",
-    "fp4",
-    "fp3",
-    {
-     "refBaseTranslation": {
-      "x": 0.1186,
-      "y": 0.3816,
-      "z": 0.1499
-     },
-     "baseRotationGlobal": {
-      "x": 28.17,
-      "y": 0,
-      "z": 25.21
-     },
-     "label": "Espelho do salao",
-     "icon": "mirrorTopWideAngle",
-     "UiColumn": "mid",
-     "UiRow": 1
-    }
    ]
   ],
   "slots2": [
@@ -10184,9 +10162,9 @@
     }
    ],
    {
+    "selfCollision": false,
     "group": "",
-    "collision": true,
-    "selfCollision": false
+    "collision": true
    },
    {
     "frictionCoef": 0.5
@@ -14403,10 +14381,10 @@
    },
    {
     "beamPrecompression": 1,
-    "beamLongBound": 1,
-    "beamShortBound": 1,
     "beamType": "|NORMAL",
+    "beamLongBound": 1,
     "optional": false,
+    "beamShortBound": 1,
     "deformGroup": ""
    },
    {
@@ -20020,7 +19998,7 @@
     []
    ],
    [
-    "mi5_reflexion3",
+    "mi5_espelho_salao",
     [
      "mi5_o500u_frame",
      "mi5_o500u_frame_upper",
@@ -20488,9 +20466,9 @@
     }
    ],
    {
+    "selfCollision": false,
     "group": "",
-    "collision": true,
-    "selfCollision": false
+    "collision": true
    },
    {
     "frictionCoef": 0.5
@@ -22132,9 +22110,9 @@
    },
    {
     "beamPrecompression": 1,
+    "beamType": "|NORMAL",
     "beamLongBound": 1,
-    "beamShortBound": 1,
-    "beamType": "|NORMAL"
+    "beamShortBound": 1
    },
    {
     "beamPrecompression": 1,
@@ -23845,9 +23823,9 @@
     "group": ""
    },
    {
+    "selfCollision": false,
     "group": "",
-    "collision": true,
-    "selfCollision": false
+    "collision": true
    },
    {
     "frictionCoef": 0.5
@@ -25318,9 +25296,9 @@
    },
    {
     "beamPrecompression": 1,
+    "beamType": "|NORMAL",
     "beamLongBound": 1,
-    "beamShortBound": 1,
-    "beamType": "|NORMAL"
+    "beamShortBound": 1
    },
    {
     "beamPrecompression": 1,
@@ -26465,9 +26443,9 @@
     "group": ""
    },
    {
+    "selfCollision": false,
     "group": "",
-    "collision": true,
-    "selfCollision": false
+    "collision": true
    },
    {
     "frictionCoef": 0.5
@@ -27837,9 +27815,9 @@
    },
    {
     "beamPrecompression": 1,
+    "beamType": "|NORMAL",
     "beamLongBound": 1,
-    "beamShortBound": 1,
-    "beamType": "|NORMAL"
+    "beamShortBound": 1
    },
    {
     "beamPrecompression": 1,
@@ -29034,9 +29012,9 @@
     "group": ""
    },
    {
+    "selfCollision": false,
     "group": "",
-    "collision": true,
-    "selfCollision": false
+    "collision": true
    },
    {
     "frictionCoef": 0.5
@@ -29473,10 +29451,10 @@
    },
    {
     "beamPrecompression": 1,
-    "beamLongBound": 1,
-    "beamShortBound": 1,
     "beamType": "|NORMAL",
-    "optional": false
+    "beamLongBound": 1,
+    "optional": false,
+    "beamShortBound": 1
    },
    {
     "beamPrecompression": 1,
@@ -30278,11 +30256,11 @@
     "beamShortBound": 1.0
    },
    {
-    "breakGroup": "",
     "beamPrecompression": 1,
+    "breakGroup": "",
+    "beamType": "|NORMAL",
     "beamLongBound": 1,
     "beamShortBound": 1,
-    "beamType": "|NORMAL",
     "deformGroup": ""
    },
    {
@@ -32371,9 +32349,9 @@
     "group": ""
    },
    {
+    "selfCollision": false,
     "group": "",
-    "collision": true,
-    "selfCollision": false
+    "collision": true
    },
    {
     "frictionCoef": 0.5

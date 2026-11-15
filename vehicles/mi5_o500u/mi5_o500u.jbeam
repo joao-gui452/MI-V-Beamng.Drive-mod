@@ -16981,7 +16981,7 @@
         []
       ],
       [
-        "mi5_reflexion3",
+        "mi5_espelho_salao",
         [
           "mi5_o500u_frame",
           "mi5_o500u_frame_upper",
@@ -17354,28 +17354,6 @@
           "icon": "mirrorInteriorMiddle",
           "UiColumn": "mid",
           "UiRow": 0
-        }
-      ],
-      [
-        "mi5_reflexion3",
-        "fp4r",
-        "fp4",
-        "fp3",
-        {
-          "refBaseTranslation": {
-            "x": 0.1186,
-            "y": 0.3816,
-            "z": 0.1499
-          },
-          "baseRotationGlobal": {
-            "x": 28.17,
-            "y": 0,
-            "z": 25.21
-          },
-          "label": "Espelho do salao",
-          "icon": "mirrorTopWideAngle",
-          "UiColumn": "mid",
-          "UiRow": 1
         }
       ]
     ]

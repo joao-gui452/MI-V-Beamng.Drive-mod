@@ -758,6 +758,18 @@ O que mudou, por `tools/caixa_roda_traseira_colidivel.py`: as 4 paredes voltaram
 
 Efeito colateral: na lombada de 10 cm o pneu às vezes encosta na parede no fim do curso. Pico traseiro urbano 30 km/h 8,0 → 8,7 m/s², 45 km/h 9,3 → 10,4 (antes de 08/11 era 13,4); lotado igual. Nos obstáculos grandes o pico traseiro caiu (45 km/h, ~30 cm: 74 → 50 m/s²). O articulado não muda. Não testado: dirigir de verdade com controle/volante e mapas reais.
 
+## Alterações de 15/11/2026 — espelho do salão vira foto fixa
+
+Pedido: tirar o espelho do meio (o do salão, em cima, do lado da porta), que travava muito, e pôr só uma foto no lugar.
+
+Cada espelho dinâmico renderiza a cena de novo a cada quadro. O do salão era o quarto (`mi5_reflexion3`). O que mudou:
+- O jbeam (rígido e articulado) não tem mais a entrada `mirrors` do salão. Sobram 3 espelhos dinâmicos: esquerdo, direito e o interno do motorista. No menu "Ajustar espelhos" o "Espelho do salao" some.
+- O vidro passou a ser a malha `mi5_espelho_salao`, num DAE próprio e pequeno (`mi5_espelho_salao.dae`, 29 × 14 cm). A foto do salão foi tirada no jogo, do lugar do espelho, olhando para trás, e espelhada na horizontal (`textures/espelho_salao.color.png`, 512×256). O material `mi5_espelho_salao` tem brilho de vidro por cima (`espelho_salao.materials.json`).
+- Tudo sai de `tools/espelho_salao/gen_espelho_salao.py` (Blender, lê o `build/MilleniumV_BeamNG.blend`), a partir de `tools/espelho_salao/foto_salao.png`. Para trocar a foto, substitua o PNG e rode de novo. A malha `mi5_reflexion3` continua no `mi5_o500u.dae`, só não é mais usada: o DAE grande não foi regenerado.
+- `articulado/gen_art_jbeam.py` usa a malha nova no lugar de `mi5_reflexion3`.
+
+Teste no jogo isolado (smallgrid): urbano, lotado, Volvo e articulado nascem com 0 vigas quebradas; a foto aparece no vidro, vista do banco do motorista. Não medi o FPS. A foto é fixa: não mostra passageiros nem muda com a luz de fora, e à noite fica escura como o resto do interior.
+
 ## Arquivos do projeto
 
 - `dist/MilleniumV_O500U_v0.1_beta.zip`: pacote instalável.

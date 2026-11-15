@@ -1408,7 +1408,7 @@ def build():
                           ["mi5_sign_front", gF, []],
                           ["mi5a_letreiro_traseiro", gR, []],
                           ["mi5_reflexion0", gF, []], ["mi5_reflexion1", gF, []],
-                          ["mi5_reflexion2", gF, []], ["mi5_reflexion3", gF, []]]
+                          ["mi5_reflexion2", gF, []], ["mi5_espelho_salao", gF, []]]  # salao: foto fixa (espelho_salao/gen_espelho_salao.py)
     for k in ('props', 'camerasInternal'):
         if k in rb:
             body[k] = copy.deepcopy(rb[k])
